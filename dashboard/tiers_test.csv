@@ -1,0 +1,7 @@
+window,tier,firms,distressed,new_distress,distress_rate,key
+Predicting 2024,High risk,7,5,0,0.7143,Predicting 2024|High risk
+Predicting 2024,Watch,19,9,3,0.4737,Predicting 2024|Watch
+Predicting 2024,Low risk,135,10,8,0.0741,Predicting 2024|Low risk
+Predicting 2025,High risk,14,10,0,0.7143,Predicting 2025|High risk
+Predicting 2025,Watch,43,8,6,0.186,Predicting 2025|Watch
+Predicting 2025,Low risk,98,5,5,0.051,Predicting 2025|Low risk

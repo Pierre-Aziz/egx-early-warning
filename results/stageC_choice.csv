@@ -1,0 +1,7 @@
+window,model,reference_val_PR_AUC,best_set,best_mode,best_val_PR_AUC,chosen,P1_INTEREST_RULE,P2_EXCLUDE_FIRMS,P3_MACRO_MINIMAL,P4_DROP_DE
+W1 (predicting 2024),LR,0.36587979820896865,E+MKT,single,0.3937504802260543,E+MKT / single,True,True,True,True
+W1 (predicting 2024),RF,0.5546882746101595,E+DIST,split,0.6070984224273319,E+DIST / split,True,True,True,True
+W1 (predicting 2024),XGB,0.4569251914130151,E+ALL,split,0.6273563551621473,E+ALL / split,True,True,True,True
+W2 (predicting 2025),LR,0.525365183138298,E+SECT,single,0.5310742298417249,E (ref) / single,True,True,True,True
+W2 (predicting 2025),RF,0.5486186587814055,E+DIST,single,0.6001660028049463,E+DIST / single,True,True,True,True
+W2 (predicting 2025),XGB,0.4574481535421601,E+ALL,single,0.5111611592853799,E+ALL / single,True,True,True,True

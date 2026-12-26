@@ -1,0 +1,473 @@
+key,year,ticker,company,sector,before,probability,rating,EBIT_m,interest_m,actual,result,year_end,flag
+AALR|2024,2024,AALR,"General Company For Land Reclamation, Development & Reconstruction",Real Estate & Investment,Distressed,0.5274,High risk,-4.68,34.54,Distressed,Caught,,Red
+ABUK|2024,2024,ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Process Industries,Covered,0.0502,Low risk,6526.05,108.07,Covered,Correctly low,,Green
+ACAMD|2024,2024,ACAMD,"Arab Co.,for asset management and development",Real Estate & Investment,Distressed,0.4978,Watch,-17.32,0.19,Distressed,Caught,,Red
+ACGC|2024,2024,ACGC,Arabia Cotton Ginning Company,Process Industries,Covered,0.1045,Low risk,-127.43,247.78,Distressed,Missed,,None
+ADCI|2024,2024,ADCI,The Arab Drug Company,Health Technology,Covered,0.0565,Low risk,118.1,23.09,Covered,Correctly low,,Green
+ADPC|2024,2024,ADPC,The Arab Dairy Products Co.,Consumer Non-Durables,Covered,0.1022,Low risk,357.33,238.36,Covered,Correctly low,,None
+AFMC|2024,2024,AFMC,Alexandria Flour Mills,Retail Trade,Covered,0.0532,Low risk,-6.7,,Covered,Correctly low,,Green
+AJWA|2024,2024,AJWA,AJWA For Food Industries Co. Egypt,Consumer Non-Durables,Covered,0.1646,Low risk,126.6,19.29,Covered,Correctly low,,Green
+ALCN|2024,2024,ALCN,Alexandria Container&Cargo Handling Company,Transportation,Covered,0.0171,Low risk,4817.83,,Covered,Correctly low,,Green
+ALRA|2024,2024,ALRA,Atlas for Investment & Food Industries,Consumer Non-Durables,Covered,0.26,Watch,-4.81,1.62,Distressed,Caught,,Red
+ALUM|2024,2024,ALUM,Arab Aluminum Company (S.A.E),Non-Energy Minerals,Distressed,0.2304,Watch,35.88,21.16,Covered,False alarm,,Red
+AMER|2024,2024,AMER,Amer Group Holding Company S.A.E.,Real Estate & Investment,Covered,0.4965,Watch,266.64,213.21,Covered,False alarm,,Red
+AMES|2024,2024,AMES,Alexandria New Medical Center,Health Services,Covered,0.1386,Low risk,32.73,,Covered,Correctly low,,Green
+AMII|2024,2024,AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,Covered,0.0814,Low risk,13.31,12.09,Covered,Correctly low,,Green
+AMOC|2024,2024,AMOC,Alexandria Mineral Oils Company,Energy Minerals,Covered,0.0514,Low risk,1803.51,1.35,Covered,Correctly low,,Green
+APSW|2024,2024,APSW,Unirab Polvara Spinning & Weaving Co.,Process Industries,Covered,0.1074,Low risk,-29.12,,Covered,Correctly low,,None
+ARAB|2024,2024,ARAB,Arab Developers Holding,Real Estate & Investment,Covered,0.2853,Watch,192.3,49.6,Covered,False alarm,,None
+ARCC|2024,2024,ARCC,Arabian Cement Company S.A.E.,Non-Energy Minerals,Covered,0.0363,Low risk,1764.07,91.19,Covered,Correctly low,,Green
+AREH|2024,2024,AREH,Real Estate Egyptian Consortium S.A.E,Industrial Services,Covered,0.0169,Low risk,2.23,0.04,Covered,Correctly low,,None
+ASCM|2024,2024,ASCM,"ASEC Company for Mining ASCOM, S.A.E",Non-Energy Minerals,Distressed,0.1637,Low risk,13.46,258.92,Distressed,Missed,,None
+ATQA|2024,2024,ATQA,Misr National Steel - Ataqa,Producer Manufacturing,Covered,0.0767,Low risk,484.52,248.21,Covered,Correctly low,,Green
+AXPH|2024,2024,AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Health Technology,Covered,0.0335,Low risk,267.49,,Covered,Correctly low,,None
+BIOC|2024,2024,BIOC,GlaxoSmithKline S.A.E,Distribution Services,Covered,0.052,Low risk,425.87,10.6,Covered,Correctly low,,None
+CAED|2024,2024,CAED,Cairo Educational Services SAE,Consumer Services,Covered,0.0253,Low risk,18.47,0.09,Covered,Correctly low,,Green
+CCRS|2024,2024,CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate & Investment,Covered,0.0352,Low risk,-1.84,,Covered,Correctly low,,Green
+CEFM|2024,2024,CEFM,Middle Egypt Flour Mills,Process Industries,Covered,0.0251,Low risk,94.43,,Covered,Correctly low,,None
+CERA|2024,2024,CERA,The Arab Ceramic Co.,Producer Manufacturing,Covered,0.0596,Low risk,142.25,89.98,Covered,Correctly low,,None
+CFGH|2024,2024,CFGH,Concrete Fashion Group For Commercial and Industrial investments S.A.E,Retail Trade,Covered,0.0975,Low risk,39.68,20.33,Covered,Correctly low,,None
+CIRA|2024,2024,CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Consumer Services,Covered,0.0544,Low risk,1006.36,806.32,Covered,Correctly low,,None
+CLHO|2024,2024,CLHO,Cleopatra Hospitals Group S.A.E.,Health Services,Covered,0.0235,Low risk,1157.08,122.04,Covered,Correctly low,,Green
+COPR|2024,2024,COPR,Copper for Commercial Investment & Real Estate Development,Real Estate & Investment,Distressed,0.3694,Watch,-1.78,,Covered,False alarm,,Red
+COSG|2024,2024,COSG,Cairo Oil & Soap Company,Consumer Non-Durables,Covered,0.089,Low risk,79.63,58.58,Covered,Correctly low,,None
+CPCI|2024,2024,CPCI,Kahira Pharmaceuticals & Chemical Industries Company,Health Technology,Covered,0.0718,Low risk,285.68,18.94,Covered,Correctly low,,Green
+CRST|2024,2024,CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,Covered,0.122,Low risk,-50.35,0.06,Distressed,Missed,,None
+CSAG|2024,2024,CSAG,Canal Shipping Agencies Company,Transportation,Covered,0.1027,Low risk,-37.25,1.97,Distressed,Missed,,None
+DAPH|2024,2024,DAPH,Development & Engineering Consultants,Real Estate & Investment,Covered,0.1473,Low risk,8.22,18.79,Distressed,Missed,,None
+DOMT|2024,2024,DOMT,Arabian Food Industries Company (DOMTY) - S.A.E,Consumer Non-Durables,Covered,0.0353,Low risk,1051.89,497.36,Covered,Correctly low,,None
+DSCW|2024,2024,DSCW,Dice For Ready-Made Garments (SAE),Consumer Non-Durables,Covered,0.0213,Low risk,1484.31,338.62,Covered,Correctly low,,None
+DTPP|2024,2024,DTPP,Delta Co. For Printing & Packaging S.A.E,Process Industries,Covered,0.0685,Low risk,133.15,39.11,Covered,Correctly low,,None
+EALR|2024,2024,EALR,Arab Company For Land Reclamation,Real Estate & Investment,Covered,0.2525,Watch,3.12,0.83,Covered,False alarm,,Red
+EAST|2024,2024,EAST,Eastern Company S.A.E,Consumer Non-Durables,Covered,0.028,Low risk,8043.91,60.08,Covered,Correctly low,,Green
+ECAP|2024,2024,ECAP,Al Ezz Ceramics & Porcelain Co.,Producer Manufacturing,Covered,0.0483,Low risk,411.19,288.81,Covered,Correctly low,,Green
+EDFM|2024,2024,EDFM,East Delta Flour Mills,Consumer Non-Durables,Covered,0.0172,Low risk,91.53,,Covered,Correctly low,,Green
+EEII|2024,2024,EEII,Arab Engineering Industries,Electronic Technology,Covered,0.0545,Low risk,71.27,20.11,Covered,Correctly low,,Green
+EFIC|2024,2024,EFIC,Egyptian Financial and Industrial SAE,Process Industries,Covered,0.0653,Low risk,2539.45,501.38,Covered,Correctly low,,None
+EFID|2024,2024,EFID,Edita Food Industries Company (S.A.E),Consumer Non-Durables,Covered,0.0313,Low risk,2237.72,402.32,Covered,Correctly low,,Green
+EFIH|2024,2024,EFIH,e-finance for Digital and Financial Investments S.A.E.,Technology Services,Covered,0.0157,Low risk,1844.32,87.33,Covered,Correctly low,,Green
+EGAL|2024,2024,EGAL,Egypt Aluminum,Non-Energy Minerals,Covered,0.0552,Low risk,12104.57,248.02,Covered,Correctly low,,None
+EGAS|2024,2024,EGAS,Egypt Gas Company SAE,Utilities,Covered,0.0464,Low risk,-620.44,2.33,Distressed,Missed,,None
+EGCH|2024,2024,EGCH,Egyptian Chemical Industries,Process Industries,Covered,0.0444,Low risk,846.72,1207.2,Distressed,Missed,,None
+EGSA|2024,2024,EGSA,The Egyptian Satellite Company Nilesat,Consumer Services,Covered,0.041,Low risk,34.36,0.22,Covered,Correctly low,,Green
+EGTS|2024,2024,EGTS,Egyptian Resorts Company (S.A.E),Utilities,Covered,0.0564,Low risk,-119.17,,Covered,Correctly low,,None
+ELEC|2024,2024,ELEC,Electro Cable Egypt,Producer Manufacturing,Covered,0.0539,Low risk,3426.78,1789.49,Covered,Correctly low,,Green
+ELKA|2024,2024,ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate & Investment,Distressed,0.1475,Low risk,231.85,254.08,Distressed,Missed,,None
+ELNA|2024,2024,ELNA,El Nasr Manufacturing Agricultural Crops S.A.E,Process Industries,Covered,0.106,Low risk,-2.09,,Covered,Correctly low,,None
+ELWA|2024,2024,ELWA,El Wadi for International and Investment Development SAE,Consumer Services,Covered,0.1499,Low risk,-7.52,,Covered,Correctly low,,None
+EMFD|2024,2024,EMFD,Emaar Misr for Development Company (S.A.E.),Real Estate & Investment,Covered,0.0296,Low risk,7143.84,139.86,Covered,Correctly low,,Green
+ENGC|2024,2024,ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Producer Manufacturing,Covered,0.0346,Low risk,1363.67,379.31,Covered,Correctly low,,Green
+EPCO|2024,2024,EPCO,Egypt for Poultry,Process Industries,Covered,0.0684,Low risk,-12.49,,Covered,Correctly low,,None
+EPPK|2024,2024,EPPK,El Ahram Co. For Printing And Packaging SAE,Process Industries,Distressed,0.6871,High risk,-6.08,,Distressed,Caught,,Red
+ETEL|2024,2024,ETEL,Telecom Egypt Company,Communications,Covered,0.023,Low risk,17376.92,10881.71,Covered,Correctly low,,None
+ETRS|2024,2024,ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,Transportation,Covered,0.1034,Low risk,129.21,8.95,Covered,Correctly low,,None
+FCMD|2024,2024,FCMD,International Company For Medical Industries S.A.E.,Health Technology,Distressed,0.6581,High risk,-0.34,0.73,Distressed,Caught,,Red
+FERC|2024,2024,FERC,Ferchem Misr for fertilizers and chemicals S.A.E,Process Industries,Covered,0.0504,Low risk,65.64,6.64,Covered,Correctly low,,Green
+FWRY|2024,2024,FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Technology Services,Covered,0.0198,Low risk,1575.91,37.21,Covered,Correctly low,,Green
+GBCO|2024,2024,GBCO,GB Corp,Distribution Services,Covered,0.0561,Low risk,5688.59,2882.4,Covered,Correctly low,,None
+GDWA|2024,2024,GDWA,Gadwa for Industrial Development,Producer Manufacturing,Covered,0.0543,Low risk,4200.16,2378.43,Covered,Correctly low,,None
+GGCC|2024,2024,GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Industrial Services,Covered,0.0888,Low risk,119.87,130.48,Distressed,Missed,,None
+GIHD|2024,2024,GIHD,Gharbia Islamic Housing Development Company,Consumer Durables,Covered,0.0388,Low risk,-0.92,,Covered,Correctly low,,Green
+GMCI|2024,2024,GMCI,GMC Group For Industrial Commercial & Financial Investments,Distribution Services,Covered,0.0499,Low risk,-44.13,0.01,Distressed,Missed,,None
+GOUR|2024,2024,GOUR,Gourmet Egypt.Com Foods,Retail Trade,Covered,0.0579,Low risk,198.9,55.62,Covered,Correctly low,,None
+GPIM|2024,2024,GPIM,GPI for Urban Growth,Real Estate & Investment,Covered,0.0978,Low risk,5.55,,Covered,Correctly low,,None
+GPPL|2024,2024,GPPL,Golden Pyramids Plaza S.A.E.,Real Estate & Investment,Covered,0.1163,Low risk,41.28,25.05,Covered,Correctly low,,None
+GSSC|2024,2024,GSSC,General Co. For Silos & Storage,Retail Trade,Covered,0.0459,Low risk,147.29,,Covered,Correctly low,,None
+HELI|2024,2024,HELI,Heliopolis Co. for Housing & Development,Consumer Durables,Covered,0.0534,Low risk,978.01,246.0,Covered,Correctly low,,Green
+ICFC|2024,2024,ICFC,International Company for Fertilizers and Chemicals S.A.E,Process Industries,Covered,0.0301,Low risk,153.65,7.43,Covered,Correctly low,,None
+ICID|2024,2024,ICID,International Co. For Investment & Development,Real Estate & Investment,Covered,0.0453,Low risk,-1.49,,Covered,Correctly low,,Green
+IFAP|2024,2024,IFAP,International Company for Agricultural Crops,Process Industries,Covered,0.0273,Low risk,194.09,15.66,Covered,Correctly low,,Green
+INFI|2024,2024,INFI,Ismailia National Co. for Food Industries,Consumer Non-Durables,Covered,0.0321,Low risk,82.48,2.78,Covered,Correctly low,,None
+ISMA|2024,2024,ISMA,Ismailia / Misr Poultry Company S.A.E,Process Industries,Distressed,0.5343,High risk,38.3,1.09,Covered,False alarm,,Red
+ISMQ|2024,2024,ISMQ,Iron & Steel for Mines & Quarries,Non-Energy Minerals,Covered,0.0163,Low risk,144.87,,Covered,Correctly low,,Green
+ISPH|2024,2024,ISPH,Ibnsina Pharma,Distribution Services,Covered,0.1191,Low risk,2257.52,1686.3,Covered,Correctly low,,None
+JUFO|2024,2024,JUFO,Juhayna Food Industries S.A.E.,Consumer Non-Durables,Covered,0.0157,Low risk,4593.6,801.96,Covered,Correctly low,,Green
+KABO|2024,2024,KABO,El-Nasr Clothing & Textiles Co. (KABO),Consumer Non-Durables,Covered,0.0558,Low risk,73.37,26.18,Covered,Correctly low,,None
+KRDI|2024,2024,KRDI,AlKhair River for Development Agricultural Investment and Environmental Services,Real Estate & Investment,Covered,0.087,Low risk,98.54,32.7,Covered,Correctly low,,None
+KZPC|2024,2024,KZPC,Kafr El Zayat For Pesticides & Chemicals Co.(S.A.E),Process Industries,Covered,0.0647,Low risk,605.5,270.6,Covered,Correctly low,,None
+LCSW|2024,2024,LCSW,Lecico Egypt (S.A.E.),Producer Manufacturing,Covered,0.045,Low risk,1211.05,281.88,Covered,Correctly low,,None
+MASR|2024,2024,MASR,Madinet Masr For Housing and Development,Real Estate & Investment,Covered,0.025,Low risk,3822.09,584.07,Covered,Correctly low,,Green
+MBEG|2024,2024,MBEG,M.B For Engineering & Contracting,Distribution Services,Covered,0.0409,Low risk,74.53,14.66,Covered,Correctly low,,Green
+MBSC|2024,2024,MBSC,Misr Beni Suef Cement Co. S.A.E,Non-Energy Minerals,Covered,0.0125,Low risk,809.02,,Covered,Correctly low,,None
+MCQE|2024,2024,MCQE,Misr Cement (Qena) Company (S.A.E),Non-Energy Minerals,Covered,0.0854,Low risk,538.3,226.22,Covered,Correctly low,,None
+MCRO|2024,2024,MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,Health Technology,Distressed,0.6209,High risk,12.03,60.65,Distressed,Caught,,Red
+MEGM|2024,2024,MEGM,Middle East Glass Manufacturing Company S.A.E.,Process Industries,Covered,0.0326,Low risk,427.74,128.5,Covered,Correctly low,,Green
+MENA|2024,2024,MENA,Mena for Touristic & Real Estate Investment,Real Estate & Investment,Distressed,0.5797,High risk,-23.44,0.21,Distressed,Caught,,Red
+MEPA|2024,2024,MEPA,Medical Packaging Company,Process Industries,Covered,0.0289,Low risk,32.66,,Covered,Correctly low,,None
+MFPC|2024,2024,MFPC,Misr Fertilizer Production Company,Process Industries,Covered,0.0489,Low risk,7539.17,7.27,Covered,Correctly low,,Green
+MFSC|2024,2024,MFSC,Egypt Free Shops Co.,Retail Trade,Covered,0.0417,Low risk,401.27,,Covered,Correctly low,,None
+MHOT|2024,2024,MHOT,Misr Hotels Company,Consumer Services,Covered,0.0281,Low risk,1267.55,119.65,Covered,Correctly low,,None
+MICH|2024,2024,MICH,Misr Chemical Industries Co.,Process Industries,Covered,0.0803,Low risk,526.96,5.23,Covered,Correctly low,,None
+MILS|2024,2024,MILS,North Cairo Flour Mills,Process Industries,Covered,0.0194,Low risk,21.62,,Covered,Correctly low,,None
+MIPH|2024,2024,MIPH,MINAPHARM Pharmaceuticals,Health Technology,Covered,0.0903,Low risk,933.85,593.68,Covered,Correctly low,,None
+MMAT|2024,2024,MMAT,Marsa Marsa Alam For Tourism Development SAE,Consumer Services,Covered,0.0629,Low risk,-3.68,,Covered,Correctly low,,None
+MOED|2024,2024,MOED,"The Egyptian Modern Education Systems, S.A.E.",Commercial Services,Covered,0.1428,Low risk,6.8,0.15,Covered,Correctly low,,Green
+MOIL|2024,2024,MOIL,Maridive and Oil Services S.A.E.,Industrial Services,Covered,0.118,Low risk,71.29,34.76,Covered,Correctly low,,None
+MOSC|2024,2024,MOSC,Misr Oils & Soap,Process Industries,Covered,0.0456,Low risk,-13.96,,Covered,Correctly low,,None
+MPCI|2024,2024,MPCI,Memphis Pharmaceuticals & Chemical Industries,Health Technology,Covered,0.0658,Low risk,211.4,14.26,Covered,Correctly low,,None
+MPCO|2024,2024,MPCO,Mansoura Poultry co.S.A.E,Process Industries,Covered,0.0691,Low risk,167.68,8.01,Covered,Correctly low,,Green
+MPRC|2024,2024,MPRC,Egyptian Media Production City,Consumer Services,Covered,0.0173,Low risk,463.31,6.54,Covered,Correctly low,,None
+MTIE|2024,2024,MTIE,MM Group for Industry and International Trade S.A.E.,Distribution Services,Covered,0.0453,Low risk,1213.45,66.76,Covered,Correctly low,,Green
+NAPR|2024,2024,NAPR,National Printing Company S.A.E.,Process Industries,Covered,0.0554,Low risk,1347.23,716.37,Covered,Correctly low,,None
+NARE|2024,2024,NARE,Naeem Real Estate Holding Group,Real Estate & Investment,Covered,0.1252,Low risk,109.79,2.88,Covered,Correctly low,,None
+NCCW|2024,2024,NCCW,Nasr Company for Civil Works,Industrial Services,Covered,0.1868,Watch,-13.31,23.57,Distressed,Caught,,None
+NDRL|2024,2024,NDRL,National Drilling Company,Industrial Services,Covered,0.0215,Low risk,6.1,,Covered,Correctly low,,None
+NEDA|2024,2024,NEDA,Northern Upper Egypt For Development & Agricultural Production Co.,Process Industries,Covered,0.0544,Low risk,-3.01,,Covered,Correctly low,,Green
+NHPS|2024,2024,NHPS,National Company for Housing Professional Syndicates SAE,Real Estate & Investment,Covered,0.0301,Low risk,-9.58,,Covered,Correctly low,,None
+NINH|2024,2024,NINH,Nozha International Hospital,Health Services,Covered,0.0206,Low risk,94.7,,Covered,Correctly low,,None
+NIPH|2024,2024,NIPH,EI- Nile Co. for Pharmaceuticals and Chemical Industries,Health Technology,Covered,0.0472,Low risk,143.51,25.32,Covered,Correctly low,,Green
+OBRI|2024,2024,OBRI,El-Ebour Co. for Real Estate Investment S.A.E.,Real Estate & Investment,Covered,0.4623,Watch,18.25,9.88,Covered,False alarm,,Red
+OCDI|2024,2024,OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate & Investment,Covered,0.0464,Low risk,3322.33,612.98,Covered,Correctly low,,Green
+OCPH|2024,2024,OCPH,October Pharma S.A.E,Health Technology,Covered,0.0309,Low risk,320.57,130.86,Covered,Correctly low,,Green
+OIH|2024,2024,OIH,Orascom Investment Holding S.A.E.,Communications,Distressed,0.4507,Watch,-1038.71,314.04,Distressed,Caught,,Red
+OLFI|2024,2024,OLFI,Obour Land for Food Industries S.A.E.,Consumer Non-Durables,Covered,0.0663,Low risk,1769.09,371.63,Covered,Correctly low,,Green
+ORHD|2024,2024,ORHD,Orascom Development Egypt S.A.E.,Consumer Durables,Covered,0.053,Low risk,7287.78,1676.2,Covered,Correctly low,,Green
+ORWE|2024,2024,ORWE,Oriental Weavers Carpets Company (S.A.E),Consumer Durables,Covered,0.0307,Low risk,2643.07,552.55,Covered,Correctly low,,Green
+PHAR|2024,2024,PHAR,Egyptian International Pharmaceutical Industries Company,Health Technology,Covered,0.0302,Low risk,1506.99,928.54,Covered,Correctly low,,Green
+PHDC|2024,2024,PHDC,Palm Hills Developments S.A.E.,Real Estate & Investment,Covered,0.0945,Low risk,5611.17,2311.4,Covered,Correctly low,,None
+PHTV|2024,2024,PHTV,Pyramisa Hotels & Resorts,Consumer Services,Covered,0.0291,Low risk,776.19,0.06,Covered,Correctly low,,Green
+POUL|2024,2024,POUL,Cairo Poultry Company S.A.E.,Process Industries,Covered,0.0525,Low risk,2524.71,29.0,Covered,Correctly low,,Green
+PRCL|2024,2024,PRCL,The General Company for Ceramic and Porcelain Products,Retail Trade,Distressed,0.4692,Watch,-60.89,46.93,Distressed,Caught,,Red
+PRDC|2024,2024,PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate & Investment,Distressed,0.3446,Watch,501.42,1853.92,Distressed,Caught,,Red
+RACC|2024,2024,RACC,Raya Customer Experience,Commercial Services,Covered,0.0232,Low risk,402.84,50.06,Covered,Correctly low,,Green
+RMDA|2024,2024,RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Health Technology,Covered,0.0378,Low risk,725.44,307.21,Covered,Correctly low,,None
+ROTO|2024,2024,ROTO,Rowad Tourism Company,Real Estate & Investment,Distressed,0.3767,Watch,-7.36,0.98,Distressed,Caught,,Red
+RREI|2024,2024,RREI,Arab Real Estate Investment Co.,Consumer Durables,Covered,0.086,Low risk,1.42,,Covered,Correctly low,,None
+RTVC|2024,2024,RTVC,Remco Tourism Villages Construction,Industrial Services,Distressed,0.4942,Watch,2210.49,613.55,Covered,False alarm,,Red
+RUBX|2024,2024,RUBX,Rubex International for Plastic and Acrylic Manufacturing,Consumer Durables,Distressed,0.3221,Watch,36.52,12.73,Covered,False alarm,,Red
+SCEM|2024,2024,SCEM,Sinai Cement Co. (S.A.E),Non-Energy Minerals,Distressed,0.2827,Watch,1496.52,194.39,Covered,False alarm,,Red
+SCFM|2024,2024,SCFM,South Cairo and Giza Flour Mills and Bakeries Company,Process Industries,Covered,0.2657,Watch,-34.94,,Covered,False alarm,,None
+SCTS|2024,2024,SCTS,Suez Canal Company for Technology Settling (S.A.E),Commercial Services,Covered,0.0232,Low risk,1197.31,,Covered,Correctly low,,None
+SDTI|2024,2024,SDTI,SHARM DREAMS Co. for Touristic Investment S.A.E,Consumer Services,Distressed,0.5052,High risk,171.86,121.08,Covered,False alarm,,Red
+SIPC|2024,2024,SIPC,Sabaa International Company for Pharmaceutical and Chemical Industry,Health Technology,Covered,0.275,Watch,-8.74,1.65,Distressed,Caught,,None
+SKPC|2024,2024,SKPC,Sidi Kerir Petrochemicals Co.,Process Industries,Covered,0.0266,Low risk,2654.13,283.88,Covered,Correctly low,,Green
+SMFR|2024,2024,SMFR,Samad Misr EGYFERT.S.A.E,Distribution Services,Covered,0.05,Low risk,-3.39,,Covered,Correctly low,,None
+SNFC|2024,2024,SNFC,Sharkia National Company for Food Security,Process Industries,Covered,0.0344,Low risk,-2.58,,Covered,Correctly low,,None
+SPHT|2024,2024,SPHT,El Shams Pyramids Co. For Hotels & Touristic Projects S.A.E,Consumer Services,Covered,0.0853,Low risk,-1.23,,Covered,Correctly low,,None
+SPIN|2024,2024,SPIN,Alexandria Spinning & Weaving Co.,Process Industries,Covered,0.0756,Low risk,16.48,5.74,Covered,Correctly low,,None
+SUGR|2024,2024,SUGR,Delta Sugar Company,Process Industries,Covered,0.0508,Low risk,1177.52,309.44,Covered,Correctly low,,Green
+SVCE|2024,2024,SVCE,South Valley Cement Company,Non-Energy Minerals,Distressed,0.2996,Watch,-126.69,158.28,Distressed,Caught,,Red
+SWDY|2024,2024,SWDY,El Sewedy Electric Company,Producer Manufacturing,Covered,0.0225,Low risk,28106.6,7762.99,Covered,Correctly low,,Green
+TALM|2024,2024,TALM,Taaleem Management Services Company S.A.E.,Consumer Services,Covered,0.037,Low risk,610.63,4.33,Covered,Correctly low,,Green
+TAQA|2024,2024,TAQA,TAQA Arabia S.A.E.,Utilities,Covered,0.0251,Low risk,1462.12,,Covered,Correctly low,,None
+TMGH|2024,2024,TMGH,Talaat Moustafa Group Holding,Real Estate & Investment,Covered,0.0943,Low risk,10967.82,1274.18,Covered,Correctly low,,Green
+TRTO|2024,2024,TRTO,Trans Oceans Tours,Commercial Services,Covered,0.0253,Low risk,3.56,,Covered,Correctly low,,Green
+UEFM|2024,2024,UEFM,Upper Egypt Mills Company J.S.C,Process Industries,Covered,0.0145,Low risk,224.52,1.55,Covered,Correctly low,,Green
+UEGC|2024,2024,UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Industrial Services,Covered,0.1422,Low risk,493.7,491.96,Covered,Correctly low,,None
+UNIP|2024,2024,UNIP,Universal For Paper and Packaging Materials,Process Industries,Covered,0.0577,Low risk,174.1,138.18,Covered,Correctly low,,None
+UNIT|2024,2024,UNIT,United Co. for Housing & Development - S.A.E.,Real Estate & Investment,Covered,0.0386,Low risk,228.4,131.12,Covered,Correctly low,,None
+WCDF|2024,2024,WCDF,Middle & West Delta Flour Mills,Process Industries,Covered,0.0141,Low risk,307.65,,Covered,Correctly low,,Green
+WKOL|2024,2024,WKOL,Wadi Kom Ombo For Land Reclamation Co.,Industrial Services,Covered,0.1687,Low risk,29.84,0.41,Covered,Correctly low,,Green
+ZEOT|2024,2024,ZEOT,Extracted Oil & Derivatives Co.,Process Industries,Covered,0.086,Low risk,4.13,,Covered,Correctly low,,None
+ZMID|2024,2024,ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate & Investment,Covered,0.0226,Low risk,619.34,11.85,Covered,Correctly low,,Green
+AALR|2025,2025,AALR,"General Company For Land Reclamation, Development & Reconstruction",Real Estate & Investment,Distressed,0.6339,High risk,-22.99,31.79,Distressed,Caught,,Red
+ABUK|2025,2025,ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Process Industries,Covered,0.0471,Low risk,8184.78,41.41,Covered,Correctly low,,Green
+ACAMD|2025,2025,ACAMD,"Arab Co.,for asset management and development",Real Estate & Investment,Distressed,0.7465,High risk,-26.93,0.17,Distressed,Caught,,Red
+ACGC|2025,2025,ACGC,Arabia Cotton Ginning Company,Process Industries,Distressed,0.5971,High risk,174.2,251.96,Distressed,Caught,,Red
+ADCI|2025,2025,ADCI,The Arab Drug Company,Health Technology,Covered,0.092,Low risk,311.87,48.57,Covered,Correctly low,,Green
+AFMC|2025,2025,AFMC,Alexandria Flour Mills,Retail Trade,Covered,0.0884,Low risk,-2.96,,Covered,Correctly low,,None
+ALCN|2025,2025,ALCN,Alexandria Container&Cargo Handling Company,Transportation,Covered,0.0344,Low risk,5913.74,,Covered,Correctly low,,Green
+ALRA|2025,2025,ALRA,Atlas for Investment & Food Industries,Consumer Non-Durables,Distressed,0.697,High risk,-7.12,0.01,Distressed,Caught,,Red
+ALUM|2025,2025,ALUM,Arab Aluminum Company (S.A.E),Non-Energy Minerals,Covered,0.0998,Low risk,20.06,19.58,Covered,Correctly low,,None
+AMER|2025,2025,AMER,Amer Group Holding Company S.A.E.,Real Estate & Investment,Covered,0.3931,Watch,327.28,290.48,Covered,False alarm,,Red
+AMES|2025,2025,AMES,Alexandria New Medical Center,Health Services,Covered,0.0279,Low risk,68.1,0.39,Covered,Correctly low,,None
+AMII|2025,2025,AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,Covered,0.3142,Watch,11.79,12.76,Distressed,Caught,,Red
+AMOC|2025,2025,AMOC,Alexandria Mineral Oils Company,Energy Minerals,Covered,0.0282,Low risk,1421.88,4.96,Covered,Correctly low,,Green
+APSW|2025,2025,APSW,Unirab Polvara Spinning & Weaving Co.,Process Industries,Covered,0.1898,Watch,-52.07,,Covered,False alarm,,None
+ARAB|2025,2025,ARAB,Arab Developers Holding,Real Estate & Investment,Covered,0.3993,Watch,104.94,136.02,Distressed,Caught,,None
+ARCC|2025,2025,ARCC,Arabian Cement Company S.A.E.,Non-Energy Minerals,Covered,0.0253,Low risk,4595.82,49.84,Covered,Correctly low,,Green
+AREH|2025,2025,AREH,Real Estate Egyptian Consortium S.A.E,Industrial Services,Covered,0.1985,Watch,5.85,,Covered,False alarm,,None
+ASCM|2025,2025,ASCM,"ASEC Company for Mining ASCOM, S.A.E",Non-Energy Minerals,Distressed,0.6071,High risk,349.34,257.48,Covered,False alarm,,Red
+ATQA|2025,2025,ATQA,Misr National Steel - Ataqa,Producer Manufacturing,Covered,0.0687,Low risk,166.12,381.93,Distressed,Missed,,None
+AXPH|2025,2025,AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Health Technology,Covered,0.0126,Low risk,504.7,,Covered,Correctly low,,None
+BIOC|2025,2025,BIOC,GlaxoSmithKline S.A.E,Distribution Services,Covered,0.0225,Low risk,216.65,11.62,Covered,Correctly low,,None
+CAED|2025,2025,CAED,Cairo Educational Services SAE,Consumer Services,Covered,0.0367,Low risk,20.66,0.0,Covered,Correctly low,,Green
+CCRS|2025,2025,CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate & Investment,Covered,0.1183,Low risk,-1.94,,Covered,Correctly low,,None
+CEFM|2025,2025,CEFM,Middle Egypt Flour Mills,Process Industries,Covered,0.029,Low risk,136.21,,Covered,Correctly low,,None
+CERA|2025,2025,CERA,The Arab Ceramic Co.,Producer Manufacturing,Covered,0.1384,Watch,117.86,107.62,Covered,False alarm,,None
+CFGH|2025,2025,CFGH,Concrete Fashion Group For Commercial and Industrial investments S.A.E,Retail Trade,Covered,0.0802,Low risk,29.83,15.24,Covered,Correctly low,,None
+CIRA|2025,2025,CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Consumer Services,Covered,0.1517,Watch,1542.6,984.04,Covered,False alarm,,Red
+CLHO|2025,2025,CLHO,Cleopatra Hospitals Group S.A.E.,Health Services,Covered,0.0224,Low risk,1490.13,224.7,Covered,Correctly low,,Green
+COPR|2025,2025,COPR,Copper for Commercial Investment & Real Estate Development,Real Estate & Investment,Covered,0.1956,Watch,-11.15,,Covered,False alarm,,None
+COSG|2025,2025,COSG,Cairo Oil & Soap Company,Consumer Non-Durables,Covered,0.3035,Watch,-13.28,65.17,Distressed,Caught,,Red
+CPCI|2025,2025,CPCI,Kahira Pharmaceuticals & Chemical Industries Company,Health Technology,Covered,0.0251,Low risk,567.86,13.54,Covered,Correctly low,,Green
+CRST|2025,2025,CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,Distressed,0.4023,Watch,92.36,,Covered,False alarm,,Red
+CSAG|2025,2025,CSAG,Canal Shipping Agencies Company,Transportation,Distressed,0.4348,Watch,38.59,,Covered,False alarm,,Red
+DAPH|2025,2025,DAPH,Development & Engineering Consultants,Real Estate & Investment,Distressed,0.5299,High risk,-117.55,,Covered,False alarm,,Red
+DOMT|2025,2025,DOMT,Arabian Food Industries Company (DOMTY) - S.A.E,Consumer Non-Durables,Covered,0.082,Low risk,728.53,510.15,Covered,Correctly low,,None
+DSCW|2025,2025,DSCW,Dice For Ready-Made Garments (SAE),Consumer Non-Durables,Covered,0.043,Low risk,914.79,548.03,Covered,Correctly low,,Green
+DTPP|2025,2025,DTPP,Delta Co. For Printing & Packaging S.A.E,Process Industries,Covered,0.0347,Low risk,147.5,56.44,Covered,Correctly low,,Green
+EALR|2025,2025,EALR,Arab Company For Land Reclamation,Real Estate & Investment,Covered,0.3649,Watch,6.99,1.48,Covered,False alarm,,None
+EAST|2025,2025,EAST,Eastern Company S.A.E,Consumer Non-Durables,Covered,0.0249,Low risk,8365.7,937.61,Covered,Correctly low,,Green
+ECAP|2025,2025,ECAP,Al Ezz Ceramics & Porcelain Co.,Producer Manufacturing,Covered,0.1709,Watch,295.02,396.75,Distressed,Caught,,Red
+EDFM|2025,2025,EDFM,East Delta Flour Mills,Consumer Non-Durables,Covered,0.0222,Low risk,118.08,,Covered,Correctly low,,Green
+EEII|2025,2025,EEII,Arab Engineering Industries,Electronic Technology,Covered,0.0742,Low risk,27.28,19.23,Covered,Correctly low,,Green
+EFIC|2025,2025,EFIC,Egyptian Financial and Industrial SAE,Process Industries,Covered,0.0303,Low risk,2093.36,901.79,Covered,Correctly low,,Green
+EFID|2025,2025,EFID,Edita Food Industries Company (S.A.E),Consumer Non-Durables,Covered,0.0384,Low risk,3679.34,602.69,Covered,Correctly low,,Green
+EFIH|2025,2025,EFIH,e-finance for Digital and Financial Investments S.A.E.,Technology Services,Covered,0.0251,Low risk,2535.26,31.02,Covered,Correctly low,,Green
+EGAL|2025,2025,EGAL,Egypt Aluminum,Non-Energy Minerals,Covered,0.0204,Low risk,12666.11,15.3,Covered,Correctly low,,Green
+EGAS|2025,2025,EGAS,Egypt Gas Company SAE,Utilities,Distressed,0.4598,Watch,-543.23,2.56,Distressed,Caught,,Red
+EGCH|2025,2025,EGCH,Egyptian Chemical Industries,Process Industries,Distressed,0.3016,Watch,2040.56,1460.89,Covered,False alarm,,Red
+EGSA|2025,2025,EGSA,The Egyptian Satellite Company Nilesat,Consumer Services,Covered,0.0662,Low risk,33.25,0.22,Covered,Correctly low,,Green
+EGTS|2025,2025,EGTS,Egyptian Resorts Company (S.A.E),Utilities,Covered,0.1487,Watch,-83.62,,Covered,False alarm,,None
+ELEC|2025,2025,ELEC,Electro Cable Egypt,Producer Manufacturing,Covered,0.0802,Low risk,2815.02,2234.42,Covered,Correctly low,,None
+ELKA|2025,2025,ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate & Investment,Distressed,0.3392,Watch,271.73,233.16,Covered,False alarm,,Red
+ELNA|2025,2025,ELNA,El Nasr Manufacturing Agricultural Crops S.A.E,Process Industries,Covered,0.1521,Watch,-2.16,,Covered,False alarm,,None
+ELWA|2025,2025,ELWA,El Wadi for International and Investment Development SAE,Consumer Services,Covered,0.0872,Low risk,71.93,,Covered,Correctly low,,None
+EMFD|2025,2025,EMFD,Emaar Misr for Development Company (S.A.E.),Real Estate & Investment,Covered,0.0443,Low risk,6384.17,565.69,Covered,Correctly low,,Green
+ENGC|2025,2025,ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Producer Manufacturing,Covered,0.0474,Low risk,1759.98,460.48,Covered,Correctly low,,Green
+EPCO|2025,2025,EPCO,Egypt for Poultry,Process Industries,Covered,0.1388,Watch,-12.97,,Covered,False alarm,,None
+EPPK|2025,2025,EPPK,El Ahram Co. For Printing And Packaging SAE,Process Industries,Distressed,0.5535,High risk,-93.41,,Covered,False alarm,,Red
+ETEL|2025,2025,ETEL,Telecom Egypt Company,Communications,Covered,0.0885,Low risk,29553.64,12826.71,Covered,Correctly low,,None
+ETRS|2025,2025,ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,Transportation,Covered,0.0137,Low risk,74.09,10.16,Covered,Correctly low,,Green
+FERC|2025,2025,FERC,Ferchem Misr for fertilizers and chemicals S.A.E,Process Industries,Covered,0.0323,Low risk,3044.42,339.52,Covered,Correctly low,,Green
+FWRY|2025,2025,FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Technology Services,Covered,0.0197,Low risk,3063.44,78.59,Covered,Correctly low,,Green
+GBCO|2025,2025,GBCO,GB Corp,Distribution Services,Covered,0.0626,Low risk,6397.68,4287.13,Covered,Correctly low,,None
+GDWA|2025,2025,GDWA,Gadwa for Industrial Development,Producer Manufacturing,Covered,0.1013,Low risk,3374.6,2922.85,Covered,Correctly low,,None
+GGCC|2025,2025,GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Industrial Services,Distressed,0.4513,Watch,165.18,129.42,Covered,False alarm,,Red
+GIHD|2025,2025,GIHD,Gharbia Islamic Housing Development Company,Consumer Durables,Covered,0.0684,Low risk,2.18,,Covered,Correctly low,,None
+GMCI|2025,2025,GMCI,GMC Group For Industrial Commercial & Financial Investments,Distribution Services,Distressed,0.7269,High risk,-11.1,0.01,Distressed,Caught,,Red
+GOUR|2025,2025,GOUR,Gourmet Egypt.Com Foods,Retail Trade,Covered,0.0472,Low risk,277.92,37.78,Covered,Correctly low,,None
+GPIM|2025,2025,GPIM,GPI for Urban Growth,Real Estate & Investment,Covered,0.1655,Watch,15.35,,Covered,False alarm,,None
+GPPL|2025,2025,GPPL,Golden Pyramids Plaza S.A.E.,Real Estate & Investment,Covered,0.2026,Watch,32.21,22.38,Covered,False alarm,,None
+GSSC|2025,2025,GSSC,General Co. For Silos & Storage,Retail Trade,Covered,0.0699,Low risk,247.91,,Covered,Correctly low,,None
+GTWL|2025,2025,GTWL,Golden Textiles & Clothes Wool,Process Industries,Covered,0.1549,Watch,203.59,107.68,Covered,False alarm,,None
+HELI|2025,2025,HELI,Heliopolis Co. for Housing & Development,Consumer Durables,Covered,0.1204,Low risk,2740.9,113.66,Covered,Correctly low,,Green
+ICFC|2025,2025,ICFC,International Company for Fertilizers and Chemicals S.A.E,Process Industries,Covered,0.0412,Low risk,134.16,5.18,Covered,Correctly low,,Green
+ICID|2025,2025,ICID,International Co. For Investment & Development,Real Estate & Investment,Covered,0.0893,Low risk,0.18,,Covered,Correctly low,,None
+IFAP|2025,2025,IFAP,International Company for Agricultural Crops,Process Industries,Covered,0.0715,Low risk,33.99,36.07,Distressed,Missed,,Green
+INFI|2025,2025,INFI,Ismailia National Co. for Food Industries,Consumer Non-Durables,Covered,0.0141,Low risk,80.68,,Covered,Correctly low,,Green
+ISMA|2025,2025,ISMA,Ismailia / Misr Poultry Company S.A.E,Process Industries,Covered,0.0779,Low risk,38.66,,Covered,Correctly low,,None
+ISMQ|2025,2025,ISMQ,Iron & Steel for Mines & Quarries,Non-Energy Minerals,Covered,0.0457,Low risk,880.56,,Covered,Correctly low,,Green
+ISPH|2025,2025,ISPH,Ibnsina Pharma,Distribution Services,Covered,0.1132,Low risk,3542.11,2558.61,Covered,Correctly low,,None
+JUFO|2025,2025,JUFO,Juhayna Food Industries S.A.E.,Consumer Non-Durables,Covered,0.0386,Low risk,3557.49,1202.78,Covered,Correctly low,,Green
+KRDI|2025,2025,KRDI,AlKhair River for Development Agricultural Investment and Environmental Services,Real Estate & Investment,Covered,0.0858,Low risk,98.64,41.43,Covered,Correctly low,,Green
+KZPC|2025,2025,KZPC,Kafr El Zayat For Pesticides & Chemicals Co.(S.A.E),Process Industries,Covered,0.0823,Low risk,437.18,373.28,Covered,Correctly low,,None
+LCSW|2025,2025,LCSW,Lecico Egypt (S.A.E.),Producer Manufacturing,Covered,0.0497,Low risk,839.61,298.52,Covered,Correctly low,,None
+MASR|2025,2025,MASR,Madinet Masr For Housing and Development,Real Estate & Investment,Covered,0.0346,Low risk,4568.31,694.82,Covered,Correctly low,,Green
+MBEG|2025,2025,MBEG,M.B For Engineering & Contracting,Distribution Services,Covered,0.12,Low risk,70.86,34.89,Covered,Correctly low,,Green
+MBSC|2025,2025,MBSC,Misr Beni Suef Cement Co. S.A.E,Non-Energy Minerals,Covered,0.0173,Low risk,2557.63,,Covered,Correctly low,,None
+MCQE|2025,2025,MCQE,Misr Cement (Qena) Company (S.A.E),Non-Energy Minerals,Covered,0.1086,Low risk,3278.22,52.01,Covered,Correctly low,,None
+MCRO|2025,2025,MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,Health Technology,Distressed,0.4161,Watch,135.45,34.43,Covered,False alarm,,Red
+MEGM|2025,2025,MEGM,Middle East Glass Manufacturing Company S.A.E.,Process Industries,Covered,0.12,Low risk,1904.79,499.28,Covered,Correctly low,,Green
+MENA|2025,2025,MENA,Mena for Touristic & Real Estate Investment,Real Estate & Investment,Distressed,0.7309,High risk,-26.66,0.26,Distressed,Caught,,Red
+MEPA|2025,2025,MEPA,Medical Packaging Company,Process Industries,Covered,0.0339,Low risk,20.58,3.93,Covered,Correctly low,,None
+MFPC|2025,2025,MFPC,Misr Fertilizer Production Company,Process Industries,Covered,0.0232,Low risk,12864.43,7.07,Covered,Correctly low,,Green
+MFSC|2025,2025,MFSC,Egypt Free Shops Co.,Retail Trade,Covered,0.031,Low risk,484.92,,Covered,Correctly low,,None
+MHOT|2025,2025,MHOT,Misr Hotels Company,Consumer Services,Covered,0.0279,Low risk,1724.37,48.84,Covered,Correctly low,,Green
+MICH|2025,2025,MICH,Misr Chemical Industries Co.,Process Industries,Covered,0.0628,Low risk,609.48,33.25,Covered,Correctly low,,Green
+MILS|2025,2025,MILS,North Cairo Flour Mills,Process Industries,Covered,0.0884,Low risk,10.66,,Covered,Correctly low,,None
+MIPH|2025,2025,MIPH,MINAPHARM Pharmaceuticals,Health Technology,Covered,0.1492,Watch,1018.61,748.64,Covered,False alarm,,None
+MMAT|2025,2025,MMAT,Marsa Marsa Alam For Tourism Development SAE,Consumer Services,Covered,0.3174,Watch,-6.18,,Covered,False alarm,,None
+MOED|2025,2025,MOED,"The Egyptian Modern Education Systems, S.A.E.",Commercial Services,Covered,0.2269,Watch,9.35,0.01,Covered,False alarm,,None
+MOIL|2025,2025,MOIL,Maridive and Oil Services S.A.E.,Industrial Services,Covered,0.173,Watch,108.56,21.43,Covered,False alarm,,None
+MOSC|2025,2025,MOSC,Misr Oils & Soap,Process Industries,Covered,0.1686,Watch,75.07,,Covered,False alarm,,None
+MPCI|2025,2025,MPCI,Memphis Pharmaceuticals & Chemical Industries,Health Technology,Covered,0.0732,Low risk,542.53,13.51,Covered,Correctly low,,Green
+MPCO|2025,2025,MPCO,Mansoura Poultry co.S.A.E,Process Industries,Covered,0.0603,Low risk,-11.4,7.92,Distressed,Missed,,Green
+MPRC|2025,2025,MPRC,Egyptian Media Production City,Consumer Services,Covered,0.0407,Low risk,657.65,6.35,Covered,Correctly low,,Green
+MTIE|2025,2025,MTIE,MM Group for Industry and International Trade S.A.E.,Distribution Services,Covered,0.0162,Low risk,1465.91,57.03,Covered,Correctly low,,Green
+NAPR|2025,2025,NAPR,National Printing Company S.A.E.,Process Industries,Covered,0.1448,Watch,1229.36,760.18,Covered,False alarm,,None
+NARE|2025,2025,NARE,Naeem Real Estate Holding Group,Real Estate & Investment,Covered,0.0561,Low risk,98.36,0.5,Covered,Correctly low,,Green
+NCCW|2025,2025,NCCW,Nasr Company for Civil Works,Industrial Services,Distressed,0.634,High risk,-22.47,12.84,Distressed,Caught,,Red
+NDRL|2025,2025,NDRL,National Drilling Company,Industrial Services,Covered,0.0868,Low risk,10.15,,Covered,Correctly low,,None
+NEDA|2025,2025,NEDA,Northern Upper Egypt For Development & Agricultural Production Co.,Process Industries,Covered,0.112,Low risk,-12.24,,Covered,Correctly low,,None
+NHPS|2025,2025,NHPS,National Company for Housing Professional Syndicates SAE,Real Estate & Investment,Covered,0.117,Low risk,-9.27,,Covered,Correctly low,,None
+NINH|2025,2025,NINH,Nozha International Hospital,Health Services,Covered,0.0207,Low risk,138.17,,Covered,Correctly low,,None
+NIPH|2025,2025,NIPH,EI- Nile Co. for Pharmaceuticals and Chemical Industries,Health Technology,Covered,0.0704,Low risk,231.79,70.21,Covered,Correctly low,,Green
+OBRI|2025,2025,OBRI,El-Ebour Co. for Real Estate Investment S.A.E.,Real Estate & Investment,Covered,0.3032,Watch,41.18,8.42,Covered,False alarm,,None
+OCDI|2025,2025,OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate & Investment,Covered,0.0934,Low risk,5148.23,47.58,Covered,Correctly low,,Green
+OIH|2025,2025,OIH,Orascom Investment Holding S.A.E.,Communications,Distressed,0.7711,High risk,-311.54,592.15,Distressed,Caught,,Red
+OLFI|2025,2025,OLFI,Obour Land for Food Industries S.A.E.,Consumer Non-Durables,Covered,0.1299,Low risk,1377.73,326.6,Covered,Correctly low,,Green
+ORHD|2025,2025,ORHD,Orascom Development Egypt S.A.E.,Consumer Durables,Covered,0.0282,Low risk,7056.62,1834.36,Covered,Correctly low,,Green
+ORWE|2025,2025,ORWE,Oriental Weavers Carpets Company (S.A.E),Consumer Durables,Covered,0.0313,Low risk,2375.22,535.53,Covered,Correctly low,,Green
+PHAR|2025,2025,PHAR,Egyptian International Pharmaceutical Industries Company,Health Technology,Covered,0.1061,Low risk,2341.02,1275.31,Covered,Correctly low,,None
+PHDC|2025,2025,PHDC,Palm Hills Developments S.A.E.,Real Estate & Investment,Covered,0.0916,Low risk,8120.1,3347.49,Covered,Correctly low,,None
+PHTV|2025,2025,PHTV,Pyramisa Hotels & Resorts,Consumer Services,Covered,0.0178,Low risk,1171.35,0.11,Covered,Correctly low,,Green
+POUL|2025,2025,POUL,Cairo Poultry Company S.A.E.,Process Industries,Covered,0.0583,Low risk,2668.16,25.68,Covered,Correctly low,,Green
+PRCL|2025,2025,PRCL,The General Company for Ceramic and Porcelain Products,Retail Trade,Distressed,0.687,High risk,-19.89,77.89,Distressed,Caught,,Red
+PRDC|2025,2025,PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate & Investment,Distressed,0.4364,Watch,889.52,1137.95,Distressed,Caught,,Red
+RACC|2025,2025,RACC,Raya Customer Experience,Commercial Services,Covered,0.0711,Low risk,471.35,83.44,Covered,Correctly low,,Green
+RMDA|2025,2025,RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Health Technology,Covered,0.0501,Low risk,962.45,531.27,Covered,Correctly low,,None
+ROTO|2025,2025,ROTO,Rowad Tourism Company,Real Estate & Investment,Distressed,0.766,High risk,-9.82,3.55,Distressed,Caught,,Red
+RREI|2025,2025,RREI,Arab Real Estate Investment Co.,Consumer Durables,Covered,0.1295,Low risk,22.21,,Covered,Correctly low,,None
+RUBX|2025,2025,RUBX,Rubex International for Plastic and Acrylic Manufacturing,Consumer Durables,Covered,0.0711,Low risk,18.03,18.92,Distressed,Missed,,None
+SCEM|2025,2025,SCEM,Sinai Cement Co. (S.A.E),Non-Energy Minerals,Covered,0.0303,Low risk,3352.43,28.52,Covered,Correctly low,,None
+SCFM|2025,2025,SCFM,South Cairo and Giza Flour Mills and Bakeries Company,Process Industries,Covered,0.1582,Watch,-26.01,,Covered,False alarm,,None
+SCTS|2025,2025,SCTS,Suez Canal Company for Technology Settling (S.A.E),Commercial Services,Covered,0.0207,Low risk,1869.63,,Covered,Correctly low,,None
+SDTI|2025,2025,SDTI,SHARM DREAMS Co. for Touristic Investment S.A.E,Consumer Services,Covered,0.2478,Watch,253.29,107.84,Covered,False alarm,,Red
+SIPC|2025,2025,SIPC,Sabaa International Company for Pharmaceutical and Chemical Industry,Health Technology,Distressed,0.8653,High risk,12.34,2.11,Covered,False alarm,,Red
+SKPC|2025,2025,SKPC,Sidi Kerir Petrochemicals Co.,Process Industries,Covered,0.0525,Low risk,1068.89,374.82,Covered,Correctly low,,Green
+SMFR|2025,2025,SMFR,Samad Misr EGYFERT.S.A.E,Distribution Services,Covered,0.1955,Watch,1.8,,Covered,False alarm,,None
+SNFC|2025,2025,SNFC,Sharkia National Company for Food Security,Process Industries,Covered,0.1254,Low risk,-2.38,,Covered,Correctly low,,None
+SPHT|2025,2025,SPHT,El Shams Pyramids Co. For Hotels & Touristic Projects S.A.E,Consumer Services,Covered,0.1403,Watch,-0.38,,Covered,False alarm,,None
+SPIN|2025,2025,SPIN,Alexandria Spinning & Weaving Co.,Process Industries,Covered,0.2996,Watch,-15.54,30.56,Distressed,Caught,,None
+SUGR|2025,2025,SUGR,Delta Sugar Company,Process Industries,Covered,0.0738,Low risk,-74.6,730.94,Distressed,Missed,,Green
+SWDY|2025,2025,SWDY,El Sewedy Electric Company,Producer Manufacturing,Covered,0.0461,Low risk,25207.31,5858.44,Covered,Correctly low,,Green
+TALM|2025,2025,TALM,Taaleem Management Services Company S.A.E.,Consumer Services,Covered,0.0287,Low risk,835.2,152.04,Covered,Correctly low,,Green
+TAQA|2025,2025,TAQA,TAQA Arabia S.A.E.,Utilities,Covered,0.0357,Low risk,1703.76,,Covered,Correctly low,,None
+TMGH|2025,2025,TMGH,Talaat Moustafa Group Holding,Real Estate & Investment,Covered,0.1812,Watch,18374.34,3820.38,Covered,False alarm,,None
+TRTO|2025,2025,TRTO,Trans Oceans Tours,Commercial Services,Covered,0.0796,Low risk,7.08,,Covered,Correctly low,,Green
+UEFM|2025,2025,UEFM,Upper Egypt Mills Company J.S.C,Process Industries,Covered,0.0305,Low risk,273.85,4.02,Covered,Correctly low,,Green
+UEGC|2025,2025,UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Industrial Services,Covered,0.3475,Watch,489.37,471.68,Covered,False alarm,,Red
+UNIP|2025,2025,UNIP,Universal For Paper and Packaging Materials,Process Industries,Covered,0.2273,Watch,128.48,141.81,Distressed,Caught,,Red
+UNIT|2025,2025,UNIT,United Co. for Housing & Development - S.A.E.,Real Estate & Investment,Covered,0.1709,Watch,220.18,123.22,Covered,False alarm,,None
+WCDF|2025,2025,WCDF,Middle & West Delta Flour Mills,Process Industries,Covered,0.0179,Low risk,620.14,,Covered,Correctly low,,Green
+WKOL|2025,2025,WKOL,Wadi Kom Ombo For Land Reclamation Co.,Industrial Services,Covered,0.2258,Watch,137.72,0.02,Covered,False alarm,,None
+ZEOT|2025,2025,ZEOT,Extracted Oil & Derivatives Co.,Process Industries,Covered,0.2404,Watch,-3.54,,Covered,False alarm,,None
+ZMID|2025,2025,ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate & Investment,Covered,0.0324,Low risk,695.58,,Covered,Correctly low,,Green
+AALR|2026,2026,AALR,"General Company For Land Reclamation, Development & Reconstruction",Real Estate & Investment,Distressed,0.8693,High risk,,,,,30 June 2026,Red
+ABUK|2026,2026,ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Process Industries,Covered,0.0167,Low risk,,,,,30 June 2026,Green
+ACAMD|2026,2026,ACAMD,"Arab Co.,for asset management and development",Real Estate & Investment,Distressed,0.7782,High risk,,,,,31 December 2026,Red
+ACGC|2026,2026,ACGC,Arabia Cotton Ginning Company,Process Industries,Distressed,0.4346,Watch,,,,,30 June 2026,Red
+ADCI|2026,2026,ADCI,The Arab Drug Company,Health Technology,Covered,0.0464,Low risk,377.7,63.43,Covered,Correctly low,30 June 2026,Green
+AFMC|2026,2026,AFMC,Alexandria Flour Mills,Retail Trade,Covered,0.0782,Low risk,13.12,0.0,Covered,Correctly low,30 June 2026,None
+ALCN|2026,2026,ALCN,Alexandria Container&Cargo Handling Company,Transportation,Covered,0.0215,Low risk,,,,,30 June 2026,None
+ALRA|2026,2026,ALRA,Atlas for Investment & Food Industries,Consumer Non-Durables,Distressed,0.5335,High risk,,,,,31 December 2026,Red
+ALUM|2026,2026,ALUM,Arab Aluminum Company (S.A.E),Non-Energy Minerals,Covered,0.3934,Watch,,,,,31 December 2026,Red
+AMER|2026,2026,AMER,Amer Group Holding Company S.A.E.,Real Estate & Investment,Covered,0.3448,Watch,,,,,31 December 2026,Red
+AMES|2026,2026,AMES,Alexandria New Medical Center,Health Services,Covered,0.0207,Low risk,,,,,31 December 2026,Green
+AMII|2026,2026,AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,Distressed,0.4161,Watch,,,,,31 December 2026,Red
+AMOC|2026,2026,AMOC,Alexandria Mineral Oils Company,Energy Minerals,Covered,0.044,Low risk,,,,,30 June 2026,Green
+APSW|2026,2026,APSW,Unirab Polvara Spinning & Weaving Co.,Process Industries,Covered,0.1601,Watch,,,,,31 December 2026,None
+ARAB|2026,2026,ARAB,Arab Developers Holding,Real Estate & Investment,Distressed,0.5826,High risk,,,,,31 December 2026,Red
+ARCC|2026,2026,ARCC,Arabian Cement Company S.A.E.,Non-Energy Minerals,Covered,0.0293,Low risk,,,,,31 December 2026,Green
+AREH|2026,2026,AREH,Real Estate Egyptian Consortium S.A.E,Industrial Services,Covered,0.1763,Watch,,,,,31 December 2026,None
+ASCM|2026,2026,ASCM,"ASEC Company for Mining ASCOM, S.A.E",Non-Energy Minerals,Covered,0.2957,Watch,,,,,31 December 2026,Red
+ATQA|2026,2026,ATQA,Misr National Steel - Ataqa,Producer Manufacturing,Distressed,0.2297,Watch,,,,,31 December 2026,Red
+AXPH|2026,2026,AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Health Technology,Covered,0.0203,Low risk,672.5,0.0,Covered,Correctly low,30 June 2026,None
+BIOC|2026,2026,BIOC,GlaxoSmithKline S.A.E,Distribution Services,Covered,0.0694,Low risk,,,,,31 December 2026,Green
+CAED|2026,2026,CAED,Cairo Educational Services SAE,Consumer Services,Covered,0.051,Low risk,15.13,0.0,Covered,Correctly low,31 August 2026,Green
+CCRS|2026,2026,CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate & Investment,Covered,0.121,Watch,,,,,31 December 2026,None
+CEFM|2026,2026,CEFM,Middle Egypt Flour Mills,Process Industries,Covered,0.019,Low risk,,,,,30 June 2026,Green
+CERA|2026,2026,CERA,The Arab Ceramic Co.,Producer Manufacturing,Covered,0.3881,Watch,,,,,31 December 2026,Red
+CFGH|2026,2026,CFGH,Concrete Fashion Group For Commercial and Industrial investments S.A.E,Retail Trade,Covered,0.1998,Watch,,,,,31 December 2026,None
+CIRA|2026,2026,CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Consumer Services,Covered,0.0768,Low risk,2286.0,855.72,Covered,Correctly low,31 August 2026,None
+CLHO|2026,2026,CLHO,Cleopatra Hospitals Group S.A.E.,Health Services,Covered,0.0358,Low risk,,,,,31 December 2026,Green
+COPR|2026,2026,COPR,Copper for Commercial Investment & Real Estate Development,Real Estate & Investment,Covered,0.1104,Low risk,,,,,31 December 2026,None
+COSG|2026,2026,COSG,Cairo Oil & Soap Company,Consumer Non-Durables,Distressed,0.7826,High risk,,,,,31 December 2026,Red
+CPCI|2026,2026,CPCI,Kahira Pharmaceuticals & Chemical Industries Company,Health Technology,Covered,0.0396,Low risk,,,,,30 June 2026,Green
+CRST|2026,2026,CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,Covered,0.2109,Watch,,,,,31 December 2026,None
+CSAG|2026,2026,CSAG,Canal Shipping Agencies Company,Transportation,Covered,0.0717,Low risk,,,,,30 June 2026,None
+DAPH|2026,2026,DAPH,Development & Engineering Consultants,Real Estate & Investment,Covered,0.2403,Watch,,,,,31 December 2026,None
+DOMT|2026,2026,DOMT,Arabian Food Industries Company (DOMTY) - S.A.E,Consumer Non-Durables,Covered,0.1686,Watch,,,,,31 December 2026,Red
+DSCW|2026,2026,DSCW,Dice For Ready-Made Garments (SAE),Consumer Non-Durables,Covered,0.1118,Low risk,,,,,31 December 2026,None
+DTPP|2026,2026,DTPP,Delta Co. For Printing & Packaging S.A.E,Process Industries,Covered,0.0872,Low risk,,,,,31 December 2026,None
+EALR|2026,2026,EALR,Arab Company For Land Reclamation,Real Estate & Investment,Covered,0.2385,Watch,,,,,30 June 2026,None
+EAST|2026,2026,EAST,Eastern Company S.A.E,Consumer Non-Durables,Covered,0.0622,Low risk,,,,,30 June 2026,Green
+ECAP|2026,2026,ECAP,Al Ezz Ceramics & Porcelain Co.,Producer Manufacturing,Distressed,0.4557,Watch,,,,,31 December 2026,Red
+EDFM|2026,2026,EDFM,East Delta Flour Mills,Consumer Non-Durables,Covered,0.0364,Low risk,151.69,0.0,Covered,Correctly low,30 June 2026,Green
+EEII|2026,2026,EEII,Arab Engineering Industries,Electronic Technology,Covered,0.3368,Watch,,,,,31 December 2026,Red
+EFIC|2026,2026,EFIC,Egyptian Financial and Industrial SAE,Process Industries,Covered,0.109,Low risk,,,,,31 December 2026,None
+EFID|2026,2026,EFID,Edita Food Industries Company (S.A.E),Consumer Non-Durables,Covered,0.0331,Low risk,,,,,31 December 2026,Green
+EFIH|2026,2026,EFIH,e-finance for Digital and Financial Investments S.A.E.,Technology Services,Covered,0.0201,Low risk,,,,,31 December 2026,Green
+EGAL|2026,2026,EGAL,Egypt Aluminum,Non-Energy Minerals,Covered,0.0484,Low risk,19370.0,4.34,Covered,Correctly low,30 June 2026,Green
+EGAS|2026,2026,EGAS,Egypt Gas Company SAE,Utilities,Distressed,0.4692,Watch,,,,,31 December 2026,Red
+EGCH|2026,2026,EGCH,Egyptian Chemical Industries,Process Industries,Covered,0.1834,Watch,2332.0,1198.0,Covered,False alarm,30 June 2026,Red
+EGSA|2026,2026,EGSA,The Egyptian Satellite Company Nilesat,Consumer Services,Covered,0.0515,Low risk,,,,,31 December 2026,Green
+EGTS|2026,2026,EGTS,Egyptian Resorts Company (S.A.E),Utilities,Covered,0.0933,Low risk,,,,,31 December 2026,None
+EHDR|2026,2026,EHDR,Egyptians for Housing & Development Co.,Real Estate & Investment,Covered,0.0368,Low risk,,,,,31 December 2026,Green
+ELEC|2026,2026,ELEC,Electro Cable Egypt,Producer Manufacturing,Covered,0.2442,Watch,,,,,31 December 2026,Red
+ELKA|2026,2026,ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate & Investment,Covered,0.2459,Watch,,,,,31 December 2026,Red
+ELNA|2026,2026,ELNA,El Nasr Manufacturing Agricultural Crops S.A.E,Process Industries,Covered,0.1067,Low risk,,,,,31 March 2027,None
+ELWA|2026,2026,ELWA,El Wadi for International and Investment Development SAE,Consumer Services,Covered,0.038,Low risk,,,,,31 December 2026,None
+EMFD|2026,2026,EMFD,Emaar Misr for Development Company (S.A.E.),Real Estate & Investment,Covered,0.1113,Low risk,,,,,31 December 2026,Green
+ENGC|2026,2026,ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Producer Manufacturing,Covered,0.0444,Low risk,,,,,31 December 2026,Green
+EPCO|2026,2026,EPCO,Egypt for Poultry,Process Industries,Covered,0.0962,Low risk,,,,,31 December 2026,None
+EPPK|2026,2026,EPPK,El Ahram Co. For Printing And Packaging SAE,Process Industries,Covered,0.2858,Watch,,,,,31 December 2026,None
+ETEL|2026,2026,ETEL,Telecom Egypt Company,Communications,Covered,0.0664,Low risk,,,,,31 December 2026,None
+ETRS|2026,2026,ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,Transportation,Covered,0.1859,Watch,,,,,31 December 2026,None
+FERC|2026,2026,FERC,Ferchem Misr for fertilizers and chemicals S.A.E,Process Industries,Covered,0.086,Low risk,,,,,31 December 2026,Green
+FWRY|2026,2026,FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Technology Services,Covered,0.0392,Low risk,,,,,31 December 2026,Green
+GBCO|2026,2026,GBCO,GB Corp,Distribution Services,Covered,0.1196,Watch,,,,,31 December 2026,Red
+GDWA|2026,2026,GDWA,Gadwa for Industrial Development,Producer Manufacturing,Covered,0.2834,Watch,,,,,31 December 2026,Red
+GGCC|2026,2026,GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Industrial Services,Covered,0.3028,Watch,,,,,31 December 2026,Red
+GIHD|2026,2026,GIHD,Gharbia Islamic Housing Development Company,Consumer Durables,Covered,0.0484,Low risk,,,,,31 December 2026,Green
+GMCI|2026,2026,GMCI,GMC Group For Industrial Commercial & Financial Investments,Distribution Services,Distressed,0.8049,High risk,,,,,31 December 2026,Red
+GOUR|2026,2026,GOUR,Gourmet Egypt.Com Foods,Retail Trade,Covered,0.0451,Low risk,,,,,31 December 2026,Green
+GPIM|2026,2026,GPIM,GPI for Urban Growth,Real Estate & Investment,Covered,0.0488,Low risk,,,,,31 December 2026,Green
+GPPL|2026,2026,GPPL,Golden Pyramids Plaza S.A.E.,Real Estate & Investment,Covered,0.2067,Watch,,,,,31 December 2026,Red
+GSSC|2026,2026,GSSC,General Co. For Silos & Storage,Retail Trade,Covered,0.0521,Low risk,,,,,30 June 2026,None
+GTWL|2026,2026,GTWL,Golden Textiles & Clothes Wool,Process Industries,Covered,0.2058,Watch,,,,,31 December 2026,None
+HELI|2026,2026,HELI,Heliopolis Co. for Housing & Development,Consumer Durables,Covered,0.0624,Low risk,,,,,31 December 2026,Green
+ICFC|2026,2026,ICFC,International Company for Fertilizers and Chemicals S.A.E,Process Industries,Covered,0.0849,Low risk,,,,,31 December 2026,Green
+ICID|2026,2026,ICID,International Co. For Investment & Development,Real Estate & Investment,Covered,0.0651,Low risk,,,,,31 December 2026,Green
+IFAP|2026,2026,IFAP,International Company for Agricultural Crops,Process Industries,Distressed,0.3251,Watch,,,,,30 June 2026,Red
+INFI|2026,2026,INFI,Ismailia National Co. for Food Industries,Consumer Non-Durables,Covered,0.0423,Low risk,,,,,31 December 2026,None
+ISMA|2026,2026,ISMA,Ismailia / Misr Poultry Company S.A.E,Process Industries,Covered,0.0812,Low risk,,,,,31 December 2026,None
+ISMQ|2026,2026,ISMQ,Iron & Steel for Mines & Quarries,Non-Energy Minerals,Covered,0.02,Low risk,,,,,30 June 2026,Green
+ISPH|2026,2026,ISPH,Ibnsina Pharma,Distribution Services,Covered,0.1701,Watch,,,,,31 December 2026,Red
+JUFO|2026,2026,JUFO,Juhayna Food Industries S.A.E.,Consumer Non-Durables,Covered,0.066,Low risk,,,,,31 December 2026,None
+KRDI|2026,2026,KRDI,AlKhair River for Development Agricultural Investment and Environmental Services,Real Estate & Investment,Covered,0.1529,Watch,,,,,31 December 2026,None
+KZPC|2026,2026,KZPC,Kafr El Zayat For Pesticides & Chemicals Co.(S.A.E),Process Industries,Covered,0.3948,Watch,,,,,31 December 2026,Red
+LCSW|2026,2026,LCSW,Lecico Egypt (S.A.E.),Producer Manufacturing,Covered,0.1186,Watch,,,,,31 December 2026,None
+MASR|2026,2026,MASR,Madinet Masr For Housing and Development,Real Estate & Investment,Covered,0.0488,Low risk,,,,,31 December 2026,Green
+MBEG|2026,2026,MBEG,M.B For Engineering & Contracting,Distribution Services,Covered,0.2005,Watch,,,,,31 December 2026,None
+MBSC|2026,2026,MBSC,Misr Beni Suef Cement Co. S.A.E,Non-Energy Minerals,Covered,0.0271,Low risk,,,,,31 December 2026,None
+MCQE|2026,2026,MCQE,Misr Cement (Qena) Company (S.A.E),Non-Energy Minerals,Covered,0.0347,Low risk,,,,,31 December 2026,Green
+MCRO|2026,2026,MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,Health Technology,Covered,0.0613,Low risk,,,,,31 December 2026,None
+MEGM|2026,2026,MEGM,Middle East Glass Manufacturing Company S.A.E.,Process Industries,Covered,0.0674,Low risk,,,,,31 December 2026,Green
+MENA|2026,2026,MENA,Mena for Touristic & Real Estate Investment,Real Estate & Investment,Distressed,0.8949,High risk,,,,,31 December 2026,Red
+MEPA|2026,2026,MEPA,Medical Packaging Company,Process Industries,Covered,0.2038,Watch,,,,,31 December 2026,None
+MFPC|2026,2026,MFPC,Misr Fertilizer Production Company,Process Industries,Covered,0.0162,Low risk,,,,,31 December 2026,Green
+MFSC|2026,2026,MFSC,Egypt Free Shops Co.,Retail Trade,Covered,0.0341,Low risk,,,,,30 June 2026,None
+MHOT|2026,2026,MHOT,Misr Hotels Company,Consumer Services,Covered,0.0939,Low risk,,,,,30 June 2026,Green
+MICH|2026,2026,MICH,Misr Chemical Industries Co.,Process Industries,Covered,0.0466,Low risk,573.93,21.16,Covered,Correctly low,30 June 2026,Green
+MILS|2026,2026,MILS,North Cairo Flour Mills,Process Industries,Covered,0.0831,Low risk,,,,,30 June 2026,Green
+MIPH|2026,2026,MIPH,MINAPHARM Pharmaceuticals,Health Technology,Covered,0.2211,Watch,,,,,31 December 2026,Red
+MMAT|2026,2026,MMAT,Marsa Marsa Alam For Tourism Development SAE,Consumer Services,Covered,0.186,Watch,,,,,31 December 2026,None
+MOED|2026,2026,MOED,"The Egyptian Modern Education Systems, S.A.E.",Commercial Services,Covered,0.0997,Low risk,6.65,0.0,Covered,Correctly low,30 June 2026,Green
+MOIL|2026,2026,MOIL,Maridive and Oil Services S.A.E.,Industrial Services,Covered,0.0432,Low risk,,,,,31 December 2026,Green
+MOSC|2026,2026,MOSC,Misr Oils & Soap,Process Industries,Covered,0.0178,Low risk,,,,,30 June 2026,Green
+MPCI|2026,2026,MPCI,Memphis Pharmaceuticals & Chemical Industries,Health Technology,Covered,0.0461,Low risk,523.43,26.72,Covered,Correctly low,30 June 2026,Green
+MPCO|2026,2026,MPCO,Mansoura Poultry co.S.A.E,Process Industries,Distressed,0.729,High risk,,,,,31 December 2026,Red
+MPRC|2026,2026,MPRC,Egyptian Media Production City,Consumer Services,Covered,0.0258,Low risk,,,,,31 December 2026,Green
+MTIE|2026,2026,MTIE,MM Group for Industry and International Trade S.A.E.,Distribution Services,Covered,0.0279,Low risk,,,,,31 December 2026,Green
+NAPR|2026,2026,NAPR,National Printing Company S.A.E.,Process Industries,Covered,0.1384,Watch,,,,,31 December 2026,None
+NARE|2026,2026,NARE,Naeem Real Estate Holding Group,Real Estate & Investment,Covered,0.1671,Watch,,,,,31 December 2026,None
+NCCW|2026,2026,NCCW,Nasr Company for Civil Works,Industrial Services,Distressed,0.7218,High risk,,,,,31 December 2026,Red
+NDRL|2026,2026,NDRL,National Drilling Company,Industrial Services,Covered,0.0326,Low risk,,,,,31 December 2026,None
+NEDA|2026,2026,NEDA,Northern Upper Egypt For Development & Agricultural Production Co.,Process Industries,Covered,0.0645,Low risk,,,,,31 December 2026,None
+NHPS|2026,2026,NHPS,National Company for Housing Professional Syndicates SAE,Real Estate & Investment,Covered,0.0898,Low risk,,,,,31 December 2026,None
+NINH|2026,2026,NINH,Nozha International Hospital,Health Services,Covered,0.0236,Low risk,,,,,31 December 2026,None
+NIPH|2026,2026,NIPH,EI- Nile Co. for Pharmaceuticals and Chemical Industries,Health Technology,Covered,0.1035,Low risk,535.19,222.4,Covered,Correctly low,30 June 2026,Green
+OBRI|2026,2026,OBRI,El-Ebour Co. for Real Estate Investment S.A.E.,Real Estate & Investment,Covered,0.2432,Watch,,,,,31 December 2026,None
+OCDI|2026,2026,OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate & Investment,Covered,0.0675,Low risk,,,,,31 December 2026,Green
+OIH|2026,2026,OIH,Orascom Investment Holding S.A.E.,Communications,Distressed,0.5642,High risk,,,,,31 December 2026,Red
+OLFI|2026,2026,OLFI,Obour Land for Food Industries S.A.E.,Consumer Non-Durables,Covered,0.0905,Low risk,,,,,31 December 2026,Green
+ORHD|2026,2026,ORHD,Orascom Development Egypt S.A.E.,Consumer Durables,Covered,0.0607,Low risk,,,,,31 December 2026,Green
+ORWE|2026,2026,ORWE,Oriental Weavers Carpets Company (S.A.E),Consumer Durables,Covered,0.0663,Low risk,,,,,31 December 2026,Green
+PHAR|2026,2026,PHAR,Egyptian International Pharmaceutical Industries Company,Health Technology,Covered,0.087,Low risk,,,,,31 December 2026,None
+PHDC|2026,2026,PHDC,Palm Hills Developments S.A.E.,Real Estate & Investment,Covered,0.1104,Low risk,,,,,31 December 2026,None
+PHTV|2026,2026,PHTV,Pyramisa Hotels & Resorts,Consumer Services,Covered,0.0162,Low risk,,,,,31 December 2026,Green
+POUL|2026,2026,POUL,Cairo Poultry Company S.A.E.,Process Industries,Covered,0.0625,Low risk,,,,,31 December 2026,Green
+PRCL|2026,2026,PRCL,The General Company for Ceramic and Porcelain Products,Retail Trade,Distressed,0.6579,High risk,-60.32,34.09,Distressed,Caught,30 June 2026,Red
+PRDC|2026,2026,PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate & Investment,Distressed,0.468,Watch,,,,,31 December 2026,Red
+RACC|2026,2026,RACC,Raya Customer Experience,Commercial Services,Covered,0.072,Low risk,,,,,31 December 2026,Green
+RMDA|2026,2026,RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Health Technology,Covered,0.0804,Low risk,,,,,31 December 2026,None
+ROTO|2026,2026,ROTO,Rowad Tourism Company,Real Estate & Investment,Distressed,0.7922,High risk,,,,,31 December 2026,Red
+RREI|2026,2026,RREI,Arab Real Estate Investment Co.,Consumer Durables,Covered,0.0554,Low risk,,,,,31 December 2026,Green
+RUBX|2026,2026,RUBX,Rubex International for Plastic and Acrylic Manufacturing,Consumer Durables,Distressed,0.5288,High risk,,,,,31 December 2026,Red
+SCEM|2026,2026,SCEM,Sinai Cement Co. (S.A.E),Non-Energy Minerals,Covered,0.0334,Low risk,,,,,31 December 2026,None
+SCFM|2026,2026,SCFM,South Cairo and Giza Flour Mills and Bakeries Company,Process Industries,Covered,0.0994,Low risk,,,,,30 June 2026,None
+SCTS|2026,2026,SCTS,Suez Canal Company for Technology Settling (S.A.E),Commercial Services,Covered,0.019,Low risk,2340.0,0.0,Covered,Correctly low,31 August 2026,None
+SDTI|2026,2026,SDTI,SHARM DREAMS Co. for Touristic Investment S.A.E,Consumer Services,Covered,0.1326,Watch,,,,,31 December 2026,None
+SIPC|2026,2026,SIPC,Sabaa International Company for Pharmaceutical and Chemical Industry,Health Technology,Covered,0.0821,Low risk,,,,,31 December 2026,None
+SKPC|2026,2026,SKPC,Sidi Kerir Petrochemicals Co.,Process Industries,Covered,0.1043,Low risk,,,,,31 December 2026,None
+SMFR|2026,2026,SMFR,Samad Misr EGYFERT.S.A.E,Distribution Services,Covered,0.1611,Watch,,,,,31 December 2026,None
+SNFC|2026,2026,SNFC,Sharkia National Company for Food Security,Process Industries,Covered,0.0829,Low risk,,,,,31 December 2026,None
+SPHT|2026,2026,SPHT,El Shams Pyramids Co. For Hotels & Touristic Projects S.A.E,Consumer Services,Covered,0.1232,Watch,,,,,31 December 2026,None
+SPIN|2026,2026,SPIN,Alexandria Spinning & Weaving Co.,Process Industries,Distressed,0.6917,High risk,,,,,30 June 2026,Red
+SUGR|2026,2026,SUGR,Delta Sugar Company,Process Industries,Distressed,0.509,High risk,,,,,31 December 2026,Red
+SWDY|2026,2026,SWDY,El Sewedy Electric Company,Producer Manufacturing,Covered,0.053,Low risk,,,,,31 December 2026,Green
+TALM|2026,2026,TALM,Taaleem Management Services Company S.A.E.,Consumer Services,Covered,0.0385,Low risk,1059.0,528.99,Covered,Correctly low,31 August 2026,Green
+TAQA|2026,2026,TAQA,TAQA Arabia S.A.E.,Utilities,Covered,0.0504,Low risk,,,,,31 December 2026,None
+TMGH|2026,2026,TMGH,Talaat Moustafa Group Holding,Real Estate & Investment,Covered,0.0805,Low risk,,,,,31 December 2026,Green
+TRTO|2026,2026,TRTO,Trans Oceans Tours,Commercial Services,Covered,0.036,Low risk,,,,,31 December 2026,Green
+UEFM|2026,2026,UEFM,Upper Egypt Mills Company J.S.C,Process Industries,Covered,0.0523,Low risk,221.16,0.0,Covered,Correctly low,30 June 2026,Green
+UEGC|2026,2026,UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Industrial Services,Covered,0.3503,Watch,,,,,31 December 2026,Red
+UNIP|2026,2026,UNIP,Universal For Paper and Packaging Materials,Process Industries,Distressed,0.3718,Watch,,,,,31 December 2026,Red
+UNIT|2026,2026,UNIT,United Co. for Housing & Development - S.A.E.,Real Estate & Investment,Covered,0.1975,Watch,,,,,31 December 2026,None
+WCDF|2026,2026,WCDF,Middle & West Delta Flour Mills,Process Industries,Covered,0.0154,Low risk,643.17,0.0,Covered,Correctly low,30 June 2026,Green
+WKOL|2026,2026,WKOL,Wadi Kom Ombo For Land Reclamation Co.,Industrial Services,Covered,0.0266,Low risk,,,,,30 June 2026,Green
+ZEOT|2026,2026,ZEOT,Extracted Oil & Derivatives Co.,Process Industries,Covered,0.2047,Watch,89.65,0.0,Covered,False alarm,30 June 2026,None
+ZMID|2026,2026,ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate & Investment,Covered,0.0179,Low risk,,,,,31 December 2026,Green

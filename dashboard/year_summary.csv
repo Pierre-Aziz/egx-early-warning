@@ -1,0 +1,4 @@
+year,watch_line,high_line,companies,distressed,flagged,caught,missed,false_alarm,new_cases,new_caught,roc_auc,pr_auc,trained_on
+2024,0.1728,0.5,161,24,26,14,10,12,11,3,0.866,0.6,FY2021 to FY2022
+2025,0.1318,0.5,155,23,57,18,5,39,11,6,0.843,0.589,FY2021 to FY2023
+2026,0.1152,0.5,156,,,,,,,,,,FY2021 to FY2024

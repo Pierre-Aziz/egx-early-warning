@@ -1,0 +1,1014 @@
+<!-- Design: a research workspace. Controls live in the side rail; content is ruled sections and tables, with no cards. Red, amber and grey mean risk level only; blue marks the selected item and the model. -->
+<link rel="stylesheet" href="fonts.css">
+<style>#dash-root { --dash-gutter: 0; }
+.ew { container: ew / inline-size; color-scheme: light; font-family: 'EGX Plex', 'IBM Plex Sans', 'Segoe UI', Arial, sans-serif; font-size: 14px; line-height: 1.45; color: var(--ink); background: var(--bg); font-variant-numeric: tabular-nums;
+  --bg: #fff; --ink: #161b22; --soft: #56606d; --line: #dce1e6; --rule: #161b22; --wash: #f4f6f8; --track: #e6eaee; --hoverw: #f0f3f6;
+  --acc: #1b5e85; --high: #b32a22; --watch: #cf8a12; --low: #94a1ae; --hight: #f8e3e0; --watcht: #fbefd5; --hightx: #8f1d17; --watchtx: #7a4d00; --good: #1f6b45; --goodc: #2f8a5b;
+  --rail: #14202b; --railink: #e8edf1; --railsoft: #9fadb9; --railline: #2b3a47; --railfield: #1d2c39; --railon: #243544;
+  --grid: #e8ecef; --axis: #a9b3bd; --refline: #56606d; --pop: #fff; --popsh: 0 6px 20px rgb(15 25 35 / .18);
+  --color-fg: var(--ink); --color-fg-muted: var(--soft); --color-panel: var(--bg); --cds-text-secondary: var(--soft); --cds-chart-grid: var(--grid); --cds-chart-axis: var(--axis); --cds-chart-reference: var(--refline); }
+.ew.t-dark { color-scheme: dark; --bg: #10161c; --ink: #e9eef2; --soft: #9aa8b4; --line: #27323c; --rule: #6d7b88; --wash: #161e26; --track: #2a3540; --hoverw: #1a242d;
+  --acc: #63a8d3; --high: #e0665b; --watch: #dfa53c; --low: #6d7b88; --hight: #43211f; --watcht: #3f3115; --hightx: #ffb9b2; --watchtx: #f5cf86; --good: #7cc79c; --goodc: #4fae7c;
+  --rail: #0b1015; --railline: #222d37; --railfield: #151e26; --railon: #1c2832; --grid: #222d37; --axis: #56636f; --refline: #9aa8b4; --pop: #1b252e; --popsh: 0 6px 20px rgb(0 0 0 / .5); }
+.ew h1, .ew h2, .ew h3, .ew p, .ew dl, .ew dd { margin: 0; }
+.ew button, .ew input, .ew select { font: inherit; color: inherit; letter-spacing: inherit; }
+.ew button { cursor: pointer; }
+.ew :is(button, input, select, summary):focus-visible { outline: 2px solid var(--acc); outline-offset: 2px; }
+.ew .rail :is(button, input, select):focus-visible { outline-color: #8cc4e6; }
+.ew .muted { color: var(--soft); }
+.ew .num { text-align: right; }
+.ew [hidden] { display: none !important; }
+
+/* frame */
+.ew .app { display: grid; grid-template-columns: 252px minmax(0, 1fr); min-height: 100vh; }
+.ew .rail { background: var(--rail); color: var(--railink); }
+.ew .stick { position: sticky; top: 0; max-height: 100vh; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--railline) transparent; padding: 20px 0 16px; }
+.ew .brand { padding: 0 20px 18px; }
+.ew .brand h1 { font-size: 17px; line-height: 1.25; font-weight: 600; }
+.ew .brand p { font-size: 13px; color: var(--railsoft); margin-top: 2px; }
+.ew .nav { display: block; border-top: 1px solid var(--railline); padding: 8px 0; }
+.ew .nav button { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; width: 100%; border: 0; background: none; text-align: left; padding: 8px 20px; color: #c9d3db; }
+.ew .nav button:hover { background: var(--railfield); color: #fff; }
+.ew .nav button.on { background: var(--railon); color: #fff; font-weight: 600; box-shadow: inset 3px 0 0 #7fb9dc; }
+.ew .nav button:focus-visible { outline-offset: -3px; }
+.ew .nav span { color: var(--railsoft); font-weight: 400; font-size: 13px; }
+.ew .ctl { border-top: 1px solid var(--railline); padding: 16px 20px; display: grid; gap: 14px; }
+.ew .ctl h2 { font-size: 14px; font-weight: 600; }
+.ew .ctl .top { display: flex; justify-content: space-between; align-items: baseline; }
+.ew .link { border: 0; background: none; padding: 0; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.ew .rail .link { color: var(--railsoft); font-size: 13px; } .ew .rail .link:hover { color: #fff; }
+.ew .ctl .lab { display: block; font-size: 13px; color: var(--railsoft); margin-bottom: 5px; }
+.ew .ctl :is(input[type=search], select) { width: 100%; box-sizing: border-box; height: 34px; border: 1px solid #3a4b5a; border-radius: 3px; background-color: var(--railfield); color: var(--railink); padding: 0 9px; }
+.ew .ctl select option { background: #1d2c39; color: #e8edf1; }
+.ew .ctl input[type=search]::placeholder { color: #8897a4; opacity: 1; }
+.ew .sug { display: grid; margin-top: 4px; border: 1px solid var(--railline); border-radius: 3px; background: var(--railfield); } .ew .sug:empty { display: none; }
+.ew .sug button { border: 0; background: none; text-align: left; padding: 7px 9px; min-width: 0; } .ew .sug button:hover, .ew .sug button:focus-visible { background: var(--railon); }
+.ew .sug b { font-weight: 600; } .ew .sug small { display: block; font-size: 12px; color: var(--railsoft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ew .sug p { padding: 7px 9px; font-size: 13px; color: var(--railsoft); }
+.ew .ck { display: grid; grid-template-columns: 16px minmax(0, 1fr) auto; gap: 9px; align-items: center; padding: 3px 0; cursor: pointer; }
+.ew .ck input { width: 15px; height: 15px; margin: 0; accent-color: var(--c); } .ew .ck span:last-child { color: var(--railsoft); font-size: 13px; }
+.ew .ctl .note { font-size: 13px; color: var(--railsoft); } .ew .ctl .note b { color: var(--railink); font-weight: 600; }
+.ew input[type=range] { width: 100%; margin: 0; accent-color: var(--acc); } .ew .rail input[type=range] { accent-color: #7fb9dc; }
+.ew .ctl .top b { font-weight: 600; }
+.ew .rfoot { border-top: 1px solid var(--railline); padding: 14px 20px 0; font-size: 12px; line-height: 1.5; color: var(--railsoft); display: grid; gap: 8px; justify-items: start; }
+.ew .mob { display: none; }
+
+/* page */
+.ew main { padding: 28px 32px 36px; min-width: 0; max-width: 1320px; box-sizing: border-box; }
+.ew .lead { font-size: 27px; line-height: 1.25; font-weight: 500; letter-spacing: -.012em; max-width: 31em; text-wrap: pretty; }
+.ew .sub { margin-top: 8px; max-width: 74ch; color: var(--soft); font-size: 15px; } .ew .sub b { color: var(--ink); font-weight: 500; }
+.ew .sec { border-top: 1px solid var(--rule); padding-top: 12px; margin-top: 32px; min-width: 0; }
+.ew .split { display: grid; gap: 0 40px; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .ew .split.a { grid-template-columns: minmax(0, 11fr) minmax(0, 17fr); }
+.ew .h { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 24px; margin-bottom: 14px; }
+.ew .h > div:first-child { min-width: 0; flex: 1 1 260px; }
+.ew .h h2 { font-size: 16px; line-height: 1.35; font-weight: 600; } .ew .h p { color: var(--soft); font-size: 13px; max-width: 76ch; margin-top: 2px; text-wrap: pretty; }
+.ew .opt { display: flex; gap: 16px; } .ew .opt button { border: 0; border-bottom: 2px solid transparent; background: none; padding: 2px 0 3px; color: var(--soft); white-space: nowrap; }
+.ew .opt button:hover { color: var(--ink); } .ew .opt button.on { color: var(--ink); font-weight: 600; border-bottom-color: var(--acc); }
+.ew .btn { border: 1px solid var(--axis); background: var(--bg); border-radius: 3px; padding: 6px 12px; } .ew .btn:hover { background: var(--wash); border-color: var(--soft); }
+.ew .more { margin-top: 14px; }
+.ew .foot { border-top: 1px solid var(--line); margin-top: 40px; padding-top: 12px; color: var(--soft); font-size: 13px; max-width: 100ch; }
+
+/* charts */
+.ew .chart { position: relative; } .ew .chart svg { display: block; } .ew .chart svg text { fill: var(--soft); font-size: 12px; font-family: inherit; }
+.ew .chart svg text.v { fill: var(--ink); font-size: 20px; font-weight: 500; } .ew .chart svg text.n { fill: var(--ink); font-size: 13px; }
+.ew .zones { display: grid; grid-template-columns: 33.9fr 36.8fr 29.3fr; }
+.ew .zone { padding: 0 6px 8px 9px; border-left: 1px solid var(--axis); min-width: 0; line-height: 1.35; } .ew .zone b { font-weight: 600; } .ew .zone small { display: block; color: var(--soft); font-size: 12px; }
+.ew .field { min-height: 190px; } .ew .field .mk { cursor: pointer; } .ew .field svg text.tk { fill: var(--ink); font-size: 11.5px; font-weight: 500; pointer-events: none; }
+.ew .key { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--soft); } .ew .key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; background: var(--soft); border-radius: 50%; } .ew .key i.sq { border-radius: 0; }
+.ew .tip { position: absolute; pointer-events: none; background: var(--pop); border: 1px solid var(--line); box-shadow: var(--popsh); border-radius: 3px; padding: 7px 10px; font-size: 13px; max-width: 230px; z-index: 6; } .ew .tip b { display: block; font-weight: 600; } .ew .tip span { color: var(--soft); }
+
+/* tables */
+.ew .tbl { overflow-x: auto; }
+.ew table { width: 100%; border-collapse: collapse; }
+.ew th { text-align: left; color: var(--soft); font-weight: 500; font-size: 13px; line-height: 1.3; padding: 6px 10px 7px; border-bottom: 1px solid var(--axis); vertical-align: bottom; }
+.ew td { padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.ew tr > :first-child { padding-left: 0; } .ew tr > :last-child { padding-right: 0; }
+.ew th.num { text-align: right; } .ew :is(th, td).c { text-align: center; padding-left: 1px; padding-right: 1px; }
+.ew th button { border: 0; background: none; padding: 0; text-align: inherit; color: inherit; font-weight: 500; } .ew th button:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.ew th[aria-sort=ascending] button::after { content: " \2191"; } .ew th[aria-sort=descending] button::after { content: " \2193"; } .ew th[aria-sort=ascending] button, .ew th[aria-sort=descending] button { color: var(--ink); font-weight: 600; }
+.ew tr.go { cursor: pointer; } .ew tr.go:hover td { background: var(--hoverw); } .ew tr.me td { background: var(--wash); font-weight: 600; }
+.ew .fm { display: block; border: 0; background: none; padding: 0; text-align: left; max-width: 100%; } .ew .fm b { font-weight: 600; } .ew .fm small { display: block; color: var(--soft); font-size: 13px; line-height: 1.3; font-weight: 400; } .ew tr.go:hover .fm b { text-decoration: underline; text-underline-offset: 3px; }
+.ew .cv { display: block; min-width: 44px; padding: 5px 2px; font-size: 13px; background: var(--wash); white-space: nowrap; } .ew .cv.bad { background: var(--hight); color: var(--hightx); font-weight: 600; } .ew .cv.thin { background: var(--watcht); color: var(--watchtx); } .ew .cv.none { background: none; color: var(--soft); }
+.ew .pb { display: grid; grid-template-columns: minmax(36px, 1fr) 40px; align-items: center; gap: 10px; min-width: 110px; } .ew .pb span { height: 6px; background: var(--track); } .ew .pb i { display: block; height: 100%; } .ew .pb b { text-align: right; font-weight: 600; }
+.ew .tag { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; } .ew .tag::before { content: ""; width: 9px; height: 9px; background: var(--c, var(--low)); flex: none; }
+.ew .nw { white-space: nowrap; } .ew .banded { border-top: 0; padding-top: 0; }
+.ew .band { display: flex; align-items: center; gap: 14px; padding: 12px 16px; margin-bottom: 8px; border-left: 5px solid var(--bc); background: color-mix(in srgb, var(--bc) 11%, var(--bg)); } .ew .band.red { --bc: var(--high); } .ew .band.green { --bc: var(--goodc); }
+.ew .band > div { flex: 1; min-width: 0; } .ew .band h2 { color: var(--ink); } .ew .band p { margin-top: 2px; color: var(--soft); font-size: 13px; max-width: 80ch; } .ew .band strong { font-size: 30px; font-weight: 500; line-height: 1; color: var(--ink); }
+.ew .fl { width: 20px; height: 24px; flex: none; stroke: var(--bc); stroke-width: 2; fill: none; } .ew .fl .fill { fill: var(--bc); }
+.ew .fbar { display: flex; gap: 2px; margin: 20px 0 0; } .ew .fbar span { flex: 1 1 0; min-width: 62px; padding-top: 8px; border-top: 8px solid var(--low); font-size: 13px; color: var(--soft); } .ew .fbar span.red { border-color: var(--high); } .ew .fbar span.green { border-color: var(--goodc); } .ew .fbar b { color: var(--ink); font-size: 15px; font-weight: 600; }
+.ew .good-t { color: var(--good); font-weight: 600; } .ew .signs { max-width: 420px; } .ew .rules td.wrap:nth-child(2) { white-space: normal; } .ew .rules td:first-child { white-space: nowrap; } .ew .flagline { font-size: 16px; margin: 14px 0 0; max-width: 90ch; } .ew .bad-t { color: var(--hightx); font-weight: 600; }
+.ew .stackbar { display: flex; gap: 1px; height: 12px; } .ew .stackbar i { display: block; }
+
+/* year, answers, rules */
+.ew .years { display: flex; align-items: baseline; gap: 18px; padding-bottom: 14px; margin-bottom: 22px; border-bottom: 1px solid var(--line); font-size: 16px; } .ew .years > span { color: var(--soft); } .ew .years .opt { gap: 26px; } .ew .years small { font-size: 13px; font-weight: 400; color: var(--soft); }
+.ew .answers { margin-bottom: 20px; } .ew .answers h3 { font-size: 16px; font-weight: 600; } .ew .answers p { margin-top: 3px; max-width: 62ch; } .ew .para { max-width: 82ch; margin-bottom: 14px; }
+.ew .rules td { vertical-align: top; } .ew .rules td:nth-child(2) { white-space: nowrap; } .ew .fine { margin-top: 10px; color: var(--soft); font-size: 13px; max-width: 90ch; } .ew .fine:empty { display: none; }
+.ew .ctl .lab.row { display: flex; justify-content: space-between; } .ew .ctl .lab b { color: var(--railink); font-weight: 600; }
+.ew .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; } .ew .scen { margin-top: 16px; max-width: 760px; }
+
+/* company */
+.ew .prof { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 40px; align-items: end; margin-top: 14px; } .ew .prof h2 { font-size: 27px; line-height: 1.2; font-weight: 500; letter-spacing: -.012em; text-wrap: balance; } .ew .prof .muted { margin-top: 4px; }
+.ew .prob { text-align: right; } .ew .prob strong { display: block; font-size: 44px; line-height: 1; font-weight: 500; letter-spacing: -.025em; } .ew .prob > span { font-size: 14px; } .ew .prob small { display: block; color: var(--soft); font-size: 13px; margin-bottom: 6px; white-space: nowrap; } .ew .probs { display: flex; gap: 36px; }
+.ew .verd { margin-top: 16px; font-size: 16px; max-width: 70ch; text-wrap: pretty; }
+.ew .gauge { position: relative; height: 8px; margin: 22px 0 44px; display: flex; gap: 1px; } .ew .gauge i { height: 100%; } .ew .gauge u { position: absolute; top: -6px; width: 3px; height: 20px; margin-left: -1px; background: var(--ink); box-shadow: 0 0 0 2px var(--bg); }   .ew .gauge em { position: absolute; top: -4px; width: 12px; height: 12px; margin-left: -8px; border: 2px solid var(--ink); background: var(--bg); border-radius: 50%; } .ew .gauge s { position: absolute; top: 14px; transform: translateX(-50%); font-size: 12px; color: var(--soft); text-decoration: none; white-space: nowrap; } .ew .gauge s:first-of-type { transform: none; } .ew .gauge s:last-of-type { transform: translateX(-100%); }
+.ew .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--rule); } .ew .facts > div { padding: 12px 16px 14px; border-left: 1px solid var(--line); } .ew .facts > div:first-child { padding-left: 0; border-left: 0; }
+.ew .facts span { display: block; } .ew .facts :is(.k, .b) { color: var(--soft); font-size: 13px; line-height: 1.35; } .ew .facts .v { font-size: 21px; font-weight: 500; line-height: 1.4; }
+.ew .why { display: grid; gap: 14px; } .ew .why .r { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 10px; } .ew .why b { font-weight: 600; } .ew .why .tr { grid-column: 1 / 3; position: relative; height: 8px; background: var(--wash); } .ew .why .tr i { position: absolute; top: 0; height: 100%; } .ew .why .tr::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--refline); }
+
+.ew .split.c { grid-template-columns: minmax(0, 11fr) minmax(0, 17fr); align-items: start; } .ew .h p b { color: var(--ink); font-weight: 600; }
+.ew [data-source=moves] tr > :last-child { padding-right: 10px; } .ew .mv.up { background: var(--hight); color: var(--hightx); font-weight: 600; } .ew .mv.dn { background: color-mix(in srgb, var(--goodc) 14%, var(--bg)); color: var(--good); font-weight: 600; }
+.ew .firmbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; } .ew .prob small.chg { margin: 4px 0 0; }
+.ew .addbox { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 20px; } .ew .addbox input { width: 240px; height: 34px; box-sizing: border-box; border: 1px solid var(--axis); border-radius: 3px; background: var(--bg); color: var(--ink); padding: 0 9px; }
+/* rates */
+.ew .slide { display: grid; grid-template-columns: auto minmax(160px, 1fr) 72px; gap: 16px; align-items: center; margin-top: 20px; max-width: 760px; } .ew .slide b { font-size: 18px; font-weight: 600; text-align: right; white-space: nowrap; }
+.ew .scroll { max-height: 420px; overflow: auto; } .ew .scroll.tall { max-height: 720px; } .ew .scroll th { position: sticky; top: 0; background: var(--bg); }
+.ew .minis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 32px; } .ew .mini .v { font-size: 22px; font-weight: 500; line-height: 1.35; } .ew .mini .b { color: var(--soft); font-size: 13px; margin-bottom: 8px; }
+.ew details { margin-top: 16px; } .ew summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; } .ew details .tbl { margin-top: 10px; } .ew .decs td { vertical-align: top; }
+
+@container ew (max-width: 1180px) { .ew .app { grid-template-columns: 224px minmax(0, 1fr); } .ew :is(.brand, .ctl, .rfoot) { padding-left: 16px; padding-right: 16px; } .ew .nav button { padding-left: 16px; padding-right: 16px; } .ew main { padding: 24px 24px 32px; } .ew .split, .ew .split.a, .ew .split.c, .ew .pair { grid-template-columns: minmax(0, 1fr); row-gap: 20px; } .ew .split:not(.c) { row-gap: 0; } .ew .two, .ew .answers { row-gap: 20px; } .ew .hide-m { display: none; } .ew .minis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container ew (max-width: 860px) { .ew .hide-t { display: none; } .ew .lead, .ew .prof h2 { font-size: 23px; } .ew .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ew .facts > div:nth-child(3) { padding-left: 0; border-left: 0; } .ew .facts > div:nth-child(n+3) { border-top: 1px solid var(--line); } }
+@container ew (max-width: 680px) {
+  .ew .app { display: block; } .ew .stick { position: static; max-height: none; padding: 14px 0 0; } .ew .brand { padding: 0 16px 10px; display: flex; justify-content: space-between; align-items: center; gap: 12px; } .ew .brand p { display: none; }
+  .ew .mob { display: block; border: 1px solid #3a4b5a; border-radius: 3px; background: var(--railfield); padding: 6px 12px; color: var(--railink); }
+  .ew .nav { display: flex; overflow-x: auto; scrollbar-width: none; padding: 0 8px; } .ew .nav button { width: auto; padding: 10px 8px; white-space: nowrap; } .ew .nav button.on { box-shadow: inset 0 -3px 0 #7fb9dc; background: none; } .ew .nav span { display: none; }
+  .ew .panel { display: none; } .ew .panel.open { display: block; } .ew .rfoot { padding-bottom: 14px; }
+  .ew main { padding: 20px 16px 28px; } .ew .lead, .ew .prof h2 { font-size: 21px; } .ew .hide-s { display: none; } .ew .sec { margin-top: 26px; }
+  .ew td, .ew th { padding-left: 6px; padding-right: 6px; } .ew .pb { grid-template-columns: 1fr; min-width: 40px; } .ew .pb span { display: none; } .ew .cv { min-width: 40px; }
+  .ew .prof { grid-template-columns: minmax(0, 1fr); } .ew .prob { text-align: left; } .ew .years { gap: 12px; } .ew .years > span { display: none; } .ew .years .opt { gap: 18px; } .ew .years small { display: block; } .ew .h .opt { flex-wrap: wrap; gap: 6px 14px; } .ew .prob strong { font-size: 34px; } .ew .slide { grid-template-columns: 1fr auto; } .ew .slide input { grid-column: 1 / 3; grid-row: 2; }
+}
+@media print { .ew .app { display: block; } .ew .rail { display: none; } .ew .more { display: none; } .ew [data-pane] + [data-pane] { break-before: page; } }
+</style>
+
+<div class="ew"><div class="app">
+  <aside class="rail"><div class="stick">
+    <div class="brand" id="title"><div><h1>EGX Early Warning</h1><p>Interest-cover risk for 2026</p></div><button class="mob" data-panelbtn aria-expanded="false">Controls</button></div>
+    <nav class="nav" role="tablist" aria-label="Pages" aria-orientation="vertical">
+      <button class="on" data-tabbtn="overview" role="tab" aria-selected="true">Overview</button><button data-tabbtn="firms" role="tab" aria-selected="false">Companies <span data-draw="n-all" data-source="sample" data-field="firms" data-where="group=All companies">—</span></button><button data-tabbtn="mine" role="tab" aria-selected="false">My companies <span data-draw="n-mine">—</span></button><button data-tabbtn="flags" role="tab" aria-selected="false">Red and green flags</button><button data-tabbtn="recovery" role="tab" aria-selected="false">Recovery <span data-draw="n-dist" data-source="likely_recover" data-field="distressed" data-where="group=Distressed now">—</span></button><button data-tabbtn="economy" role="tab" aria-selected="false">Rates and economy</button><button data-tabbtn="inflation" role="tab" aria-selected="false">Inflation exposure</button><button data-tabbtn="model" role="tab" aria-selected="false">Performance evaluation</button>
+    </nav>
+    <div class="panel" data-panel>
+      <section class="ctl" id="control-find">
+        <div><label class="lab" for="egx-find">Find a company</label><input id="egx-find" class="search" type="search" placeholder="Ticker or name" autocomplete="off"><div class="sug" data-draw="suggest"></div></div>
+      </section>
+      <section class="ctl" id="control-filters" data-filters>
+        <div class="top"><h2>Filters</h2><button class="link" data-reset>Reset</button></div>
+        <div role="group" aria-label="2026 outlook"><span class="lab">2026 outlook</span><label class="ck" style="--c: var(--high)"><input type="checkbox" checked data-tier="High risk"><span>High risk</span><span data-draw="ct-high" data-source="tier_counts" data-field="firms" data-where="tier=High risk">—</span></label><label class="ck" style="--c: var(--watch)"><input type="checkbox" checked data-tier="Watch"><span>Watch</span><span data-draw="ct-watch" data-source="tier_counts" data-field="firms" data-where="tier=Watch">—</span></label><label class="ck" style="--c: var(--low)"><input type="checkbox" checked data-tier="Low risk"><span>Low risk</span><span data-draw="ct-low" data-source="tier_counts" data-field="firms" data-where="tier=Low risk">—</span></label></div>
+        <div><label class="lab" for="egx-status">Interest cover today</label><select id="egx-status" class="f-status"><option value="">All companies</option><option value="Not distressed">Covers its interest</option><option value="Distressed">Does not cover it</option></select></div>
+        <div><label class="lab" for="egx-sector">Sector</label><select id="egx-sector" class="f-sector" data-draw="f-sector" data-source="sector_risk"></select></div>
+        <p class="note"><b data-draw="match-n">—</b> companies match</p>
+      </section>
+      <section class="ctl" id="control-rate" data-ratectl>
+        <div class="top"><h2>Interest-rate scenario</h2><b data-draw="rate-label">—</b></div>
+        <input class="rate-input" type="range" min="-10" max="15" step="1" value="5" aria-label="Change in the rate companies pay, percentage points">
+        <p class="note"><b data-draw="stress-n" data-source="stress" data-field="uncovered" data-where="group=Not distressed now">—</b> of <span data-draw="stress-total" data-source="stress" data-field="firms" data-where="group=Not distressed now">—</span> covering companies would no longer cover their interest.</p>
+      </section>
+      <section class="ctl" id="control-inflation" data-inflctl hidden>
+        <h2>Cost scenario</h2>
+        <div><span class="lab row">Rise in operating costs <b data-draw="infl-label">—</b></span><input class="infl-input" type="range" min="0" max="30" step="1" value="10" aria-label="Rise in operating costs, percent"></div>
+        <div><span class="lab row">Passed on to customers <b data-draw="pass-label">—</b></span><input class="pass-input" type="range" min="0" max="100" step="5" value="70" aria-label="Share of the cost rise passed on in higher prices, percent"></div>
+      </section>
+      <div class="rfoot"><span>Based on FY2025 annual statements. Research tool, not investment advice.</span><button class="link" data-themebtn aria-pressed="false">Dark display</button></div>
+    </div>
+  </div></aside>
+  <main>
+
+  <section data-pane="overview" id="overview">
+    <p class="lead"><span data-draw="k-new" data-source="new_warnings" data-field="flagged" data-where="group=Covering interest now">—</span> of <span data-draw="b-new" data-source="new_warnings" data-field="healthy" data-where="group=Covering interest now">—</span> companies that cover their interest today are at risk of losing that cover in 2026.</p>
+    <p class="sub">Another <b><span data-draw="k-dist" data-source="likely_recover" data-field="distressed" data-where="group=Distressed now">—</span></b> already earn less than their interest bill. <b><span data-draw="k-stay" data-source="likely_recover" data-field="stay" data-where="group=Distressed now">—</span></b> of them are likely to stay there and <b><span data-draw="k-rec" data-source="likely_recover" data-field="likely" data-where="group=Distressed now">—</span></b> are likely to recover.</p>
+    <div class="split a">
+      <div class="sec" id="flow" data-embeddable>
+        <div class="h"><div><h2>Today’s position and the 2026 outlook</h2><p>Companies by interest cover in FY2025, then by the model’s risk level.</p></div></div>
+        <div class="chart" data-draw="flow" data-source="tier_counts" style="min-height: 280px"></div>
+      </div>
+      <div class="sec" id="risk-strip" data-embeddable>
+        <div class="h"><div><h2>Every company by its probability of distress</h2><p>Distress means operating profit (EBIT) below interest expense. Select a mark to open the company.</p></div><div class="key"><span><i></i>Covers interest</span><span><i class="sq"></i>Does not</span></div></div>
+        <div class="zones"><div class="zone"><b>Low risk</b><small>below 11.5%</small></div><div class="zone"><b>Watch</b><small>11.5% to 50%</small></div><div class="zone"><b>High risk</b><small>50% or more</small></div></div>
+        <div class="chart field" data-draw="strip" data-source="firms"></div>
+      </div>
+    </div>
+    <div class="sec" id="changes-card" data-embeddable>
+      <div class="h"><div><h2>What changed since the 2025 ratings</h2><p><b><span data-draw="ch-up" data-source="change_counts" data-field="up" data-where="group=Rated in both years">—</span></b> companies moved to a riskier rating, <b><span data-draw="ch-down" data-source="change_counts" data-field="down" data-where="group=Rated in both years">—</span></b> to a safer one and <b><span data-draw="ch-same" data-source="change_counts" data-field="same" data-where="group=Rated in both years">—</span></b> did not move.</p></div><div class="opt" role="group" aria-label="Direction of change"><button class="on" aria-pressed="true" data-changebtn="up">Risk went up</button><button aria-pressed="false" data-changebtn="down">Risk went down</button></div></div>
+      <div class="split c">
+        <div class="tbl"><table data-source="moves" data-row-key="from"><thead><tr><th data-field="from">2025 rating</th><th data-field="to_high" class="num">High risk in 2026</th><th data-field="to_watch" class="num">Watch in 2026</th><th data-field="to_low" class="num">Low risk in 2026</th></tr></thead><tbody data-draw="moves"></tbody></table>
+        <p class="fine">Red cells moved to a riskier rating, green cells to a safer one. The watch line was 13.2% for 2025 and is 11.5% for 2026, so a small move near the line means little.</p></div>
+        <div><div class="tbl"><table data-source="changes" data-row-key="ticker"><thead><tr><th>Company</th><th class="num hide-s">Cover, FY2024</th><th class="num hide-s">Cover, FY2025</th><th class="num">Probability, 2025 to 2026</th><th data-field="change" class="num">Change</th></tr></thead><tbody data-draw="change-rows"></tbody></table></div>
+        <button class="btn more" data-more-change aria-expanded="false">Show 30 companies</button></div>
+      </div>
+    </div>
+    <div class="sec" id="thresholds-card" data-embeddable>
+      <div class="h"><div><h2>How companies are classified</h2><p>Two separate rules: one describes the reported year, the other the coming year.</p></div></div>
+      <div class="split two">
+        <div class="tbl"><table class="rules"><thead><tr><th>Actual status</th><th>Interest cover</th><th>Rule</th></tr></thead><tbody>
+          <tr><td><b>Healthy</b></td><td>1× or more</td><td class="muted">EBIT is equal to or above interest expense, or the company reports no interest.</td></tr>
+          <tr><td><b class="bad-t">Distressed</b></td><td>Below 1×</td><td class="muted">EBIT is below interest expense.</td></tr></tbody></table></div>
+        <div class="tbl"><table class="rules"><thead><tr><th>2026 rating</th><th>Probability</th><th>Why the line is there</th></tr></thead><tbody>
+          <tr><td><span class="tag" style="--c: var(--low)">Low risk</span></td><td>Below 11.5%</td><td class="muted">Under the watch line.</td></tr>
+          <tr><td><span class="tag" style="--c: var(--watch)">Watch</span></td><td>11.5% to 50%</td><td class="muted">The watch line is the highest cut-off that still flags at least 80% of the companies that became distressed in earlier years.</td></tr>
+          <tr><td><span class="tag" style="--c: var(--high)">High risk</span></td><td>50% or more</td><td class="muted">Distress is more likely than not.</td></tr></tbody></table></div>
+      </div>
+    </div>
+    <div class="sec" id="flagged-card" data-embeddable>
+      <div class="h"><div><h2>Watchlist</h2><p>EBIT divided by interest in each financial year, then the probability of distress in 2026. Below 1× the company did not cover its interest.</p></div><div class="opt" role="group" aria-label="Which companies"><button class="on" aria-pressed="true" data-flagbtn="new">New warnings</button><button aria-pressed="false" data-flagbtn="old">Already distressed</button></div></div>
+      <div class="tbl"><table data-source="firms" data-row-key="ticker"><thead><tr><th>Company</th><th class="hide-m">Sector</th><th class="c hide-t">FY20</th><th class="c hide-t">FY21</th><th class="c hide-t">FY22</th><th class="c">FY23</th><th class="c">FY24</th><th class="c">FY25</th><th data-field="probability_2026" class="num">2026 probability</th></tr></thead><tbody data-draw="flagged"></tbody></table></div>
+      <button class="btn more" data-more aria-expanded="false"><span data-more-off>Show the full list</span><span data-more-on hidden>Show the first 10</span></button>
+    </div>
+    <div class="sec" id="sector-card" data-embeddable>
+      <div class="h"><div><h2>Exposure by sector</h2><p>Sectors with the most flagged companies first. Flagged means watch or high risk. Select a sector to filter the whole dashboard.</p></div><div class="key"><span><i class="sq" style="background: var(--high)"></i>High risk</span><span><i class="sq" style="background: var(--watch)"></i>Watch</span><span><i class="sq" style="background: var(--low)"></i>Low risk</span></div></div>
+      <div class="tbl"><table data-source="sector_risk" data-row-key="sector"><thead><tr><th data-field="sector">Sector</th><th data-field="firms" class="num">Companies</th><th data-field="high" class="num hide-s">High risk</th><th data-field="watch" class="num hide-s">Watch</th><th data-field="at_risk_share" class="num">Flagged</th><th style="width: 38%">Mix</th></tr></thead><tbody data-draw="sectors"></tbody></table></div>
+    </div>
+  </section>
+
+  <section data-pane="firms" id="firms" hidden>
+    <div data-firm-list id="firm-list-card">
+      <p class="lead">All scored companies</p>
+      <p class="sub">Select a heading to sort and a row to open the company. The scenario columns use the interest-rate change set in the side panel, <b data-draw="rate-label">—</b>.</p>
+      <div class="sec"><div class="tbl"><table data-source="firms" data-row-key="ticker"><thead><tr>
+        <th><button data-sort="ticker">Company</button></th><th class="hide-m"><button data-sort="sector">Sector</button></th><th class="num"><button data-sort="icr">Cover, FY2025</button></th><th class="num hide-t" data-source="scenario" data-field="coverage_after"><button data-sort="after">Cover in scenario</button></th><th class="num hide-m" data-field="debtTA"><button data-sort="debtTA">Debt to assets</button></th><th class="num" data-field="probability_2026" aria-sort="descending"><button data-sort="probability_2026">2026 probability</button></th><th class="num hide-s" data-source="scenario" data-field="probability_after"><button data-sort="pafter">Probability in scenario</button></th><th class="hide-s" data-field="tier"><button data-sort="tier">Outlook</button></th>
+      </tr></thead><tbody data-draw="screen"></tbody></table></div>
+      <button class="btn more" data-more-all aria-expanded="false"><span data-all-off>Show every match</span><span data-all-on hidden>Show the first 25</span></button></div>
+    </div>
+    <div data-firm-view id="firm-detail" hidden>
+      <div class="firmbar"><button class="link" data-back>All companies</button><button class="btn" data-draw="firm-follow" aria-pressed="false"></button></div>
+      <div class="prof"><div data-draw="firm-head"></div><div class="probs"><div class="prob"><small>2026 probability</small><strong data-draw="firm-p">—</strong><span data-draw="firm-tier"></span><small class="chg" data-draw="firm-chg"></small></div><div class="prob"><small>If rates change <span data-draw="rate-label">—</span></small><strong data-draw="firm-p2">—</strong><span data-draw="firm-tier2"></span></div></div></div>
+      <p class="flagline" data-draw="firm-flag"></p>
+      <p class="verd" data-draw="firm-now"></p>
+      <div class="gauge" data-draw="firm-gauge" aria-hidden="true"></div>
+      <div class="facts" data-draw="firm-facts"></div>
+      <div class="sec" id="firm-scenario-card">
+        <div class="h"><div><h2>If interest rates change</h2><p>The rate change is applied to all the company’s debt, then the model scores the company again. EBIT and debt stay at FY2025 levels.</p></div></div>
+        <div class="slide"><span>Change in the rate it pays</span><input class="rate-input" type="range" min="-10" max="15" step="1" value="5" aria-label="Change in the rate the company pays, percentage points"><b data-draw="rate-label">—</b></div>
+        <div class="tbl scen"><table data-source="scenario" data-row-key="ticker"><thead><tr><th></th><th class="num">FY2025</th><th class="num">Scenario</th><th class="num">Change</th></tr></thead><tbody data-draw="firm-scenario"></tbody></table></div>
+        <p class="fine" data-draw="firm-scenario-note"></p>
+      </div>
+      <div class="split">
+        <div class="sec" id="firm-chart-card" data-embeddable>
+          <div class="h"><div><h2>Operating profit against interest</h2><p>Millions. Shaded years: interest not covered.</p></div><div class="key"><span><i class="sq" style="background: var(--acc)"></i>EBIT</span><span><i class="sq" style="background: var(--low)"></i>Interest</span></div></div>
+          <div class="chart" data-draw="firm-chart" data-source="history" style="min-height: 220px"></div>
+        </div>
+        <div class="sec" id="firm-reasons-card">
+          <div class="h"><div><h2>What drives the probability</h2><p>The three largest effects on the 2026 probability, before any rate change, in percentage points. Right raises the risk, left lowers it.</p></div></div>
+          <div class="why" data-draw="firm-reasons"></div>
+        </div>
+      </div>
+      <div class="split">
+        <div class="sec" id="firm-history-card">
+          <div class="h"><div><h2>Record by year</h2><p>Each probability was made from that year’s statements by a model trained only on earlier years.</p></div></div>
+          <div class="tbl"><table data-source="history" data-row-key="ticker,year"><thead><tr><th data-field="year">FY</th><th data-field="EBIT_m" class="num">EBIT (m)</th><th data-field="interest_m" class="num">Interest (m)</th><th class="num">Cover</th><th data-field="model_probability_next_year" class="num">Next-year probability</th><th class="hide-s">What happened</th></tr></thead><tbody data-draw="firm-history"></tbody></table></div>
+        </div>
+        <div class="sec" id="firm-peers-card">
+          <div class="h"><div><h2>Against its sector</h2><p>The company and the five sector peers closest to it in risk.</p></div></div>
+          <div class="tbl"><table data-source="firms" data-row-key="ticker"><thead><tr><th>Company</th><th class="num">Cover</th><th data-field="debtTA" class="num hide-s">Debt to assets</th><th data-field="probability_2026" class="num">2026 probability</th></tr></thead><tbody data-draw="firm-peers"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-pane="mine" id="mine" hidden>
+    <p class="lead" data-draw="mine-lead"></p>
+    <p class="sub">The list is kept in this browser only. Nobody else sees it.</p>
+    <form class="addbox" data-minebox><label for="egx-add">Add a company</label><input id="egx-add" list="egx-options" placeholder="Ticker or name" autocomplete="off"><datalist id="egx-options" data-draw="mine-options"></datalist><button class="btn" type="submit">Add</button><span class="muted" data-minemsg role="status"></span></form>
+    <div class="sec" id="mine-card">
+      <div class="h"><div><h2>Side by side</h2><p>Riskiest first. Select a row to open the company. The scenario column uses the interest-rate change in the side panel, <b data-draw="rate-label">—</b>.</p></div></div>
+      <div class="tbl"><table data-source="firms" data-row-key="ticker"><thead><tr><th>Company</th><th class="hide-s">Flag</th><th class="hide-s">2026 rating</th><th data-field="probability_2026" class="num">2026 probability</th><th class="num">Since 2025</th><th class="num hide-t">In scenario</th><th class="num">Cover, FY2025</th><th class="num hide-m">Rate rise it can absorb</th><th></th></tr></thead><tbody data-draw="mine-rows"></tbody></table></div>
+    </div>
+  </section>
+
+  <section data-pane="flags" id="flags" hidden>
+    <p class="lead"><span class="bad-t"><span data-draw="fl-red" data-source="flag_counts" data-field="firms" data-where="flag=Red">—</span></span> companies carry a red flag for 2026 and <span class="good-t"><span data-draw="fl-green" data-source="flag_counts" data-field="firms" data-where="flag=Green">—</span></span> a green flag.</p>
+    <p class="sub">A flag combines the model’s rating with what the accounts show. The other <b><span data-draw="fl-none" data-source="flag_counts" data-field="firms" data-where="flag=None">—</span></b> companies have neither.</p>
+    <div class="fbar" data-draw="flag-bar" data-source="flag_counts"></div>
+    <div class="split">
+      <div class="sec" id="flag-rules"><div class="h"><div><h2>What each flag means</h2></div></div>
+        <div class="tbl"><table class="rules"><tbody>
+          <tr><td><b class="bad-t">Red flag</b></td><td class="wrap muted">Rated high risk, or on watch with EBIT below 1.5× its interest.</td></tr>
+          <tr><td><b>No flag</b></td><td class="wrap muted">In between: on watch without weak cover, or low risk but missing one of the green conditions.</td></tr>
+          <tr><td><b class="good-t">Green flag</b></td><td class="wrap muted">Rated low risk, EBIT at least 3× its interest (or no debt), no distress in the last three years, and assets above liabilities.</td></tr></tbody></table></div>
+        <p class="fine">A green flag means none of these warning signs is present. It says nothing about the share price or whether to buy.</p></div>
+      <div class="sec" id="flag-test" data-embeddable><div class="h"><div><h2>How the same rules did in past years</h2><p>Flags set from the previous year’s statements, and how many of those companies became distressed.</p></div></div>
+        <div class="tbl"><table data-source="flag_test" data-row-key="flag"><thead><tr><th data-field="flag">Flag</th><th data-field="y2024" class="num">2024</th><th data-field="y2025" class="num">2025</th><th data-field="rate" class="num">Both years</th></tr></thead><tbody data-draw="flag-test"></tbody></table></div></div>
+    </div>
+    <div class="sec banded" id="red-card" data-embeddable><div class="band red"><svg class="fl" viewBox="0 0 20 24" aria-hidden="true"><path d="M3 1v22" /><path class="fill" d="M3 2.5h14l-4 5 4 5H3z" /></svg><div><h2>Red-flag companies</h2><p>Highest probability first. The filters in the side panel apply to the list.</p></div><strong><span data-draw="fl-red" data-source="flag_counts" data-field="firms" data-where="flag=Red">—</span></strong></div>
+      <div class="tbl"><table data-source="flags" data-row-key="ticker"><thead><tr><th>Company</th><th class="hide-m">Sector</th><th class="num hide-s">Cover, FY2025</th><th>Warning signs</th><th data-field="probability" class="num">2026 probability</th></tr></thead><tbody data-draw="red-rows"></tbody></table></div>
+      <button class="btn more" data-more-flag="red" aria-expanded="false"><span data-flag-off="red">Show every red flag</span><span data-flag-on="red" hidden>Show the first 12</span></button></div>
+    <div class="sec banded" id="green-card" data-embeddable><div class="band green"><svg class="fl" viewBox="0 0 20 24" aria-hidden="true"><path d="M3 1v22" /><path class="fill" d="M3 2.5h14l-4 5 4 5H3z" /></svg><div><h2>Green-flag companies</h2><p>Lowest probability first. The last column is the rise in interest rates the company could absorb before EBIT falls below interest.</p></div><strong><span data-draw="fl-green" data-source="flag_counts" data-field="firms" data-where="flag=Green">—</span></strong></div>
+      <div class="tbl"><table data-source="flags" data-row-key="ticker"><thead><tr><th>Company</th><th class="hide-m">Sector</th><th class="num">Cover, FY2025</th><th data-field="probability" class="num">2026 probability</th><th data-field="absorbs_pp" class="num hide-s">Rate rise it can absorb</th></tr></thead><tbody data-draw="green-rows"></tbody></table></div>
+      <button class="btn more" data-more-flag="green" aria-expanded="false"><span data-flag-off="green">Show every green flag</span><span data-flag-on="green" hidden>Show the first 12</span></button></div>
+  </section>
+
+  <section data-pane="recovery" id="recovery" hidden>
+    <p class="lead"><span data-draw="r-likely" data-source="likely_recover" data-field="likely" data-where="group=Distressed now">—</span> of <span data-draw="r-all" data-source="likely_recover" data-field="distressed" data-where="group=Distressed now">—</span> distressed companies are more likely than not to cover their interest again in 2026.</p>
+    <p class="sub">In the test years, the 30% of distressed companies ranked most likely to recover held 3 of 7 recoveries in 2024 and 6 of 10 in 2025.</p>
+    <div class="sec" id="recovery-card" data-embeddable>
+      <div class="h"><div><h2>Most likely to recover first</h2><p>EBIT divided by interest in each financial year. Chance of recovery is 100% minus the probability of staying distressed.</p></div></div>
+      <div class="tbl"><table data-source="recovery" data-row-key="ticker"><thead><tr><th>Company</th><th class="hide-m">Sector</th><th class="c hide-t">FY20</th><th class="c hide-t">FY21</th><th class="c hide-t">FY22</th><th class="c">FY23</th><th class="c">FY24</th><th class="c">FY25</th><th data-field="recovery_chance" class="num">Chance of recovery</th></tr></thead><tbody data-draw="recovery-rows"></tbody></table></div>
+    </div>
+  </section>
+
+  <section data-pane="economy" id="economy" hidden>
+    <p class="lead">With rates changed by <span data-draw="rate-label">—</span>, <span data-draw="stress-n" data-source="stress" data-field="uncovered" data-where="group=Not distressed now">—</span> of <span data-draw="stress-total" data-source="stress" data-field="firms" data-where="group=Not distressed now">—</span> covering companies would no longer cover their interest.</p>
+    <p class="sub">A direct calculation from the accounts: FY2025 interest plus the change times debt, compared with FY2025 EBIT. At this change, <b><span data-draw="stress-rec" data-source="stress" data-field="recovered" data-where="group=Distressed now">—</span></b> of <b><span data-draw="stress-dtotal" data-source="stress" data-field="firms" data-where="group=Distressed now">—</span></b> distressed companies would cover their interest.</p>
+    <div class="slide"><span>Change in the rate companies pay</span><input class="rate-input" type="range" min="-10" max="15" step="1" value="5" aria-label="Change in the rate companies pay, percentage points"><b data-draw="rate-label">—</b></div>
+    <div class="split" id="whatif">
+      <div class="sec" id="stress-curve-card" data-embeddable><div class="h"><div><h2>How the count changes with rates</h2><p>Number of companies at each change in rates.</p></div></div><div class="chart" data-draw="stress-chart" data-source="stress_curve" style="min-height: 260px"></div></div>
+      <div class="sec" id="stress-list-card"><div class="h"><div><h2>Companies that would fall below cover</h2><p>Most exposed first. The last column is the rise that brings EBIT down to interest.</p></div></div>
+        <div class="scroll"><table id="stress-table" data-source="stress_firms" data-row-key="ticker"><thead><tr><th>Company</th><th data-field="EBIT_m" class="num">EBIT (m)</th><th data-field="interest_after_m" class="num">New interest (m)</th><th data-field="breakeven_rate_rise_pp" class="num">Breaks at</th></tr></thead><tbody data-draw="stress-rows"></tbody></table></div></div>
+    </div>
+    <div class="sec"><div class="h"><div><h2>The economy these companies reported in</h2><p>The model uses inflation. The deposit rate is the reference for the rate scenario above.</p></div></div>
+      <div class="minis"><div class="mini" id="eco-k-dist" data-embeddable><div>Companies distressed</div><div class="v"><span data-draw="e-dist" data-source="economy" data-field="distress_rate" data-where="year=2025">—</span></div><div class="b">share of sample, FY2025</div><div class="chart" data-draw="e-dist-c" data-source="economy" style="min-height: 104px"></div></div><div class="mini" id="eco-k-cbe" data-embeddable><div>CBE overnight deposit rate</div><div class="v"><span data-draw="e-cbe" data-source="economy" data-field="cbe_overnight_rate_pct" data-where="year=2025">—</span>%</div><div class="b">end of 2025</div><div class="chart" data-draw="e-cbe-c" data-source="economy" style="min-height: 104px"></div></div><div class="mini" id="eco-k-cpi" data-embeddable><div>Inflation</div><div class="v"><span data-draw="e-cpi" data-source="economy" data-field="inflation_pct" data-where="year=2025">—</span>%</div><div class="b">2025</div><div class="chart" data-draw="e-cpi-c" data-source="economy" style="min-height: 104px"></div></div></div></div>
+  </section>
+
+  <section data-pane="inflation" id="inflation" hidden>
+    <p class="lead">If operating costs rise <span data-draw="infl-label">—</span> and companies pass on <span data-draw="pass-label">—</span> of it, <span data-draw="i-lose" data-source="infl_total" data-field="lose" data-where="group=Covering interest now">—</span> of <span data-draw="i-all" data-source="infl_total" data-field="firms" data-where="group=Covering interest now">—</span> covering companies would no longer cover their interest.</p>
+    <p class="sub">A direct calculation, separate from the model: FY2025 operating costs (revenue minus EBITDA) times the cost rise, less the share recovered through higher prices, is taken off EBIT. The share passed on is an assumption for you to set.</p>
+    <div class="pair"><div class="slide"><span>Rise in operating costs</span><input class="infl-input" type="range" min="0" max="30" step="1" value="10" aria-label="Rise in operating costs, percent"><b data-draw="infl-label">—</b></div>
+    <div class="slide"><span>Passed on to customers</span><input class="pass-input" type="range" min="0" max="100" step="5" value="70" aria-label="Share of the cost rise passed on in higher prices, percent"><b data-draw="pass-label">—</b></div></div>
+    <div class="split">
+      <div class="sec" id="inflation-sectors" data-embeddable><div class="h"><div><h2>Most affected sectors</h2><p>Ranked by the share of covering companies that would lose cover, then by the fall in operating margin. Select a sector to list its companies.</p></div></div>
+        <div class="tbl"><table data-source="infl_sectors" data-row-key="sector"><thead><tr><th data-field="sector">Sector</th><th data-field="firms" class="num hide-s">Covering now</th><th data-field="lose" class="num">Lose cover</th><th data-field="margin_now" class="num hide-t">Median margin</th><th data-field="margin_after" class="num">In scenario</th></tr></thead><tbody data-draw="infl-sectors"></tbody></table></div></div>
+      <div class="sec" id="inflation-companies" data-embeddable><div class="h"><div><h2>Companies that would lose cover</h2><p>Most exposed first. The last column is the cost rise at which EBIT falls to interest.</p></div><button class="link" data-inflall hidden>All sectors</button></div>
+        <div class="scroll tall"><table data-source="infl_firms" data-row-key="ticker"><thead><tr><th>Company</th><th data-field="interest_m" class="num hide-s">Interest (m)</th><th data-field="ebit_after_m" class="num">EBIT in scenario (m)</th><th data-field="breaks_at_pct" class="num">Breaks at</th></tr></thead><tbody data-draw="infl-rows"></tbody></table></div></div>
+    </div>
+    <div class="sec" id="inflation-record" data-embeddable><div class="h"><div><h2>What happened when inflation was high</h2></div></div>
+      <p class="para">Inflation averaged <span data-draw="ir-lowcpi" data-source="infl_record_all" data-field="inflation_low" data-where="group=All companies">—</span>% in 2020 to 2022 and <span data-draw="ir-highcpi" data-source="infl_record_all" data-field="inflation_high" data-where="group=All companies">—</span>% in 2023 and 2024. Over the same periods the share of companies in distress went from <span data-draw="ir-low" data-source="infl_record_all" data-field="low_period" data-where="group=All companies">—</span> to <span data-draw="ir-high" data-source="infl_record_all" data-field="high_period" data-where="group=All companies">—</span>. So high inflation alone did not bring more distress. Companies raising their prices may be one reason, and the earlier period also includes the COVID-19 years.</p>
+      <div class="tbl"><table data-source="infl_record" data-row-key="sector"><thead><tr><th data-field="sector">Sector</th><th data-field="firms" class="num hide-s">Companies</th><th data-field="low_period" class="num">Distressed, 2020 to 2022</th><th data-field="high_period" class="num">Distressed, 2023 to 2024</th><th data-field="change" class="num">Change</th></tr></thead><tbody data-draw="infl-record"></tbody></table></div>
+      <p class="fine">Share of company-years. Sectors with fewer than five companies are left out because one company would move the figure too much.</p></div>
+  </section>
+
+  <section data-pane="model" id="model" hidden>
+    <div class="years"><span>Year</span><div class="opt" role="group" aria-label="Year"><button data-yearbtn="2024" aria-pressed="false">2024 <small>validated</small></button><button class="on" data-yearbtn="2025" aria-pressed="true">2025 <small>validated</small></button><button data-yearbtn="2026" aria-pressed="false">2026 <small>prediction</small></button></div></div>
+    <div data-y="tested">
+      <p class="lead">Of <span data-draw="y-dist" data-source="year_result" data-field="distressed" data-where="year=2025">—</span> companies distressed in <span data-draw="y-year">—</span>, the model had flagged <span data-draw="y-caught" data-source="year_result" data-field="caught" data-where="year=2025">—</span> a year earlier.</p>
+      <p class="sub">The model was trained on <span data-draw="y-train" data-source="year_summary" data-field="trained_on" data-where="year=2025">—</span> statements only, so it had not seen these outcomes. It missed <b><span data-draw="y-missed" data-source="year_result" data-field="missed" data-where="year=2025">—</span></b> distressed companies, and <b><span data-draw="y-false" data-source="year_result" data-field="false_alarm" data-where="year=2025">—</span></b> of the <b><span data-draw="y-flag" data-source="year_result" data-field="flagged" data-where="year=2025">—</span></b> it flagged turned out healthy. Of <b><span data-draw="y-new" data-source="year_result" data-field="new_cases" data-where="year=2025">—</span></b> companies that were healthy the year before and became distressed, it flagged <b><span data-draw="y-newc" data-source="year_result" data-field="new_caught" data-where="year=2025">—</span></b>.</p>
+      <p class="sub">Egypt in <span data-draw="y-year">—</span>: central bank rate <b><span data-draw="y-cbe" data-source="economy" data-field="cbe_overnight_rate_pct" data-where="year=2025">—</span>%</b> at year end, inflation <b><span data-draw="y-cpi" data-source="economy" data-field="inflation_pct" data-where="year=2025">—</span>%</b>.</p>
+    </div>
+    <div data-y="next" hidden>
+      <p class="lead">For 2026 the model rates <span data-draw="n-high" data-source="tier_counts" data-field="firms" data-where="tier=High risk">—</span> companies high risk and <span data-draw="n-watch" data-source="tier_counts" data-field="firms" data-where="tier=Watch">—</span> on watch, out of <span data-draw="n-of" data-source="sample" data-field="firms" data-where="group=All companies">—</span>.</p>
+      <p class="sub">This is a prediction and cannot be validated in full until FY2026 statements are published. Outcomes entered so far: <b><span data-draw="n-known" data-source="known_2026" data-field="checked" data-where="group=All companies">—</span></b> of the <b><span data-draw="n-closed" data-source="known_2026" data-field="closed" data-where="group=All companies">—</span></b> companies whose financial year ended in June or August 2026.</p>
+    </div>
+    <div class="split">
+      <div class="sec" id="model-tiers" data-embeddable><div class="h"><div><h2>How each rating turned out</h2><p>Companies at each risk level and how many became distressed. “Newly” counts those that were healthy the year before.</p></div></div>
+        <div class="tbl"><table data-source="year_tiers" data-row-key="key"><thead><tr><th data-field="tier">Rating</th><th data-field="firms" class="num">Companies</th><th data-field="distressed" class="num">Distressed</th><th data-field="new_distress" class="num hide-s">Newly</th><th data-field="distress_rate" class="num">Rate</th></tr></thead><tbody data-draw="tier-rows"></tbody></table></div></div>
+      <div class="sec" id="model-lines" data-embeddable><div class="h"><div><h2>Rating lines used each year</h2><p>The watch line is set from earlier years only, so it changes as results are added. The high-risk line is fixed.</p></div></div>
+        <div class="tbl"><table data-source="year_summary" data-row-key="year"><thead><tr><th data-field="year">Year</th><th data-field="watch_line" class="num">Watch from</th><th data-field="high_line" class="num">High risk from</th><th data-field="trained_on" class="hide-s">Trained on</th></tr></thead><tbody data-draw="line-rows"></tbody></table></div></div>
+    </div>
+    <div class="sec" id="validation-card" data-embeddable>
+      <div data-y="tested"><div class="h"><div><h2>Predicted against actual, company by company</h2><p>The prediction uses the previous year’s statements. EBIT, interest and the outcome are from the year itself. Flagged means watch or high risk.</p></div><div class="opt" role="group" aria-label="Result"><button class="on" aria-pressed="true" data-resbtn="">All</button><button aria-pressed="false" data-resbtn="Caught">Caught</button><button aria-pressed="false" data-resbtn="Missed">Missed</button><button aria-pressed="false" data-resbtn="False alarm">False alarms</button><button aria-pressed="false" data-resbtn="Correctly low">Correctly low</button></div></div></div>
+      <div data-y="next" hidden><div class="h"><div><h2>2026 predictions, company by company</h2><p>The outcome is filled in when FY2026 results are checked. EBIT and interest are FY2026 figures.</p></div><div class="opt" role="group" aria-label="Outcome"><button class="on" aria-pressed="true" data-knownbtn="">All</button><button aria-pressed="false" data-knownbtn="known">Outcome known</button></div></div></div>
+      <div class="tbl"><table data-source="validation" data-row-key="key"><thead><tr><th>Company</th><th class="hide-m">Sector</th><th data-field="before" class="hide-t">Year before</th><th data-field="probability" class="num">Probability</th><th data-field="rating">Predicted</th><th data-field="EBIT_m" class="num hide-t">EBIT <span data-draw="y-year">—</span> (m)</th><th data-field="interest_m" class="num hide-t">Interest <span data-draw="y-year">—</span> (m)</th><th data-field="actual">Actual</th><th data-field="result" class="hide-s">Result</th></tr></thead><tbody data-draw="val-rows"></tbody></table></div>
+      <p class="fine">A company with no reported interest counts as healthy even when EBIT is negative, because the distress rule needs an interest bill to compare with.</p>
+      <button class="btn more" data-more-val aria-expanded="false"><span data-val-off>Show every company</span><span data-val-on hidden>Show the first 15</span></button>
+    </div>
+    <div class="sec" id="pooled-card" data-embeddable>
+      <div class="h"><div><h2>Against simpler methods</h2><p>2024 and 2025 results together. Dots are scores, lines are 95% intervals and the dotted line is a random ranking. Further right is better.</p></div><div class="opt" role="group" aria-label="Which companies"><button class="on" aria-pressed="true" data-subbtn="all">All companies</button><button aria-pressed="false" data-subbtn="new_distress">New distress only</button></div></div>
+      <div class="split answers">
+        <div><h3>PR-AUC: <span data-draw="a-pr" data-source="pooled" data-field="value" data-where="key=all%7CFinal (RF%2C E%2BDIST)%7CPR_AUC">—</span></h3><p>Measures whether the companies at the top of the risk list are the ones that become distressed. A random list scores <span data-draw="a-prbase" data-source="auc_base" data-field="pr_random" data-where="subset=all">—</span>, so the model’s list is about <span data-draw="a-prx" data-source="auc_base" data-field="times" data-where="subset=all">—</span> times better than chance. <span data-sub="all">Assuming last year’s status repeats scores <span data-draw="a-prper">—</span>, and the Altman Z″ score <span data-draw="a-prz">—</span>.</span><span data-sub="new_distress" hidden>The Altman Z″ score gets <span data-draw="a-prz">—</span>. New distress is the harder test: most companies flagged here stay healthy.</span></p></div>
+        <div><h3>ROC-AUC: <span data-draw="a-roc">—</span></h3><p>Take one company that became distressed and one that did not. The model gives the distressed one the higher risk about <span data-draw="a-rocn" data-source="auc_base" data-field="roc_per_100" data-where="subset=all">—</span> times in 100, against 50 for a coin toss. <span data-sub="all">Assuming last year’s status repeats scores <span data-draw="a-rocper">—</span>, and the Altman Z″ score <span data-draw="a-rocz">—</span>.</span><span data-sub="new_distress" hidden>The Altman Z″ score gets <span data-draw="a-rocz">—</span>, close to a coin toss.</span></p></div>
+      </div>
+      <div class="chart" data-draw="forest" data-source="pooled" style="min-height: 260px"></div>
+      <p class="fine">XGBoost with the same variables scores almost the same, and the difference is within the margin of error. The clear gains are over last year’s status, the Z″ score and logistic regression.</p>
+      <details><summary>Exact values</summary><div class="tbl"><table data-source="pooled" data-row-key="key"><thead><tr><th data-field="score">Score</th><th>Measure</th><th data-field="value" class="num">Value</th><th data-field="lo" class="num">Low</th><th data-field="hi" class="num">High</th><th data-field="final_minus_this" class="num">Final minus this</th><th data-field="diff_lo" class="num">Low</th><th data-field="diff_hi" class="num">High</th></tr></thead><tbody data-draw="pooled-rows"></tbody></table></div></details>
+    </div>
+    <div class="sec" id="model-importance" data-embeddable><div class="h"><div><h2>What the model weighs most</h2><p>Average size of each variable’s effect on the 2026 probabilities (mean absolute SHAP value). Blue: measures of distance to the interest-cover line.</p></div></div><div class="chart" data-draw="imp-chart" data-source="importance" style="min-height: 220px"></div></div>
+    <div class="sec" id="decisions-card"><div class="h"><div><h2>What was tested</h2><p>Each idea for an earlier warning and whether it stayed in the model.</p></div></div>
+      <div class="tbl"><table class="decs" data-source="decisions" data-row-key="item"><thead><tr><th data-field="item">Idea</th><th data-field="decision">Decision</th><th data-field="reason" class="hide-s">Reason</th></tr></thead><tbody data-draw="decision-rows"></tbody></table></div></div>
+  </section>
+
+  <p class="foot">Research tool, not investment advice. Distress means EBIT below interest expense. Probabilities come from a calibrated Random Forest applied to FY2025 statements. Most companies on watch do not become distressed.</p>
+  </main></div></div>
+
+<script>
+window.egx = (function () {
+  const num = (v) => (v === null || v === undefined || v === '' ? NaN : +v);
+  const neg = (s) => String(s).replace('-', '\u2212');
+  const pct = (v, d = 1) => (isFinite(num(v)) ? neg((num(v) * 100).toFixed(d)) + '%' : '—');
+  const fix = (v, d = 2) => (isFinite(num(v)) ? neg(num(v).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d })) : '—');
+  const state = { firm: null, tiers: new Set(['High risk', 'Watch', 'Low risk']), status: '', sector: '', q: '', showAll: false, showRows: false, flag: 'new', subset: 'all', sort: 'probability_2026', dir: -1, year: '2025', res: '', known: '', showVal: false, isec: '' };
+  const keep = (f) => state.tiers.has(f.tier) && (!state.status || f.status_now === state.status) && (!state.sector || f.sector === state.sector);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+  const td = (tr, text, cls) => { const c = el('td', cls, text); tr.appendChild(c); return c; };
+  const col = { 'High risk': 'var(--high)', 'Watch': 'var(--watch)', 'Low risk': 'var(--low)' };
+  const chipEl = (tier) => { const s = el('span', 'tag', tier); s.style.setProperty('--c', col[tier]); return s; };
+  const tip = (box) => { let t = box.querySelector(':scope > .tip'); if (!t) { t = el('div', 'tip'); t.hidden = true; box.appendChild(t); } return t; };
+  const showTip = (box, t, big, small, x, y) => { t.replaceChildren(el('b', '', big), el('span', '', small)); t.hidden = false; const w = box.clientWidth, tw = t.offsetWidth; t.style.left = Math.max(0, Math.min(x + 14 + tw > w ? x - tw - 14 : x + 14, w - tw)) + 'px'; t.style.top = Math.max(0, y - 50) + 'px'; };
+  const hover = (sel, box, t, big, small) => sel.on('mousemove', (ev, r) => { const [x, y] = d3.pointer(ev, box); showTip(box, t, big(r), small(r), x, y); }).on('mouseleave', () => { t.hidden = true; });
+  const FIRM = ['firm-head', 'firm-p', 'firm-tier', 'firm-p2', 'firm-tier2', 'firm-chg', 'firm-follow', 'firm-scenario', 'firm-scenario-note', 'firm-flag', 'firm-now', 'firm-gauge', 'firm-facts', 'firm-reasons', 'firm-chart', 'firm-history', 'firm-peers'];
+  const all = (s) => document.querySelectorAll('.ew ' + s);
+  const view = (one) => { all('[data-firm-view]').forEach((x) => { x.hidden = !one; }); all('[data-firm-list]').forEach((x) => { x.hidden = one; }); };
+  const openFirm = (ticker) => { state.firm = ticker; window.egxShowTab('firms'); view(true); FIRM.forEach((n) => dash.draw(n)); all('main').forEach((x) => x.scrollIntoView({ block: 'start' })); };
+  // Coverage in words a reader can trust: the data caps it at -5 and 10, and has no value where no interest is reported.
+  const cover = (icr, interest, status, debt) => {
+    const c = num(icr), i = num(interest);
+    if (!(i > 0)) return status === 'Distressed' ? ['not reported', 'bad'] : num(debt) > 0 ? ['not reported', 'none'] : ['no interest', 'none'];
+    if (!isFinite(c)) return ['—', 'none'];
+    const txt = c >= 10 ? '\u226510×' : c <= -5 ? '\u2264\u22125×' : neg(c.toFixed(1)) + '×';
+    return [txt === '1.0×' ? neg(c.toFixed(2)) + '×' : txt, status === 'Distressed' || c < 1 ? 'bad' : c < 1.5 ? 'thin' : ''];
+  };
+  const axis = (g) => { g.select('.domain').style('stroke', 'var(--cds-chart-axis)'); g.selectAll('line').style('stroke', 'var(--cds-chart-grid)'); };
+  const fresh = (box, W, H, label) => { box.querySelectorAll('svg').forEach((s) => s.remove()); return d3.select(box).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', label); };
+  const fail = (box, d) => { if (d.status !== 'error') return false; box.replaceChildren(el('p', 'muted', 'Data could not be loaded.')); return true; };
+  const failRow = (tb, d, n) => { if (d.status !== 'error') return; const tr = el('tr'); td(tr, 'Data could not be loaded.', 'muted').colSpan = n; tb.appendChild(tr); };
+  const firmBtn = (f, sub) => { const b = el('button', 'fm'); b.appendChild(el('b', '', f.ticker)); b.appendChild(el('small', '', sub)); b.addEventListener('click', (e) => { e.stopPropagation(); openFirm(f.ticker); }); return b; };
+  function firmRow(tb, f, idx, value, colour) {
+    const tr = el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(f.ticker));
+    td(tr, '').appendChild(firmBtn(f, f.company));
+    td(tr, f.sector, 'hide-m muted');
+    [2020, 2021, 2022, 2023, 2024, 2025].forEach((y) => { const h = idx.get(f.ticker + '|' + y); const [t, c] = h ? cover(h.interest_coverage, h.interest_m, h.status) : ['no data', 'none']; td(tr, '', 'c' + (y < 2023 ? ' hide-t' : '')).appendChild(el('span', 'cv ' + c, t === 'no interest' ? 'none' : t === 'not reported' ? 'n/r' : t)); });
+    const p = el('div', 'pb'), bar = el('span'), fill = el('i'); fill.style.width = 100 * value + '%'; fill.style.background = colour; bar.appendChild(fill); p.appendChild(bar); p.appendChild(el('b', '', pct(value, 0))); td(tr, '', 'num').appendChild(p);
+    tr.addEventListener('click', () => openFirm(f.ticker)); tb.appendChild(tr);
+  }
+  const histIdx = () => { const h = dash.data('history'); return h.status === 'ok' ? new Map(h.data.map((r) => [r.ticker + '|' + r.year, r])) : null; };
+  const val = (name, src, find, field, fmt) => dash.draw(name, (e) => { const d = dash.data(src); const r = d.status === 'ok' && d.data ? d.data.find(find) : null; e.textContent = r ? (fmt ? fmt(r[field]) : String(r[field])) : '—'; });
+  return { num, neg, pct, fix, state, keep, all, view, el, td, col, chipEl, tip, showTip, hover, openFirm, cover, axis, fresh, fail, failRow, firmBtn, firmRow, histIdx, val };
+})();
+
+dash.calc('tier_counts', {
+  inputs: ['firms'], title: 'Firms by tier',
+  description: 'Number of firms in each 2026 tier, split by whether they are distressed now.',
+  fn: (firms) => ['High risk', 'Watch', 'Low risk'].map((t) => {
+    const g = firms.filter((f) => f.tier === t);
+    const healthy = g.filter((f) => f.status_now === 'Not distressed').length;
+    return { tier: t, firms: g.length, healthy_now: healthy, distressed_now: g.length - healthy };
+  })
+});
+dash.calc('new_warnings', {
+  inputs: ['firms'], title: 'New warnings',
+  description: 'Firms covering interest in FY2025 (not distressed) that are high risk or on watch for 2026.',
+  fn: (firms) => {
+    const h = firms.filter((f) => f.status_now === 'Not distressed');
+    return [{ group: 'Covering interest now', healthy: h.length, flagged: h.filter((f) => f.tier !== 'Low risk').length }];
+  }
+});
+dash.calc('likely_recover', {
+  inputs: ['firms'], title: 'Likely recoveries',
+  description: 'Firms distressed in FY2025 whose 2026 probability of staying distressed is below 50%.',
+  fn: (firms) => {
+    const x = firms.filter((f) => f.status_now === 'Distressed');
+    return [{ group: 'Distressed now', distressed: x.length, likely: x.filter((f) => +f.probability_2026 < 0.5).length, stay: x.filter((f) => +f.probability_2026 >= 0.5).length }];
+  }
+});
+dash.calc('sector_risk', {
+  inputs: ['firms'], title: 'Sector risk',
+  description: 'Per sector: firms in each 2026 tier and the share that is high risk or on watch.',
+  fn: (firms) => {
+    const by = {};
+    firms.forEach((f) => { const s = by[f.sector] || (by[f.sector] = { sector: f.sector, firms: 0, high: 0, watch: 0, low: 0 }); s.firms++; if (f.tier === 'High risk') s.high++; else if (f.tier === 'Watch') s.watch++; else s.low++; });
+    return Object.values(by).map((s) => ({ ...s, at_risk_share: Math.round((s.high + s.watch) / s.firms * 1000) / 1000 }))
+      .sort((a, b) => (b.high + b.watch) - (a.high + a.watch) || b.at_risk_share - a.at_risk_share || b.firms - a.firms);
+  }
+});
+dash.calc('recovery', {
+  inputs: ['firms'], title: 'Distressed firms by chance of recovery',
+  description: 'Firms distressed in FY2025, with chance of recovery = 1 minus the 2026 probability of distress.',
+  fn: (firms) => firms.filter((f) => f.status_now === 'Distressed')
+    .map((f) => ({ ticker: f.ticker, company: f.company, tier: f.tier, recovery_chance: Math.round((1 - +f.probability_2026) * 10000) / 10000 }))
+    .sort((a, b) => b.recovery_chance - a.recovery_chance)
+});
+window.egxRate = () => { const v = Number(dash.params().rate_pp); return isFinite(v) ? v : 5; };
+dash.calc('stress', {
+  inputs: ['firms'], title: 'Interest-rate what-if',
+  description: 'For the chosen rate change: new interest = FY2025 interest + change x FY2025 debt, compared with FY2025 EBIT. Counts firms that stop covering interest (not distressed now) and that cover it again (distressed now).',
+  fn: (firms) => {
+    const rate = Number(dash.params().rate_pp); const d = isFinite(rate) ? rate / 100 : 0.05;
+    const after = (f) => Math.max(0, (+f.interest_m || 0) + d * (+f.debt_m || 0));
+    const covers = (f) => f.EBIT_m !== null && f.EBIT_m !== '' && +f.EBIT_m >= after(f);
+    const h = firms.filter((f) => f.status_now === 'Not distressed');
+    const x = firms.filter((f) => f.status_now === 'Distressed');
+    return [
+      { group: 'Not distressed now', rate_pp: rate, firms: h.length, uncovered: h.filter((f) => f.EBIT_m !== null && f.EBIT_m !== '' && after(f) > 0 && !covers(f)).length },
+      { group: 'Distressed now', rate_pp: rate, firms: x.length, recovered: x.filter((f) => covers(f) && after(f) > 0).length }
+    ];
+  }
+});
+dash.calc('stress_firms', {
+  inputs: ['firms'], title: 'Firms falling below the line at the chosen rate change',
+  description: 'Firms not distressed now whose FY2025 EBIT would be below FY2025 interest + change x FY2025 debt.',
+  fn: (firms) => {
+    const rate = Number(dash.params().rate_pp); const d = isFinite(rate) ? rate / 100 : 0.05;
+    return firms.filter((f) => f.status_now === 'Not distressed' && f.EBIT_m !== null && f.EBIT_m !== '')
+      .map((f) => ({ ticker: f.ticker, company: f.company, tier: f.tier, EBIT_m: +f.EBIT_m, interest_now_m: +f.interest_m || 0,
+        interest_after_m: Math.round(Math.max(0, (+f.interest_m || 0) + d * (+f.debt_m || 0)) * 100) / 100,
+        breakeven_rate_rise_pp: f.breakeven_rate_rise_pp === null || f.breakeven_rate_rise_pp === '' ? null : +f.breakeven_rate_rise_pp }))
+      .filter((f) => f.interest_after_m > 0 && f.EBIT_m < f.interest_after_m)
+      .sort((a, b) => (a.breakeven_rate_rise_pp ?? 1e9) - (b.breakeven_rate_rise_pp ?? 1e9));
+  }
+});
+
+dash.calc('sample', { inputs: ['firms'], title: 'Companies scored', description: 'Number of companies with a 2026 probability.', fn: (firms) => [{ group: 'All companies', firms: firms.length }] });
+dash.calc('scenario', {
+  inputs: ['firms', 'rate_scores'], title: 'Each company in the rate scenario',
+  description: 'Per company: FY2025 interest plus the chosen rate change times FY2025 debt, the cover that leaves, and the probability the model gives with that interest bill (scored in advance for every whole point from -10 to +15).',
+  fn: (firms, scores) => {
+    const by = new Map(scores.map((r) => [r.ticker, r]));
+    const rate = Number(dash.params().rate_pp); const d = isFinite(rate) ? rate / 100 : 0.05;
+    return firms.map((f) => { const after = Math.max(0, (+f.interest_m || 0) + d * (+f.debt_m || 0)); const e = f.EBIT_m === null || f.EBIT_m === '' ? null : +f.EBIT_m;
+      const pp = Math.round(d * 100), col = 'p' + (pp < 0 ? 'm' + -pp : pp), s = by.get(f.ticker), q = s && s[col] !== undefined ? +s[col] : null;
+      return { ticker: f.ticker, probability_after: q, tier_after: q === null ? null : q >= 0.5 ? 'High risk' : q >= 0.115 ? 'Watch' : 'Low risk', interest_after_m: Math.round(after * 100) / 100, coverage_after: e === null || after <= 0 ? null : Math.round(e / after * 100) / 100 }; });
+  }
+});
+
+window.egxNum = (k, d) => { const v = Number(dash.params()[k] ?? d); return isFinite(v) ? v : d; };
+dash.calc('infl_firms', {
+  inputs: ['firms', 'inflation_base'], title: 'Cost scenario by company',
+  description: 'Companies covering interest in FY2025 with reported revenue. Scenario EBIT = EBIT - operating costs x cost rise x (1 - share passed on); operating costs = revenue - EBITDA. A company loses cover if scenario EBIT is below its FY2025 interest.',
+  fn: (firms, costs) => {
+    const p = dash.params(), up = Number(p.infl_pp ?? 10) / 100, kept = 1 - Number(p.passed_pct ?? 70) / 100, by = new Map(costs.map((r) => [r.ticker, r])), r2 = (v) => Math.round(v * 100) / 100;
+    return firms.filter((f) => f.status_now === 'Not distressed' && by.get(f.ticker) && by.get(f.ticker).cash_costs_m).map((f) => {
+      const c = +by.get(f.ticker).cash_costs_m, rev = +by.get(f.ticker).revenue_m, e = +f.EBIT_m, i = +f.interest_m || 0, a = e - c * up * kept;
+      return { ticker: f.ticker, company: f.company, sector: f.sector, EBIT_m: e, interest_m: i, ebit_after_m: r2(a), margin_now: rev > 0 ? e / rev : null, margin_after: rev > 0 ? a / rev : null, loses: i > 0 && a < i ? 1 : 0, breaks_at_pct: i > 0 && c > 0 && kept > 0.0001 ? Math.round((e - i) / (c * kept) * 1000) / 10 : null };
+    }).sort((x, y) => (x.breaks_at_pct ?? 1e9) - (y.breaks_at_pct ?? 1e9));
+  }
+});
+dash.calc('infl_total', { inputs: ['infl_firms'], title: 'Cost scenario, all companies', description: 'Covering companies in the calculation and how many would lose cover.', fn: (rows) => [{ group: 'Covering interest now', firms: rows.length, lose: rows.filter((r) => r.loses).length }] });
+dash.calc('infl_sectors', {
+  inputs: ['infl_firms'], title: 'Cost scenario by sector', description: 'Per sector: covering companies, how many would lose cover, and the median EBIT margin before and in the scenario.',
+  fn: (rows) => {
+    const by = {}, med = (a) => { const s = a.filter((v) => v !== null).sort((x, y) => x - y), n = s.length; return n ? Math.round((n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) * 10000) / 10000 : null; };
+    rows.forEach((r) => { (by[r.sector] || (by[r.sector] = [])).push(r); });
+    return Object.entries(by).map(([sector, g]) => { const lose = g.filter((r) => r.loses).length; return { sector, firms: g.length, lose, share: Math.round(lose / g.length * 1000) / 1000, margin_now: med(g.map((r) => r.margin_now)), margin_after: med(g.map((r) => r.margin_after)) }; })
+      .sort((a, b) => b.share - a.share || (b.margin_now - b.margin_after) - (a.margin_now - a.margin_after));
+  }
+});
+const recordOf = (history, firms) => { const sec = new Map(firms.map((f) => [f.ticker, f.sector])); return history.map((h) => ({ s: sec.get(h.ticker), t: h.ticker, y: +h.year, d: h.status === 'Distressed' ? 1 : 0, ok: !!h.status })).filter((h) => h.s && h.ok && h.y < 2025); };
+const shareOf = (g, hi) => { const q = g.filter((h) => (h.y >= 2023) === hi); return q.length ? Math.round(q.reduce((s, h) => s + h.d, 0) / q.length * 1000) / 1000 : null; };
+dash.calc('infl_record', { inputs: ['history', 'firms'], title: 'Distress before and during high inflation, by sector', description: 'Share of company-years with EBIT below interest in 2020-2022 and 2023-2024, for the companies scored for 2026. Sectors with at least five companies.',
+  fn: (history, firms) => { const by = {}; recordOf(history, firms).forEach((h) => { (by[h.s] || (by[h.s] = [])).push(h); });
+    return Object.entries(by).map(([sector, g]) => { const a = shareOf(g, false), b = shareOf(g, true); return { sector, firms: new Set(g.map((h) => h.t)).size, low_period: a, high_period: b, change: Math.round((b - a) * 1000) / 1000 }; }).filter((r) => r.firms >= 5).sort((x, y) => y.change - x.change); } });
+dash.calc('infl_record_all', { inputs: ['history', 'firms', 'economy'], title: 'Distress before and during high inflation', description: 'All companies scored for 2026, with average inflation in 2020-2022 and 2023-2024.',
+  fn: (history, firms, economy) => { const g = recordOf(history, firms), avg = (a, b) => { const q = economy.filter((r) => +r.year >= a && +r.year <= b); return Math.round(q.reduce((s, r) => s + +r.inflation_pct, 0) / q.length); }; return [{ group: 'All companies', low_period: shareOf(g, false), high_period: shareOf(g, true), inflation_low: avg(2020, 2022), inflation_high: avg(2023, 2024) }]; } });
+dash.calc('year_result', { inputs: ['validation'], title: 'Predicted against actual, by year', description: 'Per tested year: companies, distressed, flagged (watch or high risk), caught, missed, false alarms and new cases.',
+  fn: (rows) => ['2024', '2025'].map((y) => { const g = rows.filter((r) => String(r.year) === y), n = (f) => g.filter(f).length; return { year: y, companies: g.length, distressed: n((r) => r.actual === 'Distressed'), flagged: n((r) => r.rating !== 'Low risk'), caught: n((r) => r.result === 'Caught'), missed: n((r) => r.result === 'Missed'), false_alarm: n((r) => r.result === 'False alarm'), new_cases: n((r) => r.actual === 'Distressed' && r.before === 'Covered'), new_caught: n((r) => r.result === 'Caught' && r.before === 'Covered') }; }) });
+dash.calc('year_tiers', { inputs: ['validation'], title: 'Ratings and outcomes, by year', description: 'Per year and rating: companies, how many became distressed and how many of those were healthy the year before. Outcomes are empty for 2026.',
+  fn: (rows) => ['2024', '2025', '2026'].flatMap((y) => ['High risk', 'Watch', 'Low risk'].map((t) => { const g = rows.filter((r) => String(r.year) === y && r.rating === t), d = g.filter((r) => r.actual === 'Distressed'), known = y !== '2026'; return { key: y + ' ' + t, year: y, tier: t, firms: g.length, distressed: known ? d.length : null, new_distress: known ? d.filter((r) => r.before === 'Covered').length : null, distress_rate: known && g.length ? Math.round(d.length / g.length * 10000) / 10000 : null }; })) });
+dash.calc('known_2026', { inputs: ['validation'], title: 'FY2026 outcomes entered', description: 'Companies whose FY2026 ended in June or August 2026, and how many outcomes have been entered.', fn: (rows) => { const g = rows.filter((r) => String(r.year) === '2026' && /June|August/.test(r.year_end || '')); return [{ group: 'All companies', closed: g.length, checked: g.filter((r) => r.actual).length }]; } });
+dash.calc('auc_base', { inputs: ['pooled'], title: 'Reading the ranking scores', description: 'Random PR-AUC = share of companies that became distressed; times = model PR-AUC divided by it; roc_per_100 = ROC-AUC times 100.',
+  fn: (rows) => ['all', 'new_distress'].map((s) => { const f = (m) => rows.find((r) => r.subset === s && r.metric === m && r.score.startsWith('Final')), p = f('PR_AUC'), b = p.n_pos / p.n; return { subset: s, pr_random: Math.round(b * 100) / 100, times: Math.round(p.value / b * 10) / 10, roc_per_100: Math.round(f('ROC_AUC').value * 100) }; }) });
+
+dash.calc('flags', {
+  inputs: ['firms', 'validation', 'history'], title: 'Red and green flags, 2026',
+  description: 'The flag set for each company (rules in dashboard_scenarios.py) with its FY2025 cover, years in distress since 2020 and the rate rise it can absorb.',
+  fn: (firms, rows, history) => {
+    const fl = new Map(rows.filter((r) => String(r.year) === '2026').map((r) => [r.ticker, r.flag])), by = {};
+    history.forEach((h) => { const b = by[h.ticker] || (by[h.ticker] = { n: 0, d: 0 }); if (h.status) { b.n += 1; if (h.status === 'Distressed') b.d += 1; } });
+    return firms.map((f) => { const b = by[f.ticker] || { n: 0, d: 0 }; return { ticker: f.ticker, company: f.company, sector: f.sector, flag: fl.get(f.ticker) || 'None', tier: f.tier, status_now: f.status_now, probability: +f.probability_2026, icr: f.icr, interest_m: f.interest_m, debt_m: f.debt_m, EBIT_m: f.EBIT_m, neg_equity: +f.neg_equity, years: b.n, years_distressed: b.d, absorbs_pp: f.breakeven_rate_rise_pp === null || f.breakeven_rate_rise_pp === '' ? null : +f.breakeven_rate_rise_pp }; });
+  }
+});
+dash.calc('flag_counts', { inputs: ['flags'], title: 'Flags, 2026', description: 'Companies with each flag.', fn: (rows) => ['Red', 'Green', 'None'].map((flag) => ({ flag, firms: rows.filter((r) => r.flag === flag).length })) });
+dash.calc('flag_test', { inputs: ['validation'], title: 'Flags in past years', description: 'The same rules applied to the statements before 2024 and 2025: companies with each flag and how many became distressed.',
+  fn: (rows) => ['Red', 'None', 'Green'].map((flag) => { const g = (y) => rows.filter((r) => r.flag === flag && String(r.year) === y), d = (a) => a.filter((r) => r.actual === 'Distressed').length, a = g('2024'), b = g('2025'); return { flag, y2024: d(a) + ' of ' + a.length, y2025: d(b) + ' of ' + b.length, distressed: d(a) + d(b), companies: a.length + b.length, rate: Math.round((d(a) + d(b)) / (a.length + b.length) * 1000) / 1000 }; }) });
+dash.calc('changes', { inputs: ['validation'], title: 'Change since the 2025 rating', description: 'Per company: the probability given beforehand for 2025 and for 2026, the difference and both ratings. Companies without a 2025 rating are left out.',
+  fn: (rows) => { const by = new Map(rows.filter((r) => String(r.year) === '2025').map((r) => [r.ticker, r])); return rows.filter((r) => String(r.year) === '2026' && by.get(r.ticker)).map((r) => { const b = by.get(r.ticker); return { ticker: r.ticker, company: r.company, sector: r.sector, before: +b.probability, now: +r.probability, change: Math.round((+r.probability - +b.probability) * 10000) / 10000, rating_before: b.rating, rating_now: r.rating }; }); } });
+dash.calc('moves', { inputs: ['changes'], title: 'Ratings, 2025 to 2026', description: 'Companies by their 2025 rating (rows) and 2026 rating (columns).',
+  fn: (rows) => ['High risk', 'Watch', 'Low risk'].map((from) => { const n = (to) => rows.filter((r) => r.rating_before === from && r.rating_now === to).length; return { from, to_high: n('High risk'), to_watch: n('Watch'), to_low: n('Low risk') }; }) });
+dash.calc('change_counts', { inputs: ['changes'], title: 'Rating changes', description: 'Companies whose 2026 rating is riskier, safer or the same as their 2025 rating.',
+  fn: (rows) => { const k = { 'Low risk': 0, Watch: 1, 'High risk': 2 }, n = (f) => rows.filter((r) => f(k[r.rating_now] - k[r.rating_before])).length; return [{ group: 'Rated in both years', up: n((v) => v > 0), down: n((v) => v < 0), same: n((v) => v === 0) }]; } });
+
+dash.calc('stress_curve', {
+  inputs: ['firms'], title: 'Interest-rate what-if, every change',
+  description: 'For each rate change from -10 to +15 points: firms that would stop covering interest, and distressed firms that would cover it again.',
+  fn: (firms) => {
+    const out = [];
+    for (let p = -10; p <= 15; p++) {
+      const after = (f) => Math.max(0, (+f.interest_m || 0) + p / 100 * (+f.debt_m || 0));
+      const ok = firms.filter((f) => f.EBIT_m !== null && f.EBIT_m !== '');
+      out.push({ rate_pp: p, stop: ok.filter((f) => f.status_now === 'Not distressed' && after(f) > 0 && +f.EBIT_m < after(f)).length, again: ok.filter((f) => f.status_now === 'Distressed' && after(f) > 0 && +f.EBIT_m >= after(f)).length });
+    }
+    return out;
+  }
+});
+</script>
+
+<script>
+// pages, controls, theme, print
+(function () {
+  const PAGES = ['overview', 'firms', 'mine', 'flags', 'recovery', 'economy', 'inflation', 'model']; const E = window.egx, all = E.all;
+  const show = (name) => {
+    all('[data-pane]').forEach((s) => { s.hidden = s.getAttribute('data-pane') !== name; });
+    all('[data-tabbtn]').forEach((b) => { const on = b.getAttribute('data-tabbtn') === name; b.classList.toggle('on', on); b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; });
+    all('[data-filters]').forEach((x) => { x.hidden = ['economy', 'inflation', 'model', 'mine'].includes(name); });
+    all('[data-ratectl]').forEach((x) => { x.hidden = name === 'inflation' || name === 'model'; }); all('[data-inflctl]').forEach((x) => { x.hidden = name !== 'inflation'; });
+    all('[data-panel]').forEach((x) => x.classList.remove('open')); all('[data-panelbtn]').forEach((x) => x.setAttribute('aria-expanded', 'false'));
+    window.egxPage = name; dash.setLink(name);
+  };
+  window.egxShowTab = show; window.egxPage = 'overview';
+  all('[data-tabbtn]').forEach((b) => {
+    b.addEventListener('click', () => { E.view(false); show(b.getAttribute('data-tabbtn')); if (b.getAttribute('data-tabbtn') === 'firms') dash.draw('screen'); });
+    b.addEventListener('keydown', (e) => { const k = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!k) return; e.preventDefault(); const n = PAGES[(PAGES.indexOf(b.getAttribute('data-tabbtn')) + k + PAGES.length) % PAGES.length]; E.view(false); show(n); all('[data-tabbtn="' + n + '"]').forEach((x) => x.focus()); });
+  });
+  all('[data-back]').forEach((b) => b.addEventListener('click', () => { E.view(false); dash.draw('screen'); }));
+  all('[data-panelbtn]').forEach((b) => b.addEventListener('click', () => all('[data-panel]').forEach((p) => { const on = p.classList.toggle('open'); b.setAttribute('aria-expanded', on ? 'true' : 'false'); })));
+
+  // filters: one set for every page that lists companies
+  const refilter = () => ['match-n', 'strip', 'change-rows', 'flagged', 'sectors', 'screen', 'recovery-rows', 'red-rows', 'green-rows'].forEach((n) => dash.draw(n));
+  window.egxSector = (s) => { E.state.sector = s; all('.f-sector').forEach((x) => { x.value = s; }); refilter(); };
+  all('[data-tier]').forEach((c) => { c.checked = true; c.addEventListener('change', () => { const t = c.getAttribute('data-tier'); if (c.checked) E.state.tiers.add(t); else E.state.tiers.delete(t); refilter(); }); });
+  all('.f-status').forEach((s) => { s.value = ''; s.addEventListener('change', () => { E.state.status = s.value; refilter(); }); });
+  all('[data-reset]').forEach((b) => b.addEventListener('click', () => { E.state.tiers = new Set(['High risk', 'Watch', 'Low risk']); E.state.status = ''; all('[data-tier]').forEach((c) => { c.checked = true; }); all('.f-status').forEach((s) => { s.value = ''; }); window.egxSector(''); }));
+  dash.draw('f-sector', (sel) => { const d = dash.data('sector_risk'); const names = d.status === 'ok' ? d.data.map((r) => r.sector).sort() : []; sel.replaceChildren(new Option('All sectors', ''), ...names.map((n) => new Option(n, n))); sel.value = E.state.sector; sel.onchange = () => window.egxSector(sel.value); });
+  dash.draw('match-n', (e) => { const f = dash.data('firms'); e.textContent = f.status === 'ok' ? f.data.filter(E.keep).length + ' of ' + f.data.length : '—'; });
+
+  // find a company
+  const hits = () => { const f = dash.data('firms'), q = E.state.q; if (f.status !== 'ok' || !q) return []; const t = (x) => x.ticker.toLowerCase(); return f.data.filter((x) => (x.ticker + ' ' + x.company).toLowerCase().includes(q)).sort((a, b) => (t(b).startsWith(q) - t(a).startsWith(q)) || (a.ticker < b.ticker ? -1 : 1)); };
+  const pick = (f) => { E.state.q = ''; all('.search').forEach((s) => { s.value = ''; }); dash.draw('suggest'); E.openFirm(f.ticker); };
+  all('.search').forEach((s) => { s.addEventListener('input', () => { E.state.q = s.value.trim().toLowerCase(); dash.draw('suggest'); }); s.addEventListener('keydown', (e) => { if (e.key === 'Enter' && hits()[0]) pick(hits()[0]); if (e.key === 'Escape') { s.value = ''; E.state.q = ''; dash.draw('suggest'); } }); });
+  dash.draw('suggest', (box) => { box.replaceChildren(); if (!E.state.q) return; const h = hits().slice(0, 6); if (!h.length) { box.appendChild(E.el('p', '', 'No company matches.')); return; } h.forEach((f) => { const b = E.el('button'); b.appendChild(E.el('b', '', f.ticker)); b.appendChild(E.el('small', '', f.company)); b.addEventListener('click', () => pick(f)); box.appendChild(b); }); });
+
+  const theme = (dark) => { document.querySelectorAll('.ew').forEach((r) => r.classList.toggle('t-dark', dark)); all('[data-themebtn]').forEach((b) => b.setAttribute('aria-pressed', dark ? 'true' : 'false')); };
+  let dark = false; try { dark = localStorage.getItem('egx-theme') === 'dark'; } catch (e) {}
+  theme(dark);
+  all('[data-themebtn]').forEach((b) => b.addEventListener('click', () => { dark = !dark; theme(dark); try { localStorage.setItem('egx-theme', dark ? 'dark' : 'light'); } catch (e) {} }));
+  window.addEventListener('beforeprint', () => all('[data-pane]').forEach((s) => { s.hidden = false; }));
+  window.addEventListener('afterprint', () => show(window.egxPage));
+  const h = (location.hash || '').slice(1); if (PAGES.includes(h)) show(h); else show('overview');
+})();
+</script>
+
+<script>
+// overview and recovery
+(function () {
+  const E = window.egx; const one = () => true;
+  E.val('k-new', 'new_warnings', one, 'flagged'); E.val('b-new', 'new_warnings', one, 'healthy');
+  E.val('k-dist', 'likely_recover', one, 'distressed'); E.val('k-stay', 'likely_recover', one, 'stay'); E.val('k-rec', 'likely_recover', one, 'likely');
+  E.val('r-likely', 'likely_recover', one, 'likely'); E.val('r-all', 'likely_recover', one, 'distressed'); E.val('n-dist', 'likely_recover', one, 'distressed'); E.val('n-all', 'sample', one, 'firms');
+  [['high', 'High risk'], ['watch', 'Watch'], ['low', 'Low risk']].forEach(([k, t]) => { E.val('ct-' + k, 'tier_counts', (r) => r.tier === t, 'firms');  });
+
+  const WATCH = 0.115, HIGH = 0.5;
+  dash.draw('strip', (box) => {
+    const f = dash.data('firms'); if (E.fail(box, f) || f.status !== 'ok') return;
+    const W = Math.max(280, box.clientWidth), r = W < 520 ? 3 : W < 900 ? 4 : 5, step = 2 * r + 1.6, axisH = 24;
+    // square-root scale: spreads the many firms near zero; the zone widths match the headers above
+    const x = d3.scaleSqrt().domain([0, 1]).range([0, W]);
+    const pts = f.data.map((d) => ({ d, x: Math.min(W - r - 1, Math.max(r + 1, x(+d.probability_2026))) })).sort((a, b) => a.x - b.x);
+    const placed = [];
+    pts.forEach((p) => { for (let k = 0; k < 400; k++) { const y = (k % 2 ? 1 : -1) * Math.ceil(k / 2) * step / 2; if (!placed.some((q) => (q.x - p.x) ** 2 + (q.y - y) ** 2 < step * step)) { p.y = y; placed.push(p); break; } } });
+    const ext = d3.max(placed, (p) => Math.abs(p.y)) || 0, H = Math.max(196, 2 * ext + 2 * r + 16) + axisH, cy = (H - axisH) / 2;
+    const svg = E.fresh(box, W, H, 'All firms by 2026 probability of distress. The table below lists the flagged firms.');
+    [[0, WATCH, '--low', 0], [WATCH, HIGH, '--watch', 7], [HIGH, 1, '--high', 7]].forEach(([a, b, c, o]) => {
+      svg.append('rect').attr('x', x(a)).attr('width', x(b) - x(a)).attr('y', 0).attr('height', H - axisH).style('fill', `color-mix(in srgb, var(${c}) ${o}%, transparent)`);
+      svg.append('line').attr('x1', x(a) + 0.5).attr('x2', x(a) + 0.5).attr('y1', 0).attr('y2', H - axisH).attr('stroke-width', 1).style('stroke', 'var(--axis)');
+    });
+    const ticks = W < 520 ? [WATCH, 0.25, HIGH, 1] : [0, 0.02, 0.05, WATCH, 0.2, 0.35, HIGH, 0.75, 1];
+    svg.selectAll('text.ax').data(ticks).enter().append('text').attr('x', (v) => x(v)).attr('y', H - 6).attr('text-anchor', (v) => (v === 0 ? 'start' : v === 1 ? 'end' : 'middle')).text((v) => (v === WATCH ? '11.5%' : Math.round(v * 100) + '%'));
+    const t = E.tip(box);
+    const m = svg.selectAll('.mk').data(placed).enter().append('rect').attr('class', 'mk').attr('x', (p) => p.x - r).attr('y', (p) => cy + p.y - r).attr('width', 2 * r).attr('height', 2 * r).attr('rx', (p) => (p.d.status_now === 'Distressed' ? 0 : r)).style('fill', (p) => E.col[p.d.tier]).style('opacity', (p) => (E.keep(p.d) ? 1 : 0.13)).on('click', (ev, p) => E.openFirm(p.d.ticker));
+    E.hover(m, box, t, (p) => p.d.ticker + ' ' + E.pct(p.d.probability_2026), (p) => p.d.company + (p.d.status_now === 'Distressed' ? ', distressed now' : ', covers interest now'));
+    if (W >= 480) { // name the riskiest firms where there is room
+      const boxes = []; const free = (b) => !boxes.some((q) => b.x0 < q.x1 && b.x1 > q.x0 && b.y0 < q.y1 && b.y1 > q.y0) && !placed.some((p) => p.x + r > b.x0 && p.x - r < b.x1 && cy + p.y + r > b.y0 && cy + p.y - r < b.y1);
+      const cand = placed.filter((p) => p.d.tier === 'High risk').concat(placed.filter((p) => p.d.tier === 'Watch' && p.d.status_now !== 'Distressed').slice(-5));
+      cand.filter((p) => E.keep(p.d)).sort((a, b) => b.x - a.x).forEach((p) => {
+        const tx = svg.append('text').attr('class', 'tk').attr('text-anchor', 'middle').text(p.d.ticker); const w = tx.node().getComputedTextLength() + 4;
+        for (const dy of [-r - 5, r + 13, -r - 19, r + 27]) { const y = cy + p.y + dy, cx = Math.min(W - w / 2, p.x); const b = { x0: cx - w / 2, x1: cx + w / 2, y0: y - 10, y1: y + 3 }; if (b.y0 > 2 && free(b)) { boxes.push(b); tx.attr('x', cx).attr('y', y); return; } }
+        tx.remove();
+      });
+    }
+  });
+
+  document.querySelectorAll('.ew [data-flagbtn]').forEach((b) => b.addEventListener('click', () => { E.state.flag = b.getAttribute('data-flagbtn'); document.querySelectorAll('.ew [data-flagbtn]').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); dash.draw('flagged'); }));
+  document.querySelectorAll('.ew [data-more]').forEach((b) => b.addEventListener('click', () => {
+    E.state.showAll = !E.state.showAll; b.setAttribute('aria-expanded', E.state.showAll ? 'true' : 'false');
+    b.querySelectorAll('[data-more-on]').forEach((s) => { s.hidden = !E.state.showAll; }); b.querySelectorAll('[data-more-off]').forEach((s) => { s.hidden = E.state.showAll; }); dash.draw('flagged');
+  }));
+  dash.draw('flagged', (tb) => {
+    tb.replaceChildren(); const f = dash.data('firms'), idx = E.histIdx(); E.failRow(tb, f, 9); if (f.status !== 'ok' || !idx) return;
+    const rows = f.data.filter(E.keep).filter((r) => (E.state.flag === 'new' ? r.status_now === 'Not distressed' && r.tier !== 'Low risk' : r.status_now === 'Distressed')).sort((a, b) => b.probability_2026 - a.probability_2026);
+    if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No company here matches the filters.', 'muted').colSpan = 9; tb.appendChild(tr); }
+    (E.state.showAll ? rows : rows.slice(0, 10)).forEach((r) => E.firmRow(tb, r, idx, +r.probability_2026, E.col[r.tier]));
+  });
+  dash.draw('sectors', (tb) => {
+    tb.replaceChildren(); const d = dash.data('sector_risk'); E.failRow(tb, d, 6); if (d.status !== 'ok') return; const max = d3.max(d.data, (s) => s.firms);
+    d.data.filter((s) => !E.state.sector || s.sector === E.state.sector).forEach((s) => {
+      const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(s.sector)); const b = E.el('button', 'fm', s.sector); E.td(tr, '').appendChild(b);
+      E.td(tr, s.firms, 'num'); E.td(tr, s.high, 'num hide-s'); E.td(tr, s.watch, 'num hide-s'); E.td(tr, E.pct(s.at_risk_share, 0), 'num');
+      const bar = E.el('div', 'stackbar'); bar.style.width = 100 * s.firms / max + '%'; [['high', '--high'], ['watch', '--watch'], ['low', '--low']].forEach(([k, c]) => { if (!s[k]) return; const i = E.el('i'); i.style.flex = s[k] + ' 1 0'; i.style.background = `var(${c})`; bar.appendChild(i); }); E.td(tr, '').appendChild(bar);
+      tr.addEventListener('click', () => window.egxSector(E.state.sector === s.sector ? '' : s.sector)); tb.appendChild(tr);
+    });
+  });
+  // flow from today's position to the 2026 outlook
+  dash.draw('flow', (box) => {
+    const d = dash.data('tier_counts'); if (E.fail(box, d) || d.status !== 'ok') return; const W = Math.max(260, box.clientWidth), H = 280, gap = 26, nw = 6; const get = (t) => d.data.find((r) => r.tier === t) || { firms: 0, healthy_now: 0, distressed_now: 0 };
+    const T = ['Low risk', 'Watch', 'High risk'].map((t) => ({ t, ...get(t) })), n = d3.sum(T, (r) => r.firms), left = [['healthy_now', 'Covers interest'], ['distressed_now', 'Does not']].map(([k, l]) => ({ k, l, n: d3.sum(T, (r) => r[k]) }));
+    const s = (H - 2 * gap - 24) / n, y0 = 4; let y = y0 + gap / 2; left.forEach((q) => { q.y = y; q.o = y; y += q.n * s + gap; }); y = y0; T.forEach((q) => { q.y = y; q.o = y; y += q.firms * s + gap; });
+    const lw = W < 420 ? 92 : 106, rw = W < 420 ? 74 : 84, x0 = lw, x1 = W - rw, mid = (x0 + x1) / 2;
+    const svg = E.fresh(box, W, H, left.map((q) => q.l + ': ' + q.n).join(', ') + '. 2026 outlook: ' + T.map((q) => q.t + ' ' + q.firms).join(', ')); const t = E.tip(box); const links = [];
+    left.forEach((q) => T.forEach((r) => { const v = r[q.k]; if (!v) return; const h = v * s; links.push({ q, r, v, a: q.o, b: r.o, h }); q.o += h; r.o += h; }));
+    const p = svg.selectAll('path').data(links).enter().append('path').attr('d', (l) => `M${x0 + nw},${l.a}C${mid},${l.a} ${mid},${l.b} ${x1},${l.b}L${x1},${l.b + l.h}C${mid},${l.b + l.h} ${mid},${l.a + l.h} ${x0 + nw},${l.a + l.h}Z`).style('fill', (l) => E.col[l.r.t]).style('opacity', 0.38);
+    E.hover(p, box, t, (l) => l.v + ' companies', (l) => (l.q.k === 'healthy_now' ? 'cover interest today, ' : 'do not cover interest today, ') + l.r.t.toLowerCase() + ' for 2026');
+    left.forEach((q) => { const m = q.y + q.n * s / 2; svg.append('rect').attr('x', x0).attr('y', q.y).attr('width', nw).attr('height', q.n * s).style('fill', 'var(--ink)'); svg.append('text').attr('class', 'v').attr('x', 0).attr('y', m).text(q.n); svg.append('text').attr('x', 0).attr('y', m + 16).text(q.l); });
+    T.forEach((q) => { const m = q.y + q.firms * s / 2; svg.append('rect').attr('x', x1).attr('y', q.y).attr('width', nw).attr('height', Math.max(1, q.firms * s)).style('fill', E.col[q.t]); svg.append('text').attr('class', 'v').attr('x', x1 + nw + 10).attr('y', m + 1).text(q.firms); svg.append('text').attr('x', x1 + nw + 10).attr('y', m + 16).text(q.t); });
+  });
+  dash.draw('recovery-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('recovery'), f = dash.data('firms'), idx = E.histIdx(); E.failRow(tb, d, 9); if (d.status !== 'ok' || f.status !== 'ok' || !idx) return;
+    const by = new Map(f.data.map((r) => [r.ticker, r])); const rows = d.data.filter((r) => E.keep(by.get(r.ticker))); if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No distressed company matches the filters.', 'muted').colSpan = 9; tb.appendChild(tr); } rows.forEach((r) => E.firmRow(tb, by.get(r.ticker), idx, r.recovery_chance, r.recovery_chance > 0.5 ? 'var(--acc)' : 'var(--low)'));
+  });
+})();
+</script>
+
+<script>
+// firms
+(function () {
+  const E = window.egx;
+  const sorted = () => { const d = dash.data('firms'); return d.status === 'ok' ? d.data.slice().sort((a, b) => b.probability_2026 - a.probability_2026) : null; };
+  const cur = () => { const s = sorted(); if (!s) return null; if (!E.state.firm) E.state.firm = (s.find((f) => f.status_now === 'Not distressed') || s[0]).ticker; return s.find((f) => f.ticker === E.state.firm) || null; };
+  const mark = (n, field, t) => { n.setAttribute('data-source', 'firms'); n.setAttribute('data-field', field); n.setAttribute('data-where', 'ticker=' + encodeURIComponent(t)); return n; };
+  const S = E.state;
+  E.all('[data-sort]').forEach((b) => b.addEventListener('click', () => { const k = b.getAttribute('data-sort'); if (S.sort === k) S.dir = -S.dir; else { S.sort = k; S.dir = ['ticker', 'sector', 'icr', 'after'].includes(k) ? 1 : -1; } E.all('[data-sort]').forEach((x) => { const t = x.closest('th'), on = x === b; if (t) { if (on) t.setAttribute('aria-sort', S.dir > 0 ? 'ascending' : 'descending'); else t.removeAttribute('aria-sort'); } }); dash.draw('screen'); }));
+  E.all('[data-more-all]').forEach((b) => b.addEventListener('click', () => { S.showRows = !S.showRows; b.setAttribute('aria-expanded', S.showRows ? 'true' : 'false'); E.all('[data-all-on]').forEach((s) => { s.hidden = !S.showRows; }); E.all('[data-all-off]').forEach((s) => { s.hidden = S.showRows; }); dash.draw('screen'); }));
+  const RANK = { 'Low risk': 0, 'Watch': 1, 'High risk': 2 };
+  const afterText = (r) => (!r || r.coverage_after === null ? ['no interest', ''] : r.coverage_after >= 10 ? ['\u226510×', ''] : r.coverage_after <= -5 ? ['\u2264\u22125×', 'bad-t'] : [E.neg(r.coverage_after.toFixed(r.coverage_after.toFixed(1) === '1.0' ? 2 : 1)) + '×', r.coverage_after < 1 ? 'bad-t' : '']);
+  dash.draw('screen', (tb) => {
+    tb.replaceChildren(); const d = dash.data('firms'), sc = dash.data('scenario'); E.failRow(tb, d, 8); if (d.status !== 'ok' || sc.status !== 'ok') return; const by = new Map(sc.data.map((r) => [r.ticker, r]));
+    const key = (f) => (S.sort === 'tier' ? RANK[f.tier] : S.sort === 'after' ? (by.get(f.ticker) || {}).coverage_after ?? NaN : S.sort === 'pafter' ? (by.get(f.ticker) || {}).probability_after ?? NaN : S.sort === 'ticker' || S.sort === 'sector' ? f[S.sort] : S.sort === 'icr' && !(E.num(f.interest_m) > 0) ? NaN : E.num(f[S.sort]));
+    const rows = d.data.filter(E.keep).sort((a, b) => { const x = key(a), y = key(b); if (typeof x === 'string') return S.dir * (x < y ? -1 : x > y ? 1 : 0); if (isNaN(x) || isNaN(y)) return isNaN(x) - isNaN(y); return S.dir * (x - y) || b.probability_2026 - a.probability_2026; });
+    if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No company matches the filters.', 'muted').colSpan = 8; tb.appendChild(tr); return; }
+    (S.showRows ? rows : rows.slice(0, 25)).forEach((f) => {
+      const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(f.ticker)); E.td(tr, '').appendChild(E.firmBtn(f, f.company)); E.td(tr, f.sector, 'hide-m muted'); const [c, k] = E.cover(f.icr, f.interest_m, f.status_now, f.debt_m); E.td(tr, c, 'num ' + (k === 'bad' ? 'bad-t' : '')); const [a, ac] = afterText(by.get(f.ticker)); E.td(tr, a, 'num hide-t ' + ac);
+      E.td(tr, E.pct(f.debtTA, 0), 'num hide-m'); E.td(tr, E.pct(f.probability_2026, 1), 'num').style.fontWeight = 600; E.td(tr, E.pct((by.get(f.ticker) || {}).probability_after, 1), 'num hide-s'); E.td(tr, '', 'hide-s').appendChild(E.chipEl(f.tier)); tr.addEventListener('click', () => E.openFirm(f.ticker)); tb.appendChild(tr);
+    });
+  });
+  dash.draw('firm-head', (box) => { box.replaceChildren(); const f = cur(); if (!f) return; box.appendChild(E.el('h2', '', f.company)); box.appendChild(E.el('p', 'muted', f.ticker + ', ' + f.sector + '. Reports in ' + f.currency + '.')); });
+  dash.draw('firm-tier', (s) => { const f = cur(); s.replaceChildren(); if (!f) return; const g = E.chipEl(f.tier); s.appendChild(mark(g, 'tier', f.ticker)); });
+  const scen = () => { const f = cur(), s = dash.data('scenario'); return f && s.status === 'ok' ? s.data.find((r) => r.ticker === f.ticker) || null : null; };
+  const smark = (n, field, t) => { mark(n, field, t); n.setAttribute('data-source', 'scenario'); return n; };
+  dash.draw('firm-p2', (s) => { const r = scen(); if (!r) { s.textContent = '—'; return; } s.replaceChildren(smark(E.el('span', '', E.pct(r.probability_after)), 'probability_after', r.ticker)); });
+  dash.draw('firm-tier2', (s) => { const r = scen(); s.replaceChildren(); if (r && r.tier_after) s.appendChild(smark(E.chipEl(r.tier_after), 'tier_after', r.ticker)); });
+  dash.draw('firm-scenario', (tb) => {
+    tb.replaceChildren(); const f = cur(), r = scen(); if (!f || !r) return; const i = E.num(f.interest_m) || 0, e = E.num(f.EBIT_m), a = r.interest_after_m, sg = (v, t) => (v > 0 ? '+' : '') + t;
+    const row = (k, x, y, z, bad) => { const tr = E.el('tr'); E.td(tr, k); E.td(tr, x, 'num'); E.td(tr, y, 'num' + (bad ? ' bad-t' : '')).style.fontWeight = 600; E.td(tr, z, 'num muted'); tb.appendChild(tr); };
+    row('Interest expense (m)', E.fix(i, 1), E.fix(a, 1), sg(a - i, E.fix(a - i, 1)));
+    row('EBIT less interest (m)', E.fix(e - i, 1), E.fix(e - a, 1), sg(i - a, E.fix(i - a, 1)), a > 0 && e < a);
+    row('Interest cover', E.cover(f.icr, f.interest_m, f.status_now, f.debt_m)[0], afterText(r)[0], '', a > 0 && e < a);
+    const dp = (r.probability_after - f.probability_2026) * 100; row('2026 probability of distress', E.pct(f.probability_2026), E.pct(r.probability_after), sg(+dp.toFixed(1), E.neg((+dp.toFixed(1)).toFixed(1))) + ' pts');
+    row('Rating', f.tier, r.tier_after, f.tier === r.tier_after ? 'No change' : 'Changed');
+  });
+  dash.draw('firm-scenario-note', (p) => { const f = cur(), r = scen(); p.textContent = ''; if (!f || !r) return; const debt = E.num(f.debt_m) || 0, dp = r.probability_after - f.probability_2026, rt = window.egxRate(); const i0 = E.num(f.interest_m) || 0, a = r.interest_after_m;
+    p.textContent = !(debt > 0) ? 'This company reports no debt, so a change in rates does not affect it.' : rt > 0 && !(i0 > 0) ? 'Read with care: the company reports debt but no interest for FY2025. The scenario gives it an interest bill' + (E.num(f.EBIT_m) < a ? ', and because EBIT is below that bill the rule counts it as distressed, however small the bill is.' : ' it does not have today.') : rt < 0 && i0 > 0 && !(a > 0) ? 'Read with care: at this change the interest bill falls to zero, and the rule counts a company without interest as healthy.' : rt && dp * rt < -0.001 ? 'The probability moved against the rate change. The model combines many decision rules, so small moves like this carry no meaning; read the interest and cover figures instead.' : ''; });
+  dash.draw('firm-p', (s) => { const f = cur(); if (!f) { s.textContent = '—'; return; } s.replaceChildren(mark(E.el('span', '', E.pct(f.probability_2026)), 'probability_2026', f.ticker)); });
+  dash.draw('firm-now', (s) => {
+    const f = cur(); if (!f) { s.textContent = ''; return; } const [c] = E.cover(f.icr, f.interest_m, f.status_now, f.debt_m);
+    s.textContent = 'Probability that EBIT falls below interest in 2026. ' + (f.status_now === 'Distressed' ? (+f.probability_2026 >= 0.5 ? 'It did not cover its interest in FY2025 and is likely to stay that way.' : 'It did not cover its interest in FY2025 but is more likely than not to recover.')
+      : c === 'no interest' ? 'It reported no interest expense in FY2025.' : c === 'not reported' && f.status_now !== 'Distressed' ? (E.num(f.EBIT_m) < 0 ? 'It has debt and an operating loss, but its data shows no interest expense for FY2025, so the risk may be higher than shown. Check the annual report.' : 'It has debt, but its data shows no interest expense for FY2025, so its cover cannot be calculated.') : f.tier === 'Low risk' ? 'It covered its interest ' + c.replace('\u226510×', 'at least 10 times').replace('×', ' times') + ' in FY2025.' : 'It still covered its interest in FY2025 (' + c + '), so this is an early warning.');
+  });
+  dash.draw('firm-gauge', (box) => {
+    box.replaceChildren(); const f = cur(); if (!f) return;
+    [[11.5, '--low'], [38.5, '--watch'], [50, '--high']].forEach(([w, c]) => { const i = E.el('i'); i.style.flex = w + ' 1 0'; i.style.background = `color-mix(in srgb, var(${c}) 60%, var(--bg))`; box.appendChild(i); });
+    const u = E.el('u'); u.style.left = 100 * f.probability_2026 + '%'; box.appendChild(u); const sr = scen(); if (sr && sr.probability_after !== null) { const v = E.el('em'); v.style.left = 100 * sr.probability_after + '%'; box.appendChild(v); }
+    [[0, '0%'], [11.5, '11.5%'], [50, '50%'], [100, '100%']].forEach(([p, t]) => { const s = E.el('s', '', t); s.style.left = p + '%'; box.appendChild(s); });
+  });
+  dash.draw('firm-facts', (box) => {
+    box.replaceChildren(); const f = cur(); if (!f) return;
+    const add = (k, node, b) => { const w = E.el('div'); w.appendChild(E.el('span', 'k', k)); node.classList.add('v'); w.appendChild(node); w.appendChild(E.el('span', 'b', b)); box.appendChild(w); };
+    const si = E.num(f.sector_icr); const cv = E.cover(f.icr, f.interest_m, f.status_now, f.debt_m)[0];
+    add('Interest cover, FY2025', E.el('span', '', cv.charAt(0).toUpperCase() + cv.slice(1)), 'sector median ' + (si >= 10 ? '\u226510×' : E.neg(si.toFixed(1)) + '×'));
+    add('EBIT less interest, FY2025', E.el('span', '', E.fix(E.num(f.EBIT_m) - (E.num(f.interest_m) || 0), 1) + 'm'), 'in ' + f.currency);
+    const be = E.num(f.breakeven_rate_rise_pp); const none = !isFinite(be);
+    add('Rate rise it can absorb', E.el('span', '', none ? 'No debt' : be > 50 ? 'Over 50 pts' : be === 0 ? 'None' : E.fix(be, 1) + ' pts'), none ? 'not exposed to rates' : 'before EBIT falls below interest');
+    add('Debt to assets', mark(E.el('span', '', E.pct(f.debtTA, 0)), 'debtTA', f.ticker), 'sector median ' + E.pct(f.sector_debtTA, 0));
+  });
+  dash.draw('firm-reasons', (box) => {
+    box.replaceChildren(); const f = cur(); if (!f) return; const v = [1, 2, 3].map((i) => +f['reason' + i + '_effect']), m = Math.max(0.01, ...v.map(Math.abs));
+    v.forEach((x, k) => { const r = E.el('div', 'r'); r.appendChild(E.el('span', '', f['reason' + (k + 1)])); r.appendChild(E.el('b', '', (x >= 0 ? '+' : '') + E.neg((x * 100).toFixed(1)))); const tr = E.el('div', 'tr'), i = E.el('i'), w = 50 * Math.abs(x) / m; i.style.width = w + '%'; i.style.left = (x >= 0 ? 50 : 50 - w) + '%'; i.style.background = x >= 0 ? 'var(--high)' : 'var(--acc)'; tr.appendChild(i); r.appendChild(tr); box.appendChild(r); });
+  });
+  dash.draw('firm-chart', (box) => {
+    const f = cur(), d = dash.data('history'); if (E.fail(box, d) || !f || d.status !== 'ok') return;
+    const rows = d.data.filter((r) => r.ticker === f.ticker).sort((a, b) => a.year - b.year); const W = Math.max(240, box.clientWidth), H = 220;
+    const svg = E.fresh(box, W, H, 'EBIT and interest expense by year for ' + f.company);
+    const vals = rows.flatMap((r) => [E.num(r.EBIT_m), E.num(r.interest_m)]).filter(isFinite); if (!vals.length) return;
+    const y = d3.scaleLinear().domain([Math.min(0, d3.min(vals)), Math.max(0, d3.max(vals))]).nice().range([H - 24, 8]); const fmt = (v) => E.neg(d3.format('~s')(v).replace('-', '-').replace('\u2212', '-'));
+    const probe = svg.selectAll(null).data(y.ticks(4)).enter().append('text').text(fmt); const l = Math.max(...probe.nodes().map((n) => n.getComputedTextLength())) + 10; probe.remove();
+    const x0 = d3.scaleBand().domain(rows.map((r) => r.year)).range([l, W]).padding(0.12), x1 = d3.scaleBand().domain(['EBIT_m', 'interest_m']).range([x0.bandwidth() * 0.12, x0.bandwidth() * 0.88]).padding(0.08);
+    svg.selectAll(null).data(rows.filter((r) => r.status === 'Distressed')).enter().append('rect').attr('x', (r) => x0(r.year)).attr('width', x0.bandwidth()).attr('y', 4).attr('height', H - 24).style('fill', 'color-mix(in srgb, var(--high) 10%, transparent)');
+    y.ticks(4).forEach((v) => { svg.append('line').attr('x1', l).attr('x2', W).attr('y1', y(v)).attr('y2', y(v)).style('stroke', v === 0 ? 'var(--cds-chart-reference)' : 'var(--cds-chart-grid)'); svg.append('text').attr('x', l - 6).attr('y', y(v)).attr('dy', '.35em').attr('text-anchor', 'end').text(fmt(v)); });
+    svg.selectAll(null).data(rows).enter().append('text').attr('x', (r) => x0(r.year) + x0.bandwidth() / 2).attr('y', H - 4).attr('text-anchor', 'middle').text((r) => r.year);
+    const t = E.tip(box); const bars = rows.flatMap((r) => ['EBIT_m', 'interest_m'].map((k) => ({ r, k, v: E.num(r[k]) }))).filter((b) => isFinite(b.v));
+    const s = svg.selectAll(null).data(bars).enter().append('rect').attr('x', (b) => x0(b.r.year) + x1(b.k)).attr('width', x1.bandwidth()).attr('y', (b) => Math.min(y(b.v), y(0))).attr('height', (b) => Math.max(1.5, Math.abs(y(b.v) - y(0)))).style('fill', (b) => (b.k === 'EBIT_m' ? 'var(--acc)' : 'var(--low)'));
+    E.hover(s, box, t, (b) => E.fix(b.v, 1) + 'm ' + f.currency, (b) => (b.k === 'EBIT_m' ? 'EBIT' : 'Interest') + ', FY' + b.r.year);
+  });
+  dash.draw('firm-history', (tb) => {
+    tb.replaceChildren(); const f = cur(), d = dash.data('history'); E.failRow(tb, d, 6); if (!f || d.status !== 'ok') return;
+    d.data.filter((r) => r.ticker === f.ticker).sort((a, b) => b.year - a.year).forEach((r) => {
+      const tr = E.el('tr'); tr.setAttribute('data-key', encodeURIComponent(r.ticker) + ',' + r.year); E.td(tr, r.year); E.td(tr, E.fix(r.EBIT_m, 1), 'num'); E.td(tr, E.fix(r.interest_m, 1), 'num'); const [c, k] = E.cover(r.interest_coverage, r.interest_m, r.status, +r.year === 2025 ? cur().debt_m : null); E.td(tr, c, 'num nw ' + (k === 'bad' ? 'bad-t' : ''));
+      E.td(tr, E.pct(r.model_probability_next_year), 'num'); E.td(tr, r.next_year_outcome === 'Not distressed' ? 'Covered' : r.next_year_outcome || '—', 'hide-s'); tb.appendChild(tr);
+    });
+  });
+  dash.draw('firm-peers', (tb) => {
+    tb.replaceChildren(); const f = cur(), all = sorted(); if (!f || !all) return; const near = all.filter((x) => x.sector === f.sector && x !== f).sort((a, b) => Math.abs(a.probability_2026 - f.probability_2026) - Math.abs(b.probability_2026 - f.probability_2026)).slice(0, 5).concat(f).sort((a, b) => b.probability_2026 - a.probability_2026);
+    near.forEach((x) => { const tr = E.el('tr', x === f ? 'me' : 'go'); tr.setAttribute('data-key', encodeURIComponent(x.ticker)); E.td(tr, '').appendChild(E.firmBtn(x, x.company)); const [c, k] = E.cover(x.icr, x.interest_m, x.status_now, x.debt_m); E.td(tr, c, 'num ' + (k === 'bad' ? 'bad-t' : '')); E.td(tr, E.pct(x.debtTA, 0), 'num hide-s'); const p = E.td(tr, '', 'num'), g = E.el('span', 'tag', E.pct(x.probability_2026, 1)); g.style.setProperty('--c', E.col[x.tier]); p.appendChild(g); if (x !== f) tr.addEventListener('click', () => E.openFirm(x.ticker)); tb.appendChild(tr); });
+  });
+})();
+</script>
+
+<script>
+// economy
+(function () {
+  const E = window.egx; const y25 = (r) => String(r.year) === '2025';
+  [['e-dist', 'distress_rate', (v) => E.pct(v, 1), (v) => E.pct(v, 0)], ['e-cbe', 'cbe_overnight_rate_pct', (v) => E.fix(v, 1), (v) => E.fix(v, 0) + '%'], ['e-cpi', 'inflation_pct', (v) => E.fix(v, 1), (v) => E.fix(v, 0) + '%']].forEach(([n, k, big, small]) => {
+    E.val(n, 'economy', y25, k, big);
+    dash.draw(n + '-c', (box) => {
+      const d = dash.data('economy'); if (E.fail(box, d) || d.status !== 'ok') return; const rows = d.data, W = Math.max(180, box.clientWidth), H = 104;
+      const svg = E.fresh(box, W, H, rows.map((r) => r.year + ': ' + small(r[k])).join(', ')); const x = d3.scaleBand().domain(rows.map((r) => r.year)).range([0, W]).padding(0.18), y = d3.scaleLinear().domain([0, d3.max(rows, (r) => E.num(r[k]))]).range([H - 18, 16]);
+      svg.selectAll(null).data(rows).enter().append('rect').attr('x', (r) => x(r.year)).attr('width', x.bandwidth()).attr('y', (r) => y(E.num(r[k]))).attr('height', (r) => y(0) - y(E.num(r[k]))).style('fill', (r) => (y25(r) ? 'var(--acc)' : 'var(--low)'));
+      svg.selectAll(null).data(rows).enter().append('text').attr('x', (r) => x(r.year) + x.bandwidth() / 2).attr('y', (r) => y(E.num(r[k])) - 4).attr('text-anchor', 'middle').text((r) => small(r[k]));
+      svg.selectAll(null).data(rows).enter().append('text').attr('x', (r) => x(r.year) + x.bandwidth() / 2).attr('y', H - 4).attr('text-anchor', 'middle').text((r) => "'" + String(r.year).slice(2));
+    });
+  });
+  const cnt = (n, g, k) => E.val(n, 'stress', (r) => r.group === g, k);
+  cnt('stress-n', 'Not distressed now', 'uncovered'); cnt('stress-total', 'Not distressed now', 'firms'); cnt('stress-rec', 'Distressed now', 'recovered'); cnt('stress-dtotal', 'Distressed now', 'firms');
+  const sign = (v) => (v > 0 ? '+' : '') + E.neg(v);
+  dash.draw('rate-label', (e) => { e.textContent = sign(window.egxRate()) + ' pts'; });
+  document.querySelectorAll('.ew .rate-input').forEach((i) => { i.value = String(window.egxRate()); i.addEventListener('input', () => { document.querySelectorAll('.ew .rate-input').forEach((o) => { o.value = i.value; }); dash.setParams({ rate_pp: Number(i.value) }); }); });
+  dash.draw('stress-chart', (box) => {
+    const d = dash.data('stress_curve'); if (E.fail(box, d) || d.status !== 'ok') return; const W = Math.max(260, box.clientWidth), H = 260, m = { t: 24, r: 14, b: 38, l: 26 };
+    const svg = E.fresh(box, W, H, 'Firms that stop covering interest and distressed firms that cover it again, for each rate change'); const x = d3.scaleLinear().domain([-10, 15]).range([m.l, W - m.r]), y = d3.scaleLinear().domain([0, d3.max(d.data, (r) => Math.max(r.stop, r.again))]).nice().range([H - m.b, m.t]);
+    y.ticks(4).forEach((v) => { svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(v)).attr('y2', y(v)).style('stroke', 'var(--cds-chart-grid)'); svg.append('text').attr('x', m.l - 6).attr('y', y(v)).attr('dy', '.35em').attr('text-anchor', 'end').text(v); });
+    [-10, -5, 0, 5, 10, 15].forEach((v) => svg.append('text').attr('x', x(v)).attr('y', H - 20).attr('text-anchor', 'middle').text(sign(v))); svg.append('text').attr('x', W - m.r + 6).attr('y', H - 3).attr('text-anchor', 'end').text('change in rate, points');
+    [['stop', '--high', 'Lose cover', 15, 'end'], ['again', '--acc', 'Regain cover', -10, 'start']].forEach(([k, c, lab, at, anc]) => {
+      svg.append('path').datum(d.data).attr('fill', 'none').attr('stroke-width', 2.5).style('stroke', `var(${c})`).attr('d', d3.line().x((r) => x(r.rate_pp)).y((r) => y(r[k])));
+      const e = { [k]: d3.max(d.data.filter((r) => Math.abs(r.rate_pp - at) <= 6), (r) => r[k]) }; svg.append('text').attr('x', x(at) + (anc === 'end' ? 0 : 2)).attr('y', y(e[k]) - 9).attr('text-anchor', anc).style('fill', `var(${c})`).style('font-weight', 600).text(lab);
+    });
+    const now = d.data.find((r) => r.rate_pp === window.egxRate()); if (!now) return;
+    svg.append('line').attr('x1', x(now.rate_pp)).attr('x2', x(now.rate_pp)).attr('y1', m.t).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '3 3');
+    [['stop', '--high'], ['again', '--acc']].forEach(([k, c]) => svg.append('circle').attr('cx', x(now.rate_pp)).attr('cy', y(now[k])).attr('r', 5).style('fill', `var(${c})`).style('stroke', 'var(--bg)').attr('stroke-width', 2));
+  });
+  dash.draw('stress-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('stress_firms'); E.failRow(tb, d, 4); if (d.status !== 'ok') return;
+    if (!d.data.length) { const tr = E.el('tr'); E.td(tr, 'No company falls below cover at this change.', 'muted').colSpan = 4; tb.appendChild(tr); return; }
+    d.data.forEach((f) => { const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(f.ticker)); E.td(tr, '').appendChild(E.firmBtn(f, f.company)); E.td(tr, E.fix(f.EBIT_m, 1), 'num'); E.td(tr, E.fix(f.interest_after_m, 1), 'num'); E.td(tr, f.breakeven_rate_rise_pp === null ? '—' : +f.breakeven_rate_rise_pp < 0.05 ? 'any rise' : '+' + E.fix(f.breakeven_rate_rise_pp, 1), 'num'); tr.addEventListener('click', () => E.openFirm(f.ticker)); tb.appendChild(tr); });
+  });
+})();
+</script>
+
+<script>
+// model
+(function () {
+  const E = window.egx; const NAME = { 'Final (RF, E+DIST)': 'Final model', 'XGB, E+DIST': 'XGBoost, same variables', 'Reference (RF, E)': 'Without distance to distress', 'LR, E+DIST': 'Logistic regression', 'Persistence': 'Status stays the same', "Altman Z''": 'Altman Z″ score' };
+  document.querySelectorAll('.ew [data-subbtn]').forEach((b) => b.addEventListener('click', () => { E.state.subset = b.getAttribute('data-subbtn'); document.querySelectorAll('.ew [data-subbtn]').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); E.all('[data-sub]').forEach((x) => { x.hidden = x.getAttribute('data-sub') !== E.state.subset; }); AUC.concat('forest', 'pooled-rows').forEach((n) => dash.draw(n)); }));
+  dash.draw('forest', (box) => {
+    const d = dash.data('pooled'); if (E.fail(box, d) || d.status !== 'ok') return; const all = d.data.filter((r) => r.subset === E.state.subset); const names = Object.keys(NAME).filter((n) => all.some((r) => r.score === n));
+    const W = Math.max(280, box.clientWidth), narrow = W < 640, rh = 32, lab = narrow ? 0 : 200, gap = 40, pw = narrow ? W : (W - lab - gap) / 2, ph = names.length * (narrow ? 42 : rh) + 56, H = narrow ? ph * 2 : ph;
+    const svg = E.fresh(box, W, H, 'Test scores with 95% intervals for the final model and simpler methods'); const t = E.tip(box); const RH = narrow ? 42 : rh;
+    [['PR_AUC', 'PR-AUC: distressed companies at the top'], ['ROC_AUC', 'ROC-AUC: distressed ranked above healthy']].forEach(([m, title], pi) => {
+      const ox = narrow ? 0 : lab + pi * (pw + gap), oy = narrow ? pi * ph : 0; const g = svg.append('g').attr('transform', `translate(${ox},${oy})`); const x = d3.scaleLinear().domain([0, 1]).range([4, pw - 40]);
+      g.append('text').attr('x', 0).attr('y', 12).style('fill', 'var(--color-fg)').style('font-weight', 600).text(pw < 380 ? title.split(':')[0] : title);
+      const rows = names.map((n) => all.find((r) => r.score === n && r.metric === m)).filter(Boolean); const base = m === 'ROC_AUC' ? 0.5 : rows[0].n_pos / rows[0].n; const cy = (i) => 26 + i * RH + RH / 2 + (narrow ? 8 : 0);
+      [0, 0.25, 0.5, 0.75, 1].forEach((v) => { g.append('line').attr('x1', x(v)).attr('x2', x(v)).attr('y1', 24).attr('y2', 26 + rows.length * RH).style('stroke', 'var(--cds-chart-grid)'); g.append('text').attr('x', x(v)).attr('y', 42 + rows.length * RH).attr('text-anchor', 'middle').text(v === 0 ? '0' : v); });
+      g.append('line').attr('x1', x(base)).attr('x2', x(base)).attr('y1', 24).attr('y2', 26 + rows.length * RH).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '2 4').attr('stroke-width', 1.5);
+      rows.forEach((r, i) => {
+        const fin = r.score.startsWith('Final'), c = fin ? 'var(--acc)' : 'var(--low)';
+        if (narrow || pi === 0) svg.append('text').attr('x', 0).attr('y', oy + cy(i) - (narrow ? 13 : 0)).attr('dy', narrow ? 0 : '.35em').style('fill', 'var(--color-fg)').style('font-weight', fin ? 600 : 400).style('font-size', '13px').style('paint-order', 'stroke').style('stroke', 'var(--bg)').style('stroke-width', '4px').text(NAME[r.score]);
+        g.append('line').attr('x1', x(+r.lo)).attr('x2', x(+r.hi)).attr('y1', cy(i)).attr('y2', cy(i)).attr('stroke-width', fin ? 4 : 3).attr('stroke-linecap', 'butt').style('stroke', c).style('opacity', 0.5);
+        const o = g.append('circle').datum(r).attr('cx', x(+r.value)).attr('cy', cy(i)).attr('r', fin ? 7 : 5.5).style('fill', c); E.hover(o, box, t, (q) => E.fix(q.value, 3), (q) => NAME[q.score] + ', 95% interval ' + E.fix(q.lo, 2) + ' to ' + E.fix(q.hi, 2));
+        g.append('text').attr('x', pw).attr('y', cy(i)).attr('dy', '.35em').attr('text-anchor', 'end').style('fill', 'var(--color-fg)').style('font-weight', fin ? 600 : 400).text(E.fix(r.value, 2));
+      });
+    });
+  });
+  dash.draw('pooled-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('pooled'); E.failRow(tb, d, 8); if (d.status !== 'ok') return;
+    d.data.filter((r) => r.subset === E.state.subset).forEach((r) => { const tr = E.el('tr'); tr.setAttribute('data-key', encodeURIComponent(r.key)); E.td(tr, r.score); E.td(tr, r.metric.replace('_', '-')); ['value', 'lo', 'hi', 'final_minus_this', 'diff_lo', 'diff_hi'].forEach((k) => E.td(tr, r[k] === null || r[k] === '' ? '' : E.fix(r[k], 3), 'num')); tb.appendChild(tr); });
+  });
+  // one year at a time
+  const Y = () => E.state.year, AUC = ['a-pr', 'a-prbase', 'a-prx', 'a-prper', 'a-prz', 'a-roc', 'a-rocn', 'a-rocper', 'a-rocz'];
+  const yval = (name, src, field, fmt) => dash.draw(name, (e) => { const d = dash.data(src), r = d.status === 'ok' ? d.data.find((x) => String(x.year) === Y()) : null; e.setAttribute('data-where', 'year=' + Y()); e.textContent = r && r[field] !== null ? (fmt ? fmt(r[field]) : r[field]) : '—'; });
+  [['y-dist', 'distressed'], ['y-caught', 'caught'], ['y-missed', 'missed'], ['y-false', 'false_alarm'], ['y-flag', 'flagged'], ['y-new', 'new_cases'], ['y-newc', 'new_caught']].forEach(([n, k]) => yval(n, 'year_result', k)); yval('y-train', 'year_summary', 'trained_on');
+  dash.draw('y-year', (e) => { e.textContent = Y(); }); yval('y-cbe', 'economy', 'cbe_overnight_rate_pct', (v) => E.fix(v, 2).replace(/\.?0+$/, '')); yval('y-cpi', 'economy', 'inflation_pct', (v) => E.fix(v, 1));
+  E.val('n-high', 'tier_counts', (r) => r.tier === 'High risk', 'firms'); E.val('n-watch', 'tier_counts', (r) => r.tier === 'Watch', 'firms'); E.val('n-of', 'sample', () => true, 'firms'); E.val('n-known', 'known_2026', () => true, 'checked'); E.val('n-closed', 'known_2026', () => true, 'closed');
+  const YEAR = ['y-dist', 'y-caught', 'y-missed', 'y-false', 'y-flag', 'y-new', 'y-newc', 'y-train', 'y-year', 'y-cbe', 'y-cpi', 'n-high', 'n-watch', 'n-of', 'n-known', 'n-closed', 'tier-rows', 'line-rows', 'val-rows'];
+  const press = (attr, b) => E.all('[' + attr + ']').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+  E.all('[data-yearbtn]').forEach((b) => b.addEventListener('click', () => { E.state.year = b.getAttribute('data-yearbtn'); press('data-yearbtn', b); E.all('[data-y]').forEach((x) => { x.hidden = (x.getAttribute('data-y') === 'next') !== (Y() === '2026'); }); YEAR.forEach((n) => dash.draw(n)); }));
+  E.all('[data-resbtn]').forEach((b) => b.addEventListener('click', () => { E.state.res = b.getAttribute('data-resbtn'); press('data-resbtn', b); dash.draw('val-rows'); }));
+  E.all('[data-knownbtn]').forEach((b) => b.addEventListener('click', () => { E.state.known = b.getAttribute('data-knownbtn'); press('data-knownbtn', b); dash.draw('val-rows'); }));
+  E.all('[data-more-val]').forEach((b) => b.addEventListener('click', () => { const on = E.state.showVal = !E.state.showVal; b.setAttribute('aria-expanded', on ? 'true' : 'false'); E.all('[data-val-on]').forEach((s) => { s.hidden = !on; }); E.all('[data-val-off]').forEach((s) => { s.hidden = on; }); dash.draw('val-rows'); }));
+  dash.draw('tier-rows', (tb) => { tb.replaceChildren(); const d = dash.data('year_tiers'); E.failRow(tb, d, 5); if (d.status !== 'ok') return; d.data.filter((r) => r.year === Y()).forEach((r) => { const tr = E.el('tr'), k = r.distressed !== null; tr.setAttribute('data-key', encodeURIComponent(r.key)); E.td(tr, '').appendChild(E.chipEl(r.tier)); E.td(tr, r.firms, 'num'); E.td(tr, k ? r.distressed : 'Not known yet', 'num' + (k ? '' : ' muted')); E.td(tr, k ? r.new_distress : '', 'num hide-s'); E.td(tr, k ? E.pct(r.distress_rate, 0) : '', 'num').style.fontWeight = 600; tb.appendChild(tr); }); });
+  dash.draw('line-rows', (tb) => { tb.replaceChildren(); const d = dash.data('year_summary'); E.failRow(tb, d, 4); if (d.status !== 'ok') return; d.data.forEach((r) => { const tr = E.el('tr', String(r.year) === Y() ? 'me' : ''); tr.setAttribute('data-key', r.year); E.td(tr, r.year); E.td(tr, E.pct(r.watch_line), 'num'); E.td(tr, E.pct(r.high_line, 0), 'num'); E.td(tr, r.trained_on, 'hide-s'); tb.appendChild(tr); }); });
+  dash.draw('val-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('validation'); E.failRow(tb, d, 9); if (d.status !== 'ok') return; const next = Y() === '2026';
+    const rows = d.data.filter((r) => String(r.year) === Y() && (next ? !E.state.known || r.actual : !E.state.res || r.result === E.state.res)).sort((a, b) => b.probability - a.probability);
+    if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No company in this group.', 'muted').colSpan = 9; tb.appendChild(tr); return; }
+    const TXT = { 'Caught': 'Caught', 'Missed': 'Missed', 'False alarm': 'False alarm', 'Correctly low': 'Correctly low' };
+    (E.state.showVal ? rows : rows.slice(0, 15)).forEach((r) => { const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(r.key)); E.td(tr, '').appendChild(E.firmBtn(r, r.company)); E.td(tr, r.sector, 'hide-m muted'); E.td(tr, r.before === 'Covered' ? 'Healthy' : r.before, 'hide-t ' + (r.before === 'Distressed' ? 'bad-t' : '')); E.td(tr, E.pct(r.probability), 'num').style.fontWeight = 600; E.td(tr, '').appendChild(E.chipEl(r.rating));
+      E.td(tr, r.actual ? E.fix(r.EBIT_m, 1) : '', 'num hide-t'); E.td(tr, r.actual ? (!(E.num(r.interest_m) > 0) ? 'none' : r.interest_m < 0.1 ? '<0.1' : E.fix(r.interest_m, 1)) : '', 'num hide-t'); E.td(tr, r.actual ? (r.actual === 'Covered' ? 'Healthy' : r.actual) : /June|August/.test(r.year_end) ? 'Year ended, not checked' : 'Year ends ' + r.year_end, r.actual ? (r.actual === 'Distressed' ? 'bad-t' : '') : 'muted'); E.td(tr, TXT[r.result] || '', 'hide-s nw' + (r.result === 'Caught' || r.result === 'Missed' ? '' : ' muted')); tr.addEventListener('click', () => E.openFirm(r.ticker)); tb.appendChild(tr); });
+  });
+  const pv = (name, score, metric) => dash.draw(name, (e) => { const d = dash.data('pooled'), r = d.status === 'ok' ? d.data.find((x) => x.subset === E.state.subset && x.metric === metric && x.score.startsWith(score)) : null; if (r) { e.setAttribute('data-source', 'pooled'); e.setAttribute('data-field', 'value'); e.setAttribute('data-where', 'key=' + encodeURIComponent(r.key)); } e.textContent = r ? E.fix(r.value, 2) : '—'; });
+  pv('a-pr', 'Final', 'PR_AUC'); pv('a-roc', 'Final', 'ROC_AUC'); pv('a-prper', 'Persistence', 'PR_AUC'); pv('a-rocper', 'Persistence', 'ROC_AUC'); pv('a-prz', 'Altman', 'PR_AUC'); pv('a-rocz', 'Altman', 'ROC_AUC');
+  [['a-prbase', 'pr_random', (v) => E.fix(v, 2)], ['a-prx', 'times', (v) => E.fix(v, 1)], ['a-rocn', 'roc_per_100', String]].forEach(([n, k, f]) => dash.draw(n, (e) => { const d = dash.data('auc_base'), r = d.status === 'ok' ? d.data.find((x) => x.subset === E.state.subset) : null; e.setAttribute('data-where', 'subset=' + E.state.subset); e.textContent = r ? f(r[k]) : '—'; }));
+  dash.draw('imp-chart', (box) => {
+    const d = dash.data('importance'); if (E.fail(box, d) || d.status !== 'ok') return; const rows = d.data.slice(0, 8), W = Math.max(260, box.clientWidth), narrow = W < 520, bh = narrow ? 40 : 28, H = rows.length * bh; const svg = E.fresh(box, W, H, rows.map((r) => r.feature + ' ' + E.fix(r.mean_abs_shap, 3)).join(', '));
+    const l = narrow ? 0 : 270, x = d3.scaleLinear().domain([0, d3.max(rows, (r) => +r.mean_abs_shap)]).range([0, W - l - 48]); const g = svg.selectAll('g').data(rows).enter().append('g').attr('transform', (r, i) => `translate(0,${i * bh})`);
+    g.append('text').attr('x', 0).attr('y', narrow ? 13 : bh / 2).attr('dy', narrow ? 0 : '.35em').style('fill', 'var(--color-fg)').style('font-size', '13px').text((r) => r.feature);
+    const by = narrow ? 20 : bh / 2 - 6; g.append('rect').attr('x', l).attr('y', by).attr('height', 12).attr('width', (r) => x(+r.mean_abs_shap)).style('fill', (r) => (/Interest coverage|Coverage margin|Interest \/|Interest rate/.test(r.feature) ? 'var(--acc)' : 'var(--low)'));
+    g.append('text').attr('x', (r) => l + x(+r.mean_abs_shap) + 7).attr('y', by + 6).attr('dy', '.35em').text((r) => E.fix(r.mean_abs_shap, 3));
+  });
+  dash.draw('decision-rows', (tb) => { tb.replaceChildren(); const d = dash.data('decisions'); E.failRow(tb, d, 3); if (d.status !== 'ok') return; d.data.forEach((r) => { const tr = E.el('tr'); E.td(tr, r.item); E.td(tr, '').appendChild(E.el('span', r.decision === 'Adopted' ? '' : 'muted', r.decision)); E.td(tr, r.reason, 'hide-s muted'); tb.appendChild(tr); }); });
+})();
+</script>
+
+<script>
+// inflation exposure
+(function () {
+  const E = window.egx, one = () => true; const up = () => window.egxNum('infl_pp', 10), pass = () => window.egxNum('passed_pct', 70);
+  dash.draw('infl-label', (e) => { e.textContent = up() + '%'; }); dash.draw('pass-label', (e) => { e.textContent = pass() + '%'; });
+  [['.infl-input', 'infl_pp', up], ['.pass-input', 'passed_pct', pass]].forEach(([s, k, g]) => E.all(s).forEach((i) => { i.value = String(g()); i.addEventListener('input', () => { E.all(s).forEach((o) => { o.value = i.value; }); dash.setParams({ [k]: Number(i.value) }); }); }));
+  E.val('i-lose', 'infl_total', one, 'lose'); E.val('i-all', 'infl_total', one, 'firms');
+  const p0 = (v) => E.pct(v, 0); E.val('ir-low', 'infl_record_all', one, 'low_period', p0); E.val('ir-high', 'infl_record_all', one, 'high_period', p0); E.val('ir-lowcpi', 'infl_record_all', one, 'inflation_low'); E.val('ir-highcpi', 'infl_record_all', one, 'inflation_high');
+  const pick = (s) => { E.state.isec = s; E.all('[data-inflall]').forEach((b) => { b.hidden = !s; }); dash.draw('infl-sectors'); dash.draw('infl-rows'); };
+  E.all('[data-inflall]').forEach((b) => b.addEventListener('click', () => pick('')));
+  dash.draw('infl-sectors', (tb) => {
+    tb.replaceChildren(); const d = dash.data('infl_sectors'); E.failRow(tb, d, 5); if (d.status !== 'ok') return;
+    d.data.forEach((s) => { const tr = E.el('tr', 'go' + (s.sector === E.state.isec ? ' me' : '')); tr.setAttribute('data-key', encodeURIComponent(s.sector)); E.td(tr, '').appendChild(E.el('button', 'fm', s.sector)); E.td(tr, s.firms, 'num hide-s'); E.td(tr, s.lose, 'num' + (s.lose ? ' bad-t' : '')); E.td(tr, E.pct(s.margin_now), 'num hide-t'); E.td(tr, E.pct(s.margin_after), 'num'); tr.addEventListener('click', () => pick(E.state.isec === s.sector ? '' : s.sector)); tb.appendChild(tr); });
+  });
+  dash.draw('infl-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('infl_firms'); E.failRow(tb, d, 4); if (d.status !== 'ok') return; const sec = E.state.isec, rows = d.data.filter((r) => (sec ? r.sector === sec : r.loses));
+    if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No company loses cover in this scenario.', 'muted').colSpan = 4; tb.appendChild(tr); return; }
+    rows.forEach((r) => { const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(r.ticker)); E.td(tr, '').appendChild(E.firmBtn(r, r.company)); E.td(tr, r.interest_m > 0 ? E.fix(r.interest_m, 1) : 'none', 'num hide-s'); E.td(tr, E.fix(r.ebit_after_m, 1), 'num' + (r.loses ? ' bad-t' : '')); E.td(tr, r.breaks_at_pct === null ? '—' : r.breaks_at_pct > 100 ? 'over +100%' : '+' + E.fix(r.breaks_at_pct, 1) + '%', 'num'); tr.addEventListener('click', () => E.openFirm(r.ticker)); tb.appendChild(tr); });
+  });
+  dash.draw('infl-record', (tb) => {
+    tb.replaceChildren(); const d = dash.data('infl_record'); E.failRow(tb, d, 5); if (d.status !== 'ok') return;
+    d.data.forEach((s) => { const tr = E.el('tr'); tr.setAttribute('data-key', encodeURIComponent(s.sector)); E.td(tr, s.sector); E.td(tr, s.firms, 'num hide-s'); E.td(tr, E.pct(s.low_period, 0), 'num'); E.td(tr, E.pct(s.high_period, 0), 'num'); const c = Math.round(s.change * 100); E.td(tr, (c > 0 ? '+' : '') + E.neg(c) + ' pts', 'num' + (c > 0 ? ' bad-t' : '')); tb.appendChild(tr); });
+  });
+})();
+</script>
+
+<script>
+// red and green flags
+(function () {
+  const E = window.egx, open = { red: false, green: false }; const NAME = { Red: 'Red flag', Green: 'Green flag', None: 'No flag' };
+  ['Red', 'Green', 'None'].forEach((k) => E.val('fl-' + k.toLowerCase(), 'flag_counts', (r) => r.flag === k, 'firms'));
+  const cov = (r) => E.cover(r.icr, r.interest_m, r.status_now, r.debt_m)[0], cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+  const signs = (r) => { const s = []; if (r.status_now === 'Distressed') s.push('EBIT does not cover interest'); else if (E.num(r.interest_m) > 0 && E.num(r.icr) < 1.5) s.push('covers interest only ' + E.fix(r.icr, 2) + '×'); if (r.years_distressed >= 2) s.push('distressed in ' + r.years_distressed + ' of ' + r.years + ' years'); if (r.neg_equity) s.push('liabilities exceed assets'); return s; };
+  const firm = (r) => { const f = dash.data('firms'); return f.status === 'ok' ? f.data.find((x) => x.ticker === r.ticker) : null; };
+  const table = (name, key, flag, cols, line) => dash.draw(name, (tb) => {
+    tb.replaceChildren(); const d = dash.data('flags'); E.failRow(tb, d, cols); if (d.status !== 'ok') return;
+    const rows = d.data.filter((r) => r.flag === flag && E.keep(firm(r))).sort((a, b) => (flag === 'Red' ? b.probability - a.probability : a.probability - b.probability));
+    E.all('[data-more-flag="' + key + '"]').forEach((b) => { b.style.display = rows.length > 12 ? '' : 'none'; });
+    if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No company matches the filters.', 'muted').colSpan = cols; tb.appendChild(tr); return; }
+    (open[key] ? rows : rows.slice(0, 12)).forEach((r) => { const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(r.ticker)); E.td(tr, '').appendChild(E.firmBtn(r, r.company)); E.td(tr, r.sector, 'hide-m muted'); line(tr, r); tr.addEventListener('click', () => E.openFirm(r.ticker)); tb.appendChild(tr); });
+  });
+  table('red-rows', 'red', 'Red', 5, (tr, r) => { E.td(tr, cov(r), 'num hide-s' + (r.status_now === 'Distressed' ? ' bad-t' : '')); E.td(tr, cap(signs(r).join(', ')) || 'Rated high risk', 'signs'); E.td(tr, E.pct(r.probability), 'num').style.fontWeight = 600; });
+  table('green-rows', 'green', 'Green', 5, (tr, r) => { E.td(tr, cov(r), 'num'); E.td(tr, E.pct(r.probability), 'num').style.fontWeight = 600; E.td(tr, !(E.num(r.debt_m) > 0) ? 'No debt' : r.absorbs_pp === null ? '—' : r.absorbs_pp > 100 ? 'over 100 pts' : '+' + E.fix(r.absorbs_pp, 1) + ' pts', 'num hide-s'); });
+  E.all('[data-more-flag]').forEach((b) => b.addEventListener('click', () => { const k = b.getAttribute('data-more-flag'), on = open[k] = !open[k]; b.setAttribute('aria-expanded', on ? 'true' : 'false'); E.all('[data-flag-on="' + k + '"]').forEach((s) => { s.hidden = !on; }); E.all('[data-flag-off="' + k + '"]').forEach((s) => { s.hidden = on; }); dash.draw(k + '-rows'); }));
+  dash.draw('flag-bar', (box) => { box.replaceChildren(); const d = dash.data('flag_counts'); if (d.status !== 'ok') return; const by = (k) => d.data.find((r) => r.flag === k); [['Red', 'red'], ['None', 'none'], ['Green', 'green']].forEach(([k, c]) => { const r = by(k); if (!r || !r.firms) return; const s = E.el('span', c); s.style.flexGrow = r.firms; const b = E.el('b', '', r.firms); b.setAttribute('data-source', 'flag_counts'); b.setAttribute('data-field', 'firms'); b.setAttribute('data-where', 'flag=' + k); s.append(b, ' ' + (k === 'None' ? 'no flag' : k.toLowerCase())); box.appendChild(s); }); });
+  dash.draw('flag-test', (tb) => { tb.replaceChildren(); const d = dash.data('flag_test'); E.failRow(tb, d, 4); if (d.status !== 'ok') return; d.data.forEach((r) => { const tr = E.el('tr'); tr.setAttribute('data-key', r.flag); E.td(tr, NAME[r.flag], r.flag === 'Red' ? 'bad-t' : r.flag === 'Green' ? 'good-t' : ''); E.td(tr, r.y2024, 'num'); E.td(tr, r.y2025, 'num'); E.td(tr, E.pct(r.rate, r.rate < 0.1 ? 1 : 0), 'num').style.fontWeight = 600; tb.appendChild(tr); }); });
+  dash.draw('firm-flag', (p) => {
+    p.replaceChildren(); const d = dash.data('flags'); if (d.status !== 'ok') return; const r = d.data.find((x) => x.ticker === E.state.firm); if (!r) return;
+    const b = E.el('b', r.flag === 'Red' ? 'bad-t' : r.flag === 'Green' ? 'good-t' : '', NAME[r.flag] + '.'); b.setAttribute('data-source', 'flags'); b.setAttribute('data-field', 'flag'); b.setAttribute('data-where', 'ticker=' + r.ticker); let t;
+    const why = []; if (r.tier !== 'Low risk') why.push('the model puts it on watch'); if (!(E.num(r.EBIT_m) > 0)) why.push('EBIT is negative'); if (r.status_now !== 'Distressed' && E.num(r.interest_m) > 0 && E.num(r.icr) < 3) why.push('EBIT is under 3× its interest'); if (!(E.num(r.interest_m) > 0) && E.num(r.debt_m) > 0) why.push('it has debt but reports no interest'); if (r.neg_equity) why.push('liabilities exceed assets'); if (!why.length) why.push('it was distressed in the last three years');
+    if (r.flag === 'Red') t = ' ' + (cap(signs(r).join(', ')) || 'Rated high risk') + '.'; else if (r.flag === 'Green') t = ' Low risk, ' + (E.num(r.interest_m) > 0 ? 'EBIT covers interest ' + cov(r) : 'no debt') + ', and no distress in the last three years.'; else t = ' Not a red flag, but not green because ' + why.slice(0, 2).join(' and ') + '.';
+    p.append(b, t);
+  });
+})();
+</script>
+
+<script>
+// what changed since last year, and the reader's own list of companies
+(function () {
+  const E = window.egx, KEY = 'egx-companies', T = ['High risk', 'Watch', 'Low risk']; let way = 'up', open = false, mine = [];
+  try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); if (Array.isArray(v)) mine = v.filter((x) => typeof x === 'string'); } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(mine)); } catch (e) {} ['n-mine', 'mine-rows', 'mine-lead', 'mine-options', 'firm-follow'].forEach((n) => dash.draw(n)); };
+  const toggle = (t) => { mine = mine.includes(t) ? mine.filter((x) => x !== t) : mine.concat(t); save(); };
+  const get = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; }, map = (rows) => new Map((rows || []).map((r) => [r.ticker, r]));
+  const pts = (v) => (v === null || v === undefined ? '\u2014' : (Math.round(v * 1000) > 0 ? '+' : '') + E.neg((v * 100).toFixed(1).replace('-0.0', '0.0')) + ' pts');
+  const src = (n, id, field, t) => { n.setAttribute('data-source', id); n.setAttribute('data-field', field); n.setAttribute('data-where', 'ticker=' + t); return n; };
+  const one = () => true; E.val('ch-up', 'change_counts', one, 'up'); E.val('ch-down', 'change_counts', one, 'down'); E.val('ch-same', 'change_counts', one, 'same');
+  dash.draw('moves', (tb) => {
+    tb.replaceChildren(); const d = dash.data('moves'); E.failRow(tb, d, 4); if (d.status !== 'ok') return;
+    d.data.forEach((r) => { const tr = E.el('tr'); tr.setAttribute('data-key', encodeURIComponent(r.from)); E.td(tr, '').appendChild(E.chipEl(r.from)); [['to_high', 0], ['to_watch', 1], ['to_low', 2]].forEach(([k, i]) => { const j = T.indexOf(r.from); E.td(tr, r[k], 'num mv ' + (i < j ? 'up' : i > j ? 'dn' : '')); }); tb.appendChild(tr); });
+  });
+  dash.draw('change-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('changes'), by = map(get('firms')), idx = E.histIdx(); E.failRow(tb, d, 5); if (d.status !== 'ok' || !idx) return;
+    const rows = d.data.filter((r) => by.get(r.ticker) && E.keep(by.get(r.ticker)) && (way === 'up' ? r.change > 0 : r.change < 0)).sort((a, b) => (way === 'up' ? b.change - a.change : a.change - b.change));
+    E.all('[data-more-change]').forEach((b) => { b.style.display = rows.length > 8 ? '' : 'none'; });
+    if (!rows.length) { const tr = E.el('tr'); E.td(tr, 'No company here matches the filters.', 'muted').colSpan = 5; tb.appendChild(tr); return; }
+    rows.slice(0, open ? 30 : 8).forEach((r) => {
+      const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(r.ticker)); E.td(tr, '').appendChild(E.firmBtn(r, r.company));
+      [2024, 2025].forEach((y) => { const h = idx.get(r.ticker + '|' + y), [t, c] = h ? E.cover(h.interest_coverage, h.interest_m, h.status) : ['no data', 'none']; E.td(tr, t, 'num hide-s nw' + (c === 'bad' ? ' bad-t' : '')); });
+      E.td(tr, E.pct(r.before, 0) + ' to ' + E.pct(r.now, 0), 'num nw'); E.td(tr, pts(r.change), 'num nw').style.fontWeight = 600;
+      tr.addEventListener('click', () => E.openFirm(r.ticker)); tb.appendChild(tr);
+    });
+  });
+  E.all('[data-changebtn]').forEach((b) => b.addEventListener('click', () => { way = b.getAttribute('data-changebtn'); E.all('[data-changebtn]').forEach((x) => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); }); dash.draw('change-rows'); }));
+  E.all('[data-more-change]').forEach((b) => b.addEventListener('click', () => { open = !open; b.textContent = open ? 'Show the first 8' : 'Show 30 companies'; b.setAttribute('aria-expanded', open ? 'true' : 'false'); dash.draw('change-rows'); }));
+  // company page
+  dash.draw('firm-chg', (s) => { s.replaceChildren(); const r = map(get('changes')).get(E.state.firm); if (!r) { s.textContent = 'Not rated for 2025'; return; } s.append(src(E.el('span', '', pts(r.change)), 'changes', 'change', r.ticker), ' since the 2025 rating'); });
+  dash.draw('firm-follow', (b) => { const on = mine.includes(E.state.firm); b.textContent = on ? 'Remove from my companies' : 'Add to my companies'; b.setAttribute('aria-pressed', on ? 'true' : 'false'); b.onclick = () => toggle(E.state.firm); });
+  // my companies
+  dash.draw('n-mine', (e) => { e.textContent = mine.length || ''; });
+  dash.draw('mine-options', (l) => { const f = get('firms') || []; l.replaceChildren(...f.filter((x) => !mine.includes(x.ticker)).sort((a, b) => (a.ticker < b.ticker ? -1 : 1)).map((x) => { const o = E.el('option', '', x.company); o.value = x.ticker; return o; })); });
+  E.all('[data-minebox]').forEach((f) => f.addEventListener('submit', (e) => {
+    e.preventDefault(); const i = f.querySelector('input'), q = i.value.trim().toLowerCase(), rows = get('firms') || [], hit = q && (rows.find((x) => x.ticker.toLowerCase() === q) || rows.find((x) => x.company.toLowerCase().includes(q)));
+    f.querySelector('[data-minemsg]').textContent = !q ? '' : !hit ? 'No company matches.' : mine.includes(hit.ticker) ? hit.ticker + ' is already in the list.' : ''; if (hit) { if (!mine.includes(hit.ticker)) toggle(hit.ticker); i.value = ''; }
+  }));
+  dash.draw('mine-lead', (p) => {
+    const f = map(get('firms')), g = mine.map((t) => f.get(t)).filter(Boolean), n = g.filter((x) => x.tier !== 'Low risk').length;
+    p.textContent = !g.length ? 'Follow the companies you own or are considering.' : n === 0 ? 'None of your ' + (g.length === 1 ? 'companies is' : g.length + ' companies is') + ' on watch or high risk for 2026.' : n + ' of your ' + g.length + (g.length === 1 ? ' company is' : ' companies ' + (n === 1 ? 'is' : 'are')) + ' on watch or high risk for 2026.';
+  });
+  dash.draw('mine-rows', (tb) => {
+    tb.replaceChildren(); const d = dash.data('firms'); E.failRow(tb, d, 9); if (d.status !== 'ok') return;
+    const f = map(d.data), ch = map(get('changes')), fl = map(get('flags')), sc = map(get('scenario')), g = mine.map((t) => f.get(t)).filter(Boolean).sort((a, b) => b.probability_2026 - a.probability_2026);
+    if (!g.length) { const tr = E.el('tr'); E.td(tr, 'The list is empty. Add a ticker above, or open a company and select “Add to my companies”.', 'muted').colSpan = 9; tb.appendChild(tr); return; }
+    g.forEach((r) => {
+      const tr = E.el('tr', 'go'); tr.setAttribute('data-key', encodeURIComponent(r.ticker)); E.td(tr, '').appendChild(E.firmBtn(r, r.company));
+      const k = (fl.get(r.ticker) || {}).flag; E.td(tr, k === 'None' || !k ? 'None' : k, 'hide-s ' + (k === 'Red' ? 'bad-t' : k === 'Green' ? 'good-t' : 'muted')); E.td(tr, '', 'hide-s').appendChild(E.chipEl(r.tier));
+      E.td(tr, E.pct(r.probability_2026), 'num').style.fontWeight = 600; E.td(tr, pts((ch.get(r.ticker) || {}).change), 'num nw'); E.td(tr, E.pct((sc.get(r.ticker) || {}).probability_after), 'num hide-t');
+      const [t, c] = E.cover(r.icr, r.interest_m, r.status_now, r.debt_m); E.td(tr, t, 'num nw' + (c === 'bad' ? ' bad-t' : '')); const a = E.num(r.breakeven_rate_rise_pp); E.td(tr, !(E.num(r.debt_m) > 0) ? 'No debt' : r.status_now === 'Distressed' ? 'None' : !isFinite(a) || !(E.num(r.interest_m) > 0) ? '\u2014' : a > 100 ? 'over 100 pts' : '+' + E.fix(a, 1) + ' pts', 'num hide-m nw');
+      const x = E.el('button', 'link', 'Remove'); x.setAttribute('aria-label', 'Remove ' + r.ticker); x.addEventListener('click', (e) => { e.stopPropagation(); toggle(r.ticker); }); E.td(tr, '', 'num').appendChild(x);
+      tr.addEventListener('click', () => E.openFirm(r.ticker)); tb.appendChild(tr);
+    });
+  });
+})();
+</script>

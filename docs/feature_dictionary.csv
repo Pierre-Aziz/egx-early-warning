@@ -1,0 +1,77 @@
+variable,group,definition,used_in
+ticker,identifier,EGX ticker,
+company,identifier,Company name,
+sector,identifier,Sector from data/sector_map.csv,
+fin_ccy,identifier,Reporting currency (EGP or USD),
+year,identifier,Fiscal year t; January-March year-ends are counted in the previous year,
+period_end,identifier,End date of the reporting period (blank where the source gives none),
+month_end,identifier,Month of the year-end as in the source,
+month_end_f,identifier,Month of the year-end; blanks filled from the same firm's nearest year,
+split,identifier,"Role of the row: train, test_2024, test_2025 or no_label",
+in_model_sample,identifier,"1 if FD_next is known, so the row can be modelled",
+TA,raw statement item,"Total assets, millions of the reporting currency",inputs to the ratios
+CA,raw statement item,"Current assets, millions of the reporting currency",inputs to the ratios
+CL,raw statement item,"Current liabilities, millions of the reporting currency",inputs to the ratios
+RE,raw statement item,"Retained earnings, millions of the reporting currency",inputs to the ratios
+TL,raw statement item,"Total liabilities, millions of the reporting currency",inputs to the ratios
+debt,raw statement item,"Total debt, millions of the reporting currency",inputs to the ratios
+revenue,raw statement item,"Revenue, millions of the reporting currency",inputs to the ratios
+EBIT,raw statement item,"Earnings before interest and taxes (standardised operating income), millions of the reporting currency",inputs to the ratios
+EBITDA,raw statement item,"Earnings before interest, taxes, depreciation and amortisation, millions of the reporting currency",inputs to the ratios
+int_exp,raw statement item,"Interest expense, millions of the reporting currency",inputs to the ratios
+pretax,raw statement item,"Pre-tax income, millions of the reporting currency",inputs to the ratios
+mcap_egp,raw statement item,"Year-end market capitalisation, millions of EGP",inputs to the ratios
+WCTA,accounting ratio,(CA - CL) / TA,Huy set; benchmark set; final model
+RETA,accounting ratio,RE / TA,Huy set; benchmark set; final model
+EBITTA,accounting ratio,EBIT / TA,Huy set; benchmark set; final model
+(TA-TL)/TL,accounting ratio,Book equity / total liabilities,Huy set; final model
+debt/TA,accounting ratio,Total debt / total assets,Huy set; final model
+neg_equity,accounting ratio,1 if total liabilities exceed total assets,Huy set; final model
+debt/(TA-TL),accounting ratio,Debt / book equity; replaced by debt/TA and neg_equity (decision P4),not used
+SalesTA,accounting ratio,Revenue / total assets; log1p before modelling,benchmark set
+lnMcap,market,Natural logarithm of market capitalisation,Huy set; benchmark set; final model
+MVETL,market,Market value of equity / total liabilities (converted to EGP for USD reporters); log1p before modelling,benchmark set; final model
+COVID,macroeconomic,"1 for fiscal years 2020 and 2021, else 0",groups C-E; final model
+CPI_infl,macroeconomic,"Annual consumer price inflation, percent",Huy set; groups C-E; final model
+RealGDP_growth,macroeconomic,"Real GDP growth, percent",not a model input (decision P3)
+GDP_growth_USD,macroeconomic,"GDP growth in US dollars, percent",not a model input (decision P3)
+CBE_rate,macroeconomic,"Central Bank of Egypt overnight rate, percent",not a model input (decision P3)
+EGPUSD,macroeconomic,EGP per US dollar,currency conversion only
+d_EBITTA,change over time,"EBITTA in year t minus EBITTA in year t-1, same firm",groups D-E; final model
+d_RETA,change over time,"RETA in year t minus RETA in year t-1, same firm",groups D-E; final model
+d_WCTA,change over time,"WCTA in year t minus WCTA in year t-1, same firm",groups D-E; final model
+d_debtTA,change over time,"debt/TA in year t minus debt/TA in year t-1, same firm",groups D-E; final model
+d_lnMcap,change over time,"lnMcap in year t minus lnMcap in year t-1, same firm",groups D-E; final model
+sales_growth,change over time,Revenue(t) / revenue(t-1) - 1; blank if revenue(t-1) is not positive,groups D-E; final model
+cov_margin,distance to distress,(EBIT - interest) / TA,Stage C; final model
+icr_c,distance to distress,"EBIT / interest, limited to -5 to 10; set to 10 where there is no interest",Stage C; final model
+int_burden,distance to distress,Interest / TA,Stage C; final model
+implied_rate,distance to distress,Interest / total debt; 0 where there is no debt,Stage C; final model
+d_cov_margin,distance to distress,Change in cov_margin from year t-1,Stage C; final model
+rel_EBITTA,sector-relative,EBITTA minus the sector median of the same year (all-firm median if fewer than 3 firms),Stage C test; not in the final model
+rel_RETA,sector-relative,RETA minus the sector median of the same year (all-firm median if fewer than 3 firms),Stage C test; not in the final model
+rel_WCTA,sector-relative,WCTA minus the sector median of the same year (all-firm median if fewer than 3 firms),Stage C test; not in the final model
+rel_debtTA,sector-relative,debt/TA minus the sector median of the same year (all-firm median if fewer than 3 firms),Stage C test; not in the final model
+rel_cov_margin,sector-relative,cov_margin minus the sector median of the same year (all-firm median if fewer than 3 firms),Stage C test; not in the final model
+BM,market signal,Book equity / market value of equity,Stage C test; not in the final model
+mkt_rel_ret,market signal,d_lnMcap minus the median d_lnMcap of all firms in that year,Stage C test; not in the final model
+drop30,market signal,1 if market value fell by more than 30% over the year,Stage C test; not in the final model
+FD_t,label,"1 if interest expense > 0 and EBIT < interest expense in year t, else 0 (evidence rule for four firm-years)",group E; final model
+FD_next,label,FD_t of the same firm in the next fiscal year: the prediction target,target
+new_distress,label,FD_next for firm-years with FD_t = 0 (onset of distress),evaluation
+FD_t_incl_debtfree,label,"1 if EBIT < interest expense, with blank interest counted as zero, so it also marks loss-making firms without interest",not used
+FD_robust_debtloss,label,"FD_t, or debt > 1, EBIT < 0 and interest blank",robustness only
+FD_ebitda,label,1 if interest expense > 0 and EBITDA < interest expense,robustness only
+FD_bench,label,"Two-year benchmark rule: (EBITDA < interest and market value fell, both in t and t-1) or (EBIT < 0 in t and t-1)",robustness only
+*_next,label,The same label for the firm's next fiscal year,robustness only
+Z2,yardstick,Altman Z''-score,"comparison only, never a predictor"
+debt_set_zero,flag,1 if debt and interest were both blank and debt was set to 0,documentation
+period_months,flag,Length of the reporting period in months,documentation
+period_adjusted,flag,1 if flows were scaled to 12 months,documentation
+egpusd_filled,flag,1 if the 2020 exchange rate was filled,documentation
+gdp2024_replaced,flag,1 if 2024 GDP growth was replaced by the published figure,documentation
+interest_rule_applied,flag,1 for the four firm-years of the interest evidence rule (decision P1),documentation
+*_was_missing,flag,1 if the predictor was blank before the training-median fill,model input
+p_raw,model output,Random Forest score before calibration,results/final_*.csv
+p_cal,model output,Calibrated probability of distress in year t+1,results/final_*.csv
+tier,model output,"high risk (50% or more), watch, or low risk",results/final_*.csv

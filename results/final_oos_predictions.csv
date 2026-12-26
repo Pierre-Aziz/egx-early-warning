@@ -1,0 +1,472 @@
+ticker,company,sector,year,FD_t,FD_next,Z2,p_raw,p_cal,tier,window
+AALR,"General Company For Land Reclamation, Development & Reconstruction",Real Estate & Investment,2022,1,1,-9.106902008105868,0.8443564775374529,,,
+ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Process Industries,2022,0,0,12.469193685374195,0.024356212982734722,,,
+ACAMD,"Arab Co.,for asset management and development",Real Estate & Investment,2022,1,1,7.187196863322873,0.4896333103788122,,,
+ACGC,Arabia Cotton Ginning Company,Process Industries,2022,0,0,4.239596787975794,0.1539847391111478,,,
+ADCI,The Arab Drug Company,Health Technology,2022,0,0,6.783298931580283,0.02694947566917222,,,
+ADPC,The Arab Dairy Products Co.,Consumer Non-Durables,2022,0,0,1.4130615569048168,0.268190478083692,,,
+AFMC,Alexandria Flour Mills,Retail Trade,2022,0,0,4.110208696823934,0.05027716408184099,,,
+AJWA,AJWA For Food Industries Co. Egypt,Consumer Non-Durables,2022,0,0,-1.805122918947867,0.3244219894784293,,,
+ALCN,Alexandria Container&Cargo Handling Company,Transportation,2022,0,0,18.92486567938229,0.036388544849500555,,,
+ALRA,Atlas for Investment & Food Industries,Consumer Non-Durables,2022,1,0,2.694510664721209,0.7002794362825289,,,
+ALUM,Arab Aluminum Company (S.A.E),Non-Energy Minerals,2022,0,1,3.89032473528038,0.04996841061338828,,,
+AMER,Amer Group Holding Company S.A.E.,Real Estate & Investment,2022,1,0,0.6815949768075875,0.6912224428371249,,,
+AMES,Alexandria New Medical Center,Health Services,2022,0,0,4.014991967686247,0.06061450192805326,,,
+AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,2022,0,0,7.786978035544571,0.04629552779936666,,,
+AMOC,Alexandria Mineral Oils Company,Energy Minerals,2022,0,0,8.872299351132705,0.024036594701549112,,,
+APSW,Unirab Polvara Spinning & Weaving Co.,Process Industries,2022,0,0,-3.978609180520079,0.12616928730644655,,,
+ARAB,Arab Developers Holding,Real Estate & Investment,2022,1,0,1.768424081104355,0.7340069364579893,,,
+ARCC,Arabian Cement Company S.A.E.,Non-Energy Minerals,2022,0,0,1.2254085296446544,0.04020849436893083,,,
+AREH,Real Estate Egyptian Consortium S.A.E,Industrial Services,2022,0,0,5.879341551272043,0.12254953711084793,,,
+ASCM,"ASEC Company for Mining ASCOM, S.A.E",Non-Energy Minerals,2022,0,1,-2.587901080333319,0.31652755068514504,,,
+ATQA,Misr National Steel - Ataqa,Producer Manufacturing,2022,0,0,6.785431139252998,0.057489278403274585,,,
+AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Health Technology,2022,0,0,7.883740599282352,0.03162437862565557,,,
+BIOC,GlaxoSmithKline S.A.E,Distribution Services,2022,1,0,4.375702153010161,0.21908493310208071,,,
+CAED,Cairo Educational Services SAE,Consumer Services,2022,0,0,7.1098907037066095,0.006852845672031083,,,
+CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate & Investment,2022,0,0,19.987329115890425,0.12187631161855149,,,
+CEFM,Middle Egypt Flour Mills,Process Industries,2022,0,0,5.427413622851001,0.012876906194970858,,,
+CERA,The Arab Ceramic Co.,Producer Manufacturing,2022,0,0,1.2521704227365802,0.18080711625885595,,,
+CFGH,Concrete Fashion Group For Commercial and Industrial investments S.A.E,Retail Trade,2022,0,0,0.0168331065890515,0.3340478603657722,,,
+CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Consumer Services,2022,0,0,0.4114616987374802,0.02367592687099009,,,
+CLHO,Cleopatra Hospitals Group S.A.E.,Health Services,2022,0,0,4.680699572395194,0.023621988337672383,,,
+COPR,Copper for Commercial Investment & Real Estate Development,Real Estate & Investment,2022,1,1,-33.42369957499971,0.8687994050557668,,,
+COSG,Cairo Oil & Soap Company,Consumer Non-Durables,2022,1,0,-7.420472612118879,0.5086294054574013,,,
+CPCI,Kahira Pharmaceuticals & Chemical Industries Company,Health Technology,2022,0,0,8.311618998817291,0.037092275316556386,,,
+CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,2022,0,0,4.82623393672102,0.2750841708509026,,,
+CSAG,Canal Shipping Agencies Company,Transportation,2022,1,0,7.279596443942553,0.6014287890117604,,,
+DAPH,Development & Engineering Consultants,Real Estate & Investment,2022,0,0,3.880590970983464,0.1131419455491041,,,
+DOMT,Arabian Food Industries Company (DOMTY) - S.A.E,Consumer Non-Durables,2022,0,0,3.513375249636224,0.04509005233419359,,,
+DSCW,Dice For Ready-Made Garments (SAE),Consumer Non-Durables,2022,0,0,2.356605786549569,0.06828245505844494,,,
+DTPP,Delta Co. For Printing & Packaging S.A.E,Process Industries,2022,0,0,3.959634286768332,0.04097976745340267,,,
+EALR,Arab Company For Land Reclamation,Real Estate & Investment,2022,1,0,1.998825245044828,0.6172903366596608,,,
+EAST,Eastern Company S.A.E,Consumer Non-Durables,2022,0,0,3.817308860980856,0.027827958617211813,,,
+ECAP,Al Ezz Ceramics & Porcelain Co.,Producer Manufacturing,2022,0,0,2.387165863040361,0.07474665047877731,,,
+EDFM,East Delta Flour Mills,Consumer Non-Durables,2022,0,0,2.3498178879975717,0.031796219326781575,,,
+EEII,Arab Engineering Industries,Electronic Technology,2022,0,0,4.571858248641703,0.04695954092834247,,,
+EFIC,Egyptian Financial and Industrial SAE,Process Industries,2022,0,0,3.921691329914201,0.0896972075093864,,,
+EFID,Edita Food Industries Company (S.A.E),Consumer Non-Durables,2022,0,0,5.02149455455023,0.025296958966417257,,,
+EFIH,e-finance for Digital and Financial Investments S.A.E.,Technology Services,2022,0,0,9.810494778534032,0.016575719478203826,,,
+EGAL,Egypt Aluminum,Non-Energy Minerals,2022,0,0,6.852454357077595,0.02592827060532443,,,
+EGAS,Egypt Gas Company SAE,Utilities,2022,0,0,1.143442503038607,0.22121178065791874,,,
+EGCH,Egyptian Chemical Industries,Process Industries,2022,0,0,0.5298028568054498,0.14021624240158298,,,
+EGSA,The Egyptian Satellite Company Nilesat,Consumer Services,2022,0,0,19.130098390774503,0.054825272332895414,,,
+EGTS,Egyptian Resorts Company (S.A.E),Utilities,2022,0,0,2.109980227438764,0.1764897430357327,,,
+ELEC,Electro Cable Egypt,Producer Manufacturing,2022,0,0,3.439051135542217,0.030522664503603688,,,
+ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate & Investment,2022,0,1,3.579320936029876,0.19952096715548565,,,
+ELNA,El Nasr Manufacturing Agricultural Crops S.A.E,Process Industries,2022,0,0,-4.521755625402572,0.2539137863381749,,,
+ELWA,El Wadi for International and Investment Development SAE,Consumer Services,2022,1,0,2.207833408536297,0.42331691153218043,,,
+EMFD,Emaar Misr for Development Company (S.A.E.),Real Estate & Investment,2022,0,0,4.26260185765728,0.048780111303627305,,,
+ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Producer Manufacturing,2022,0,0,3.121318756675644,0.07576477649752228,,,
+EPCO,Egypt for Poultry,Process Industries,2022,0,0,2.709913276179466,0.152401273057022,,,
+EPPK,El Ahram Co. For Printing And Packaging SAE,Process Industries,2022,1,1,2.216246858087427,0.45954334430467403,,,
+ETEL,Telecom Egypt Company,Communications,2022,0,0,0.9483801090794896,0.03803895809790723,,,
+ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,Transportation,2022,0,0,4.862690953519114,0.29637232993376406,,,
+FCMD,International Company For Medical Industries S.A.E.,Health Technology,2022,1,1,19.4792313849753,0.5141780170701019,,,
+FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Technology Services,2022,0,0,2.665471250257123,0.04698882112154213,,,
+GBCO,GB Corp,Distribution Services,2022,0,0,3.4835808596220668,0.056155546565128694,,,
+GDWA,Gadwa for Industrial Development,Producer Manufacturing,2022,0,0,0.9496822372763604,0.2647065995972398,,,
+GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Industrial Services,2022,0,0,2.268456787209772,0.1416105189275547,,,
+GIHD,Gharbia Islamic Housing Development Company,Consumer Durables,2022,0,0,22.81348145050352,0.10561072933125124,,,
+GPIM,GPI for Urban Growth,Real Estate & Investment,2022,0,0,7.302263162392728,0.14839806066335404,,,
+GPPL,Golden Pyramids Plaza S.A.E.,Real Estate & Investment,2022,0,0,2.819062311332323,0.2234382157153919,,,
+GSSC,General Co. For Silos & Storage,Retail Trade,2022,0,0,,0.07427860579026607,,,
+HELI,Heliopolis Co. for Housing & Development,Consumer Durables,2022,0,0,4.621915529475403,0.060634600689136106,,,
+ICFC,International Company for Fertilizers and Chemicals S.A.E,Process Industries,2022,0,0,3.1957031711703205,0.0456912756223469,,,
+ICID,International Co. For Investment & Development,Real Estate & Investment,2022,0,0,12.233432146338211,0.09239187981861169,,,
+IFAP,International Company for Agricultural Crops,Process Industries,2022,0,0,2.870039931330232,0.07975521605597087,,,
+INFI,Ismailia National Co. for Food Industries,Consumer Non-Durables,2022,0,0,4.346176788690928,0.19027722358859434,,,
+ISMA,Ismailia / Misr Poultry Company S.A.E,Process Industries,2022,1,1,-4.143777629770248,0.7961740089110871,,,
+ISPH,Ibnsina Pharma,Distribution Services,2022,0,0,0.6155143315531413,0.18008751889883742,,,
+JUFO,Juhayna Food Industries S.A.E.,Consumer Non-Durables,2022,0,0,3.786188100426736,0.03511626574265182,,,
+KABO,El-Nasr Clothing & Textiles Co. (KABO),Consumer Non-Durables,2022,1,0,2.536850152085762,0.5585403166037949,,,
+KRDI,AlKhair River for Development Agricultural Investment and Environmental Services,Real Estate & Investment,2022,0,0,1.5955151286873224,0.07532026315767397,,,
+KZPC,Kafr El Zayat For Pesticides & Chemicals Co.(S.A.E),Process Industries,2022,0,0,3.868544578294296,0.0804214100767511,,,
+LCSW,Lecico Egypt (S.A.E.),Producer Manufacturing,2022,1,0,1.0114769902232743,0.6036296382786381,,,
+MASR,Madinet Masr For Housing and Development,Real Estate & Investment,2022,0,0,3.9831291607480375,0.024651226972920468,,,
+MBEG,M.B For Engineering & Contracting,Distribution Services,2022,0,0,0.397856473069669,0.0510549656380374,,,
+MBSC,Misr Beni Suef Cement Co. S.A.E,Non-Energy Minerals,2022,0,0,2.3274121571315907,0.15675624645571617,,,
+MCQE,Misr Cement (Qena) Company (S.A.E),Non-Energy Minerals,2022,0,0,0.9331239372973394,0.0899108501126136,,,
+MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,Health Technology,2022,0,1,7.349324462611193,0.017559331751389903,,,
+MEGM,Middle East Glass Manufacturing Company S.A.E.,Process Industries,2022,0,0,2.204642476521224,0.14394877254117036,,,
+MENA,Mena for Touristic & Real Estate Investment,Real Estate & Investment,2022,1,1,3.0903611056275526,0.7704754041128433,,,
+MEPA,Medical Packaging Company,Process Industries,2022,0,0,3.997953796901181,0.05757427456935382,,,
+MFPC,Misr Fertilizer Production Company,Process Industries,2022,0,0,7.962468810708408,0.05844488506732431,,,
+MFSC,Egypt Free Shops Co.,Retail Trade,2022,0,0,9.80982077989421,0.009264832316125767,,,
+MHOT,Misr Hotels Company,Consumer Services,2022,0,0,3.4105896095760926,0.032419473789832315,,,
+MICH,Misr Chemical Industries Co.,Process Industries,2022,0,0,11.039939790735335,0.03153274604331596,,,
+MILS,North Cairo Flour Mills,Process Industries,2022,1,0,1.7265415027966833,0.5515076706475444,,,
+MIPH,MINAPHARM Pharmaceuticals,Health Technology,2022,0,0,3.871397953860829,0.03250689873708018,,,
+MOED,"The Egyptian Modern Education Systems, S.A.E.",Commercial Services,2022,0,0,9.29640324785487,0.12185504665873663,,,
+MOIL,Maridive and Oil Services S.A.E.,Industrial Services,2022,1,0,-5.677103439285147,0.8268339667367922,,,
+MOSC,Misr Oils & Soap,Process Industries,2022,0,0,0.6581939235220263,0.307310680635611,,,
+MPCI,Memphis Pharmaceuticals & Chemical Industries,Health Technology,2022,0,0,0.2838410315331311,0.22501478423260154,,,
+MPCO,Mansoura Poultry co.S.A.E,Process Industries,2022,0,0,-3.392949602658411,0.23446651710311944,,,
+MPRC,Egyptian Media Production City,Consumer Services,2022,0,0,8.55280975132625,0.023101074551730136,,,
+MTIE,MM Group for Industry and International Trade S.A.E.,Distribution Services,2022,0,0,7.556683326900583,0.08644883082612113,,,
+NARE,Naeem Real Estate Holding Group,Real Estate & Investment,2022,0,0,5.77004160982368,0.12680259682767323,,,
+NDRL,National Drilling Company,Industrial Services,2022,0,0,4.396287496815476,0.05315248910667498,,,
+NEDA,Northern Upper Egypt For Development & Agricultural Production Co.,Process Industries,2022,0,0,7.20579023132376,0.2381859346467172,,,
+NHPS,National Company for Housing Professional Syndicates SAE,Real Estate & Investment,2022,0,0,13.081563557601267,0.07190716494284288,,,
+NINH,Nozha International Hospital,Health Services,2022,0,0,13.680223403040408,0.010770992007795096,,,
+NIPH,EI- Nile Co. for Pharmaceuticals and Chemical Industries,Health Technology,2022,0,0,6.069419048196632,0.02758394600652179,,,
+OBRI,El-Ebour Co. for Real Estate Investment S.A.E.,Real Estate & Investment,2022,1,0,1.9597213598953536,0.6311245875303396,,,
+OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate & Investment,2022,0,0,3.3111656853047715,0.22808353083643312,,,
+OCPH,October Pharma S.A.E,Health Technology,2022,0,0,4.904777837919252,0.030652728893781747,,,
+OIH,Orascom Investment Holding S.A.E.,Communications,2022,0,1,5.336544981828153,0.19108252487533578,,,
+OLFI,Obour Land for Food Industries S.A.E.,Consumer Non-Durables,2022,0,0,4.662616563133933,0.03436163946016726,,,
+ORHD,Orascom Development Egypt S.A.E.,Consumer Durables,2022,0,0,3.8657110974720537,0.014837058899011839,,,
+ORWE,Oriental Weavers Carpets Company (S.A.E),Consumer Durables,2022,0,0,4.1439858608808064,0.023544191440681848,,,
+PHAR,Egyptian International Pharmaceutical Industries Company,Health Technology,2022,0,0,4.101297011685335,0.018863843997912633,,,
+PHDC,Palm Hills Developments S.A.E.,Real Estate & Investment,2022,0,0,0.6554422745889823,0.15742883098942184,,,
+PHTV,Pyramisa Hotels & Resorts,Consumer Services,2022,0,0,1.881412966268708,0.03133324288203224,,,
+POUL,Cairo Poultry Company S.A.E.,Process Industries,2022,0,0,3.730045266092375,0.029138142623771606,,,
+PRCL,The General Company for Ceramic and Porcelain Products,Retail Trade,2022,0,1,-5.367343723247765,0.2939616250200672,,,
+PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate & Investment,2022,0,1,4.005775342493505,0.5078838509152189,,,
+RACC,Raya Customer Experience,Commercial Services,2022,0,0,2.0458507384326525,0.057236486905443744,,,
+RAKT,Rakta Paper Manufacturing Company,Process Industries,2022,1,1,-18.362764271824563,0.6148777912392255,,,
+RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Health Technology,2022,0,0,4.556419780389272,0.04410080496829422,,,
+ROTO,Rowad Tourism Company,Real Estate & Investment,2022,1,1,0.756934423011855,0.823434798647542,,,
+RREI,Arab Real Estate Investment Co.,Consumer Durables,2022,0,0,4.261526128860644,0.12743164600523144,,,
+RTVC,Remco Tourism Villages Construction,Industrial Services,2022,1,1,1.5825418959175153,0.28794539488872656,,,
+RUBX,Rubex International for Plastic and Acrylic Manufacturing,Consumer Durables,2022,1,1,3.4422361769233363,0.5539428346394935,,,
+SCEM,Sinai Cement Co. (S.A.E),Non-Energy Minerals,2022,1,1,-5.701446285292215,0.730409333914027,,,
+SCFM,South Cairo and Giza Flour Mills and Bakeries Company,Process Industries,2022,1,0,-4.353665043883779,0.7424107978870946,,,
+SCTS,Suez Canal Company for Technology Settling (S.A.E),Commercial Services,2022,0,0,8.825125741097875,0.0062203372017288865,,,
+SDTI,SHARM DREAMS Co. for Touristic Investment S.A.E,Consumer Services,2022,1,1,-0.1651984160581964,0.5799899223192837,,,
+SIPC,Sabaa International Company for Pharmaceutical and Chemical Industry,Health Technology,2022,0,0,4.471249192850792,0.24617568471673074,,,
+SKPC,Sidi Kerir Petrochemicals Co.,Process Industries,2022,0,0,4.896620105252779,0.04284819701809155,,,
+SMFR,Samad Misr EGYFERT.S.A.E,Distribution Services,2022,0,0,1.5617923265126294,0.36897638710510855,,,
+SNFC,Sharkia National Company for Food Security,Process Industries,2022,0,0,12.43081384218721,0.08316295616552417,,,
+SPHT,El Shams Pyramids Co. For Hotels & Touristic Projects S.A.E,Consumer Services,2022,0,0,20.88195705943995,0.10068727337692829,,,
+SPIN,Alexandria Spinning & Weaving Co.,Process Industries,2022,0,0,8.667951860245385,0.3110015420882187,,,
+SUGR,Delta Sugar Company,Process Industries,2022,0,0,8.10148806740954,0.02059717342058138,,,
+SVCE,South Valley Cement Company,Non-Energy Minerals,2022,1,1,-0.3244620764150016,0.7753907745638863,,,
+SWDY,El Sewedy Electric Company,Producer Manufacturing,2022,0,0,2.218024680807525,0.01281980515999831,,,
+TALM,Taaleem Management Services Company S.A.E.,Consumer Services,2022,0,0,4.99407985853021,0.0492265196644791,,,
+TAQA,TAQA Arabia S.A.E.,Utilities,2022,0,0,0.9649075642175692,0.04922193902773787,,,
+TMGH,Talaat Moustafa Group Holding,Real Estate & Investment,2022,0,0,1.7021928055879598,0.15669707679238157,,,
+TRTO,Trans Oceans Tours,Commercial Services,2022,0,0,10.204096182441983,0.14500996517238426,,,
+UEFM,Upper Egypt Mills Company J.S.C,Process Industries,2022,0,0,4.56419778972346,0.028938364490439496,,,
+UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Industrial Services,2022,0,0,3.568224114309238,0.05831850012458072,,,
+UNIP,Universal For Paper and Packaging Materials,Process Industries,2022,0,0,3.113308112753795,0.02607210355404858,,,
+UNIT,United Co. for Housing & Development - S.A.E.,Real Estate & Investment,2022,0,0,8.617289289372723,0.052786735582097885,,,
+WCDF,Middle & West Delta Flour Mills,Process Industries,2022,0,0,2.892284814722028,0.01821175253912839,,,
+WKOL,Wadi Kom Ombo For Land Reclamation Co.,Industrial Services,2022,0,0,1.5148650893723623,0.15840501123142353,,,
+ZEOT,Extracted Oil & Derivatives Co.,Process Industries,2022,0,0,1.5169968690962397,0.32120795428837756,,,
+ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate & Investment,2022,0,0,6.452601144835699,0.029913971826495717,,,
+AALR,"General Company For Land Reclamation, Development & Reconstruction",Real Estate & Investment,2023,1,1,-8.968141556520385,0.6918287661002948,0.5273715577337343,red,W1
+ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Process Industries,2023,0,0,11.037037154685285,0.09023090981168365,0.0502311004269023,green,W1
+ACAMD,"Arab Co.,for asset management and development",Real Estate & Investment,2023,1,1,5.03964144521427,0.6654125542694085,0.49778837355354105,amber,W1
+ACGC,Arabia Cotton Ginning Company,Process Industries,2023,0,1,3.594743252563904,0.18219140596126865,0.1044641240996557,green,W1
+ADCI,The Arab Drug Company,Health Technology,2023,0,0,6.497068922281141,0.10121074566468466,0.05649382604444443,green,W1
+ADPC,The Arab Dairy Products Co.,Consumer Non-Durables,2023,0,0,3.4118262304494813,0.1785566241253453,0.10223712848554217,green,W1
+AFMC,Alexandria Flour Mills,Retail Trade,2023,0,0,4.142830301755083,0.09545850382526735,0.05320644220770443,green,W1
+AJWA,AJWA For Food Industries Co. Egypt,Consumer Non-Durables,2023,0,0,-1.7162719208485644,0.2757789947477911,0.16457291462466286,green,W1
+ALCN,Alexandria Container&Cargo Handling Company,Transportation,2023,0,0,21.07192715211737,0.030854914476522118,0.017119510673936394,green,W1
+ALRA,Atlas for Investment & Food Industries,Consumer Non-Durables,2023,0,1,3.034262565726197,0.4077186423053977,0.2600239112165049,amber,W1
+ALUM,Arab Aluminum Company (S.A.E),Non-Energy Minerals,2023,1,0,2.967861191864191,0.3687551765449184,0.23035635027838247,amber,W1
+AMER,Amer Group Holding Company S.A.E.,Real Estate & Investment,2023,0,0,1.0107047369936113,0.664278703146869,0.4965449636088035,amber,W1
+AMES,Alexandria New Medical Center,Health Services,2023,0,0,3.916585602271553,0.23638220690754688,0.13859116353064846,green,W1
+AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,2023,0,0,7.177258034600023,0.14398827513149706,0.08141864051068719,green,W1
+AMOC,Alexandria Mineral Oils Company,Energy Minerals,2023,0,0,6.874453104730364,0.09234277237681356,0.05143171179055263,green,W1
+APSW,Unirab Polvara Spinning & Weaving Co.,Process Industries,2023,0,0,-4.9556719599269305,0.18697501177635176,0.10740641759814154,green,W1
+ARAB,Arab Developers Holding,Real Estate & Investment,2023,0,0,1.7652521063985698,0.43954543660487,0.28528679111720456,amber,W1
+ARCC,Arabian Cement Company S.A.E.,Non-Energy Minerals,2023,0,0,3.8649758335735815,0.06550710916136493,0.03630609674622415,green,W1
+AREH,Real Estate Egyptian Consortium S.A.E,Industrial Services,2023,0,0,2.9221067674666896,0.030404740738694425,0.01687191750113245,green,W1
+ASCM,"ASEC Company for Mining ASCOM, S.A.E",Non-Energy Minerals,2023,1,1,1.8016741463961492,0.27450762948560886,0.16371801241313713,green,W1
+ATQA,Misr National Steel - Ataqa,Producer Manufacturing,2023,0,0,9.450084025099548,0.13599145669438867,0.07669189651863599,green,W1
+AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Health Technology,2023,0,0,8.25900457436438,0.06047999590486577,0.03350186501247407,green,W1
+BIOC,GlaxoSmithKline S.A.E,Distribution Services,2023,0,0,5.652049539341049,0.09337924528913095,0.052021636111476116,green,W1
+CAED,Cairo Educational Services SAE,Consumer Services,2023,0,0,5.568897154071177,0.04578188991024474,0.02534754259706286,green,W1
+CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate & Investment,2023,0,0,21.239563732325152,0.06358002191087228,0.03523012999953605,green,W1
+CEFM,Middle Egypt Flour Mills,Process Industries,2023,0,0,6.631837748360056,0.04536757225775447,0.02511854252417285,green,W1
+CERA,The Arab Ceramic Co.,Producer Manufacturing,2023,0,0,1.5325928351286144,0.10666117100955268,0.059622062284448996,green,W1
+CFGH,Concrete Fashion Group For Commercial and Industrial investments S.A.E,Retail Trade,2023,0,0,2.4740634291168706,0.1708249482730884,0.09752460485130283,green,W1
+CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Consumer Services,2023,0,0,0.1587596451805601,0.09748645108957645,0.05436378004972772,green,W1
+CLHO,Cleopatra Hospitals Group S.A.E.,Health Services,2023,0,0,3.8557730841247126,0.04243558635467231,0.0234991528255781,green,W1
+COPR,Copper for Commercial Investment & Real Estate Development,Real Estate & Investment,2023,1,0,9.48053901349553,0.537250338757047,0.3693644074865585,amber,W1
+COSG,Cairo Oil & Soap Company,Consumer Non-Durables,2023,0,0,-0.0880630190680773,0.15671062200759123,0.08900624721239246,green,W1
+CPCI,Kahira Pharmaceuticals & Chemical Industries Company,Health Technology,2023,0,0,5.562355148945876,0.127734354519512,0.07184477175159683,green,W1
+CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,2023,0,1,5.000162776602065,0.2103620988218691,0.12198308792223922,green,W1
+CSAG,Canal Shipping Agencies Company,Transportation,2023,0,1,7.468038720821849,0.1792832629983047,0.10268173738084256,green,W1
+DAPH,Development & Engineering Consultants,Real Estate & Investment,2023,0,1,3.042764245434717,0.24971376632946318,0.14726730224199544,green,W1
+DOMT,Arabian Food Industries Company (DOMTY) - S.A.E,Consumer Non-Durables,2023,0,0,4.195063474233401,0.0636652100471218,0.03527766732222596,green,W1
+DSCW,Dice For Ready-Made Garments (SAE),Consumer Non-Durables,2023,0,0,3.91460260173852,0.03843552471657593,0.02129288958202997,green,W1
+DTPP,Delta Co. For Printing & Packaging S.A.E,Process Industries,2023,0,0,4.2538479943797896,0.12203527989412324,0.06851863679599453,green,W1
+EALR,Arab Company For Land Reclamation,Real Estate & Investment,2023,0,0,2.1805221277532936,0.39802904373413756,0.2525201993971346,amber,W1
+EAST,Eastern Company S.A.E,Consumer Non-Durables,2023,0,0,7.303991114947377,0.05065270969007927,0.02804301527023546,green,W1
+ECAP,Al Ezz Ceramics & Porcelain Co.,Producer Manufacturing,2023,0,0,2.7095640368410248,0.08675787868884866,0.048260651099230646,green,W1
+EDFM,East Delta Flour Mills,Consumer Non-Durables,2023,0,0,4.111826248422441,0.031034783162024147,0.01721844336879343,green,W1
+EEII,Arab Engineering Industries,Electronic Technology,2023,0,0,5.77239178271827,0.09771311925037278,0.054493247666557845,green,W1
+EFIC,Egyptian Financial and Industrial SAE,Process Industries,2023,0,0,4.13618448882301,0.11647453817972507,0.06528813850491066,green,W1
+EFID,Edita Food Industries Company (S.A.E),Consumer Non-Durables,2023,0,0,4.900151390407853,0.05649137895428267,0.0312827539187422,green,W1
+EFIH,e-finance for Digital and Financial Investments S.A.E.,Technology Services,2023,0,0,7.859173915150862,0.028206767172357632,0.015663305675000287,green,W1
+EGAL,Egypt Aluminum,Non-Energy Minerals,2023,0,0,7.273803256450741,0.09889743739333316,0.055170062595202914,green,W1
+EGAS,Egypt Gas Company SAE,Utilities,2023,0,1,0.6697044060541523,0.08346016786437843,0.04639419356935608,green,W1
+EGCH,Egyptian Chemical Industries,Process Industries,2023,0,1,2.065113056462516,0.07998711212040377,0.0444331556347212,green,W1
+EGSA,The Egyptian Satellite Company Nilesat,Consumer Services,2023,0,0,21.780366449767293,0.07384948862236038,0.04097894248036288,green,W1
+EGTS,Egyptian Resorts Company (S.A.E),Utilities,2023,0,0,2.504299929481882,0.10102515543971159,0.05638753823894123,green,W1
+ELEC,Electro Cable Egypt,Producer Manufacturing,2023,0,0,4.3422785308134415,0.09670704984318554,0.05391877227384405,green,W1
+ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate & Investment,2023,1,1,0.5380652915229369,0.2500704079369975,0.14750100174186015,green,W1
+ELNA,El Nasr Manufacturing Agricultural Crops S.A.E,Process Industries,2023,0,0,-4.831143079679796,0.18472839126431223,0.10602294424841907,green,W1
+ELWA,El Wadi for International and Investment Development SAE,Consumer Services,2023,0,0,2.43724994756689,0.2537883118596726,0.1499422849882004,green,W1
+EMFD,Emaar Misr for Development Company (S.A.E.),Real Estate & Investment,2023,0,0,4.464555496845607,0.05347945403866246,0.029610269653884604,green,W1
+ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Producer Manufacturing,2023,0,0,3.679125442078771,0.06240040693038337,0.03457212128095281,green,W1
+EPCO,Egypt for Poultry,Process Industries,2023,0,0,2.0464199552362423,0.12179554935238951,0.0683790645391202,green,W1
+EPPK,El Ahram Co. For Printing And Packaging SAE,Process Industries,2023,1,1,-1.4749939677546062,0.8177590718684021,0.6870877265826059,red,W1
+ETEL,Telecom Egypt Company,Communications,2023,0,0,0.4715689595778023,0.04151516916970623,0.022991192923283593,green,W1
+ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,Transportation,2023,0,0,5.357027507964311,0.18047698037220863,0.10341278313123578,green,W1
+FCMD,International Company For Medical Industries S.A.E.,Health Technology,2023,1,1,1.815581126891895,0.7968080052785372,0.6580916662409295,red,W1
+FERC,Ferchem Misr for fertilizers and chemicals S.A.E,Process Industries,2023,0,0,3.114458395799204,0.09055284965945024,0.050414006279961544,green,W1
+FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Technology Services,2023,0,0,2.9516705608241374,0.03569885091385144,0.01978523459206415,green,W1
+GBCO,GB Corp,Distribution Services,2023,0,0,3.244016218855548,0.100478568015503,0.0560745941425808,green,W1
+GDWA,Gadwa for Industrial Development,Producer Manufacturing,2023,0,0,2.808870185021103,0.09735907831695764,0.05429103734879728,green,W1
+GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Industrial Services,2023,0,1,3.322341306179762,0.15631286207798128,0.08876773899625216,green,W1
+GIHD,Gharbia Islamic Housing Development Company,Consumer Durables,2023,0,0,18.50112021585537,0.06994552690361756,0.03878911122928641,green,W1
+GMCI,GMC Group For Industrial Commercial & Financial Investments,Distribution Services,2023,0,1,34.222155163332154,0.08973380911402926,0.04994876336644424,green,W1
+GOUR,Gourmet Egypt.Com Foods,Retail Trade,2023,0,0,-0.6330152793143528,0.10364067562203448,0.05788684477020229,green,W1
+GPIM,GPI for Urban Growth,Real Estate & Investment,2023,0,0,7.707441439055719,0.1712058343690276,0.09775598177792934,green,W1
+GPPL,Golden Pyramids Plaza S.A.E.,Real Estate & Investment,2023,0,0,2.465935291678953,0.20134398710916088,0.11632399919405811,green,W1
+GSSC,General Co. For Silos & Storage,Retail Trade,2023,0,0,,0.0826503017967516,0.04593648423705757,green,W1
+HELI,Heliopolis Co. for Housing & Development,Consumer Durables,2023,0,0,11.891324386618646,0.09574696370370606,0.053370957540251486,green,W1
+ICFC,International Company for Fertilizers and Chemicals S.A.E,Process Industries,2023,0,0,5.914113657047551,0.05431979914299643,0.03007663166824604,green,W1
+ICID,International Co. For Investment & Development,Real Estate & Investment,2023,0,0,12.884483716459902,0.08153974326593758,0.045309254078506715,green,W1
+IFAP,International Company for Agricultural Crops,Process Industries,2023,0,0,10.22353054458926,0.049268078162657485,0.0272761347333365,green,W1
+INFI,Ismailia National Co. for Food Industries,Consumer Non-Durables,2023,0,0,4.573044876861296,0.05789429995043039,0.032062716113797275,green,W1
+ISMA,Ismailia / Misr Poultry Company S.A.E,Process Industries,2023,1,0,-6.398118831224992,0.6978922307017627,0.5343331656176896,red,W1
+ISMQ,Iron & Steel for Mines & Quarries,Non-Energy Minerals,2023,0,0,11.078695464777496,0.029418731259246187,0.016329685474006168,green,W1
+ISPH,Ibnsina Pharma,Distribution Services,2023,0,0,0.70956107922862,0.20579298747890357,0.1191097617860494,green,W1
+JUFO,Juhayna Food Industries S.A.E.,Consumer Non-Durables,2023,0,0,4.238405171176311,0.028208056960066983,0.015664014788968103,green,W1
+KABO,El-Nasr Clothing & Textiles Co. (KABO),Consumer Non-Durables,2023,0,0,3.189785337692216,0.10003133489326653,0.05581863136865942,green,W1
+KRDI,AlKhair River for Development Agricultural Investment and Environmental Services,Real Estate & Investment,2023,0,0,0.8273345503659706,0.15332260557935357,0.08697737322238841,green,W1
+KZPC,Kafr El Zayat For Pesticides & Chemicals Co.(S.A.E),Process Industries,2023,0,0,4.891941857044307,0.11540212057784212,0.06466678797742474,green,W1
+LCSW,Lecico Egypt (S.A.E.),Producer Manufacturing,2023,0,0,2.558455652269729,0.080984821027031,0.04499602188156437,green,W1
+MASR,Madinet Masr For Housing and Development,Real Estate & Investment,2023,0,0,4.969885120656379,0.04509725223940338,0.024969154843879196,green,W1
+MBEG,M.B For Engineering & Contracting,Distribution Services,2023,0,0,3.49277424476181,0.07377593480015104,0.04093763274495448,green,W1
+MBSC,Misr Beni Suef Cement Co. S.A.E,Non-Energy Minerals,2023,0,0,5.286543770768268,0.022484289729602192,0.012517638876591674,green,W1
+MCQE,Misr Cement (Qena) Company (S.A.E),Non-Energy Minerals,2023,0,0,1.3713076611846715,0.1506733894713918,0.08539512581350138,green,W1
+MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,Health Technology,2023,1,1,-1.7372591534675927,0.7687953606111746,0.6209491746176744,red,W1
+MEGM,Middle East Glass Manufacturing Company S.A.E.,Process Industries,2023,0,0,3.2615583338382925,0.05885731898000361,0.032598466538049535,green,W1
+MENA,Mena for Touristic & Real Estate Investment,Real Estate & Investment,2023,1,1,2.486094630133839,0.7360757298567835,0.5797366090475349,red,W1
+MEPA,Medical Packaging Company,Process Industries,2023,0,0,11.466412329300615,0.0521880361843452,0.028893977331230287,green,W1
+MFPC,Misr Fertilizer Production Company,Process Industries,2023,0,0,7.264022744469608,0.08795508408540627,0.04893933739267545,green,W1
+MFSC,Egypt Free Shops Co.,Retail Trade,2023,0,0,11.297474361336391,0.075075757951364,0.041667942884097794,green,W1
+MHOT,Misr Hotels Company,Consumer Services,2023,0,0,4.703079812989129,0.050714184369379973,0.02807707527733939,green,W1
+MICH,Misr Chemical Industries Co.,Process Industries,2023,0,0,10.515532523495729,0.14206908412277033,0.08028129629037527,green,W1
+MILS,North Cairo Flour Mills,Process Industries,2023,0,0,1.789910212036143,0.035079030080708874,0.019443947163613595,green,W1
+MIPH,MINAPHARM Pharmaceuticals,Health Technology,2023,0,0,2.190954649850508,0.15883338177444883,0.09028053585969267,green,W1
+MMAT,Marsa Marsa Alam For Tourism Development SAE,Consumer Services,2023,0,0,3.2279502598224497,0.11233764196258963,0.06289418811931288,green,W1
+MOED,"The Egyptian Modern Education Systems, S.A.E.",Commercial Services,2023,0,0,-0.2489681610839256,0.24290820481362976,0.14282379789337676,green,W1
+MOIL,Maridive and Oil Services S.A.E.,Industrial Services,2023,0,0,-3.0243385719243734,0.20399344524022522,0.11798154725852125,green,W1
+MOSC,Misr Oils & Soap,Process Industries,2023,0,0,1.2329955745753591,0.08212822857241579,0.04564156312932772,green,W1
+MPCI,Memphis Pharmaceuticals & Chemical Industries,Health Technology,2023,0,0,1.369213436055701,0.1172930015675814,0.06576271056695922,green,W1
+MPCO,Mansoura Poultry co.S.A.E,Process Industries,2023,0,0,5.371193385415827,0.12309192645518188,0.0691341477280126,green,W1
+MPRC,Egyptian Media Production City,Consumer Services,2023,0,0,8.82827457096932,0.03112567576655849,0.01726843810178526,green,W1
+MTIE,MM Group for Industry and International Trade S.A.E.,Distribution Services,2023,0,0,7.812105483582231,0.0815359158686011,0.04530709324776821,green,W1
+NAPR,National Printing Company S.A.E.,Process Industries,2023,0,0,3.4900406059986757,0.09926634556502441,0.055381010205780866,green,W1
+NARE,Naeem Real Estate Holding Group,Real Estate & Investment,2023,0,0,6.315035733040281,0.21549171706645515,0.12522397410718286,green,W1
+NCCW,Nasr Company for Civil Works,Industrial Services,2023,0,1,-0.3487669861386147,0.3081874252060352,0.18675479016102595,amber,W1
+NDRL,National Drilling Company,Industrial Services,2023,0,0,7.083331074850094,0.038894842423439074,0.021546065094301976,green,W1
+NEDA,Northern Upper Egypt For Development & Agricultural Production Co.,Process Industries,2023,0,0,7.363850060564792,0.09761299113029415,0.05443605407552664,green,W1
+NHPS,National Company for Housing Professional Syndicates SAE,Real Estate & Investment,2023,0,0,12.105321311223769,0.054394723501978166,0.030118222127159477,green,W1
+NINH,Nozha International Hospital,Health Services,2023,0,0,12.26600991427298,0.0372430102682978,0.020635761025998463,green,W1
+NIPH,EI- Nile Co. for Pharmaceuticals and Chemical Industries,Health Technology,2023,0,0,5.423019946596106,0.08486908096639156,0.04719108522710921,green,W1
+OBRI,El-Ebour Co. for Real Estate Investment S.A.E.,Real Estate & Investment,2023,0,0,1.611978388800039,0.6322458571637362,0.462269711038177,amber,W1
+OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate & Investment,2023,0,0,2.9214114018200235,0.08347620035440798,0.046403257220873614,green,W1
+OCPH,October Pharma S.A.E,Health Technology,2023,0,0,6.438417513723902,0.055782998678207484,0.030889154853284972,green,W1
+OIH,Orascom Investment Holding S.A.E.,Communications,2023,1,1,3.819495038244601,0.6211170632374048,0.45073346426328326,amber,W1
+OLFI,Obour Land for Food Industries S.A.E.,Consumer Non-Durables,2023,0,0,7.386877488151663,0.1182436986880128,0.06631434948231052,green,W1
+ORHD,Orascom Development Egypt S.A.E.,Consumer Durables,2023,0,0,3.718826610847712,0.0951750380034991,0.05304480955694854,green,W1
+ORWE,Oriental Weavers Carpets Company (S.A.E),Consumer Durables,2023,0,0,4.826907779869645,0.05546285147637124,0.030711320508522884,green,W1
+PHAR,Egyptian International Pharmaceutical Industries Company,Health Technology,2023,0,0,3.8361472529154144,0.054458734658052135,0.030153755988152304,green,W1
+PHDC,Palm Hills Developments S.A.E.,Real Estate & Investment,2023,0,0,0.8503523339026614,0.16586926501331342,0.09452142999780648,green,W1
+PHTV,Pyramisa Hotels & Resorts,Consumer Services,2023,0,0,2.459987625923169,0.052545723553382474,0.02909232275521856,green,W1
+POUL,Cairo Poultry Company S.A.E.,Process Industries,2023,0,0,7.150718163479851,0.09418109248856965,0.052478329405639956,green,W1
+PRCL,The General Company for Ceramic and Porcelain Products,Retail Trade,2023,1,1,-4.0303000739607775,0.6388736243197763,0.469229267658118,amber,W1
+PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate & Investment,2023,1,1,4.018929168965316,0.5097366235653229,0.34461749210250714,amber,W1
+RACC,Raya Customer Experience,Commercial Services,2023,0,0,3.9159852290395056,0.04198351500721861,0.0232496404603431,green,W1
+RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Health Technology,2023,0,0,4.583234594795391,0.06826527507614874,0.03784830389013962,green,W1
+ROTO,Rowad Tourism Company,Real Estate & Investment,2023,1,1,-2.471115130295162,0.5452370318399126,0.37671774632157456,amber,W1
+RREI,Arab Real Estate Investment Co.,Consumer Durables,2023,0,0,2.491274746323433,0.1516894061305257,0.08600150877942805,green,W1
+RTVC,Remco Tourism Villages Construction,Industrial Services,2023,1,0,-2.23098685375468,0.6621445910177197,0.4942103819176588,amber,W1
+RUBX,Rubex International for Plastic and Acrylic Manufacturing,Consumer Durables,2023,1,0,3.3455367125377693,0.48379398932534656,0.3220771751729367,amber,W1
+SCEM,Sinai Cement Co. (S.A.E),Non-Energy Minerals,2023,1,0,-4.586724961638996,0.4362833200178652,0.28265283546964276,amber,W1
+SCFM,South Cairo and Giza Flour Mills and Bakeries Company,Process Industries,2023,0,0,-2.434139061584095,0.41495312874163004,0.2656824533266602,amber,W1
+SCTS,Suez Canal Company for Technology Settling (S.A.E),Commercial Services,2023,0,0,8.858611826799667,0.04191820874334712,0.023213599603138773,green,W1
+SDTI,SHARM DREAMS Co. for Touristic Investment S.A.E,Consumer Services,2023,1,0,-0.309191577027637,0.6721515185309487,0.5052225324068196,red,W1
+SIPC,Sabaa International Company for Pharmaceutical and Chemical Industry,Health Technology,2023,0,1,3.067731660143544,0.42674450945257214,0.2750100848025221,amber,W1
+SKPC,Sidi Kerir Petrochemicals Co.,Process Industries,2023,0,0,6.514099417140481,0.04797796569020998,0.026562066354144452,green,W1
+SMFR,Samad Misr EGYFERT.S.A.E,Distribution Services,2023,0,0,18.546062345816992,0.0898999608896011,0.05004312083666703,green,W1
+SNFC,Sharkia National Company for Food Security,Process Industries,2023,0,0,9.689547960767651,0.06201224022636021,0.0343556963479785,green,W1
+SPHT,El Shams Pyramids Co. For Hotels & Touristic Projects S.A.E,Consumer Services,2023,0,0,-3.1678151490910618,0.15047304244186846,0.08527561751934962,green,W1
+SPIN,Alexandria Spinning & Weaving Co.,Process Industries,2023,0,0,6.113940607511005,0.1340942777044849,0.07557522799121749,green,W1
+SUGR,Delta Sugar Company,Process Industries,2023,0,0,9.464586445802444,0.09123901000640597,0.05080398247101849,green,W1
+SVCE,South Valley Cement Company,Non-Energy Minerals,2023,1,1,-0.0121178247764213,0.45702194311788835,0.2995776434341438,amber,W1
+SWDY,El Sewedy Electric Company,Producer Manufacturing,2023,0,0,2.6898584561316694,0.040703913716407365,0.022543628773278254,green,W1
+TALM,Taaleem Management Services Company S.A.E.,Consumer Services,2023,0,0,2.3689721943924957,0.06677727350994789,0.03701597141113222,green,W1
+TAQA,TAQA Arabia S.A.E.,Utilities,2023,0,0,0.9738575315076556,0.0452772273302633,0.025068612989715088,green,W1
+TMGH,Talaat Moustafa Group Holding,Real Estate & Investment,2023,0,0,2.3050089719503943,0.16553125745281494,0.09431708373385407,green,W1
+TRTO,Trans Oceans Tours,Commercial Services,2023,0,0,10.58702877901174,0.04566352764704651,0.025282117564279536,green,W1
+UEFM,Upper Egypt Mills Company J.S.C,Process Industries,2023,0,0,4.306169704791754,0.02605006164083147,0.014477691271105457,green,W1
+UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Industrial Services,2023,0,0,3.557950365531443,0.24193312556983637,0.14218962758614903,green,W1
+UNIP,Universal For Paper and Packaging Materials,Process Industries,2023,0,0,2.805300540685694,0.10333225043545557,0.05770988820282055,green,W1
+UNIT,United Co. for Housing & Development - S.A.E.,Real Estate & Investment,2023,0,0,7.321666444742267,0.06962323005915592,0.03860857288085632,green,W1
+WCDF,Middle & West Delta Flour Mills,Process Industries,2023,0,0,3.449733359866354,0.02536907586553587,0.014103365142211452,green,W1
+WKOL,Wadi Kom Ombo For Land Reclamation Co.,Industrial Services,2023,0,0,0.7885878847166347,0.2818596505160753,0.16867738335247914,green,W1
+ZEOT,Extracted Oil & Derivatives Co.,Process Industries,2023,0,0,4.428562944624501,0.15176908637908282,0.08604908666112379,green,W1
+ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate & Investment,2023,0,0,7.443198614642991,0.040862520155277623,0.022631119920823443,green,W1
+AALR,"General Company For Land Reclamation, Development & Reconstruction",Real Estate & Investment,2024,1,1,-8.715784144220981,0.7143343659054012,0.63394972792574,red,W2
+ABUK,Abu Qir Fertilizers & Chemical Industries Company (S.A.E),Process Industries,2024,0,0,9.810266520263877,0.07933397721587436,0.04711639477258332,green,W2
+ACAMD,"Arab Co.,for asset management and development",Real Estate & Investment,2024,1,1,2.4198040808628467,0.8051988114297763,0.7464656358396708,red,W2
+ACGC,Arabia Cotton Ginning Company,Process Industries,2024,1,1,3.7537152736909327,0.6832689403742472,0.5970663243070001,red,W2
+ADCI,The Arab Drug Company,Health Technology,2024,0,0,4.37796915020343,0.14529438868027847,0.09199735200547332,green,W2
+AFMC,Alexandria Flour Mills,Retail Trade,2024,0,0,3.952507563845917,0.1401645561882157,0.08836545358650282,green,W2
+ALCN,Alexandria Container&Cargo Handling Company,Transportation,2024,0,0,21.720000337306647,0.059450440944800995,0.03442068650363092,green,W2
+ALRA,Atlas for Investment & Food Industries,Consumer Non-Durables,2024,1,1,2.5727800245766472,0.7659282452295261,0.6970208353414767,red,W2
+ALUM,Arab Aluminum Company (S.A.E),Non-Energy Minerals,2024,0,0,3.880796553473217,0.15615703059440694,0.09976348739293536,green,W2
+AMER,Amer Group Holding Company S.A.E.,Real Estate & Investment,2024,0,0,1.0381783093002468,0.49622470418824843,0.3930603952048408,amber,W2
+AMES,Alexandria New Medical Center,Health Services,2024,0,0,3.597151888478513,0.0488952439112548,0.0278620059999558,green,W2
+AMII,Arabian Metal Industries and Industrial Investments,Producer Manufacturing,2024,0,1,5.706162170846788,0.4151226564818998,0.3142127411670891,amber,W2
+AMOC,Alexandria Mineral Oils Company,Energy Minerals,2024,0,0,7.207263236976012,0.04943222325533111,0.028192408712001744,green,W2
+APSW,Unirab Polvara Spinning & Weaving Co.,Process Industries,2024,0,0,-5.75694314270952,0.2732830001798803,0.1898206128811373,amber,W2
+ARAB,Arab Developers Holding,Real Estate & Investment,2024,0,1,2.016267981752329,0.5024312604371695,0.3993311450929941,amber,W2
+ARCC,Arabian Cement Company S.A.E.,Non-Energy Minerals,2024,0,0,4.077840285651425,0.04476373282167933,0.02533213406406413,green,W2
+AREH,Real Estate Egyptian Consortium S.A.E,Industrial Services,2024,0,0,2.5861227002810896,0.283847694528457,0.19850481772603845,amber,W2
+ASCM,"ASEC Company for Mining ASCOM, S.A.E",Non-Energy Minerals,2024,1,0,-1.1046139918133622,0.6918181784534718,0.6071330045382394,red,W2
+ATQA,Misr National Steel - Ataqa,Producer Manufacturing,2024,0,1,6.129863333106735,0.11185174364538777,0.06873976210095625,green,W2
+AXPH,Alexandria Co. For Pharmaceuticals & Chemical Industries,Health Technology,2024,0,0,7.492213773923106,0.023295743548349675,0.012578644632926758,green,W2
+BIOC,GlaxoSmithKline S.A.E,Distribution Services,2024,0,0,5.398264596898031,0.04007074028126634,0.022485656054712554,green,W2
+CAED,Cairo Educational Services SAE,Consumer Services,2024,0,0,4.636078338619098,0.06312585633968314,0.036735001072589556,green,W2
+CCRS,Gulf Canadian Company for Arab Real Estate Investment,Real Estate & Investment,2024,0,0,18.06866492975955,0.18155747803033412,0.11831782987368333,green,W2
+CEFM,Middle Egypt Flour Mills,Process Industries,2024,0,0,6.731282724782945,0.0507672843508812,0.029015424517867695,green,W2
+CERA,The Arab Ceramic Co.,Producer Manufacturing,2024,0,0,1.8567227341424923,0.20824041360196133,0.13839548619663272,amber,W2
+CFGH,Concrete Fashion Group For Commercial and Industrial investments S.A.E,Retail Trade,2024,0,0,3.007744544635758,0.1285092534254996,0.08019950110997862,green,W2
+CIRA,Cairo For Investment And Real Estate Developments-CIRA Education,Consumer Services,2024,0,0,-0.2555148719177569,0.2255111866708001,0.15170792850870263,amber,W2
+CLHO,Cleopatra Hospitals Group S.A.E.,Health Services,2024,0,0,2.82947063331888,0.039947060114058,0.022411044893688996,green,W2
+COPR,Copper for Commercial Investment & Real Estate Development,Real Estate & Investment,2024,0,0,10.680863482615395,0.2802943860723537,0.1955736458671107,amber,W2
+COSG,Cairo Oil & Soap Company,Consumer Non-Durables,2024,0,1,2.6648052195104843,0.4036605583743493,0.3035282309206806,amber,W2
+CPCI,Kahira Pharmaceuticals & Chemical Industries Company,Health Technology,2024,0,0,6.262860708290788,0.044341781305243584,0.025074999717674403,green,W2
+CRST,Creast Mark For Contracting And Real Estate Development,Industrial Services,2024,1,0,0.0075863401623453,0.5053089480980887,0.4022501107898338,amber,W2
+CSAG,Canal Shipping Agencies Company,Transportation,2024,1,0,9.860700624410253,0.5368763865156515,0.434750828170941,amber,W2
+DAPH,Development & Engineering Consultants,Real Estate & Investment,2024,1,0,2.305661893123484,0.6247369312549393,0.5298770513637823,red,W2
+DOMT,Arabian Food Industries Company (DOMTY) - S.A.E,Consumer Non-Durables,2024,0,0,3.9161524822557054,0.13114489145579333,0.08203557047814145,green,W2
+DSCW,Dice For Ready-Made Garments (SAE),Consumer Non-Durables,2024,0,0,3.534360604763371,0.07289360644707812,0.04295791428100263,green,W2
+DTPP,Delta Co. For Printing & Packaging S.A.E,Process Industries,2024,0,0,5.098167105363956,0.05990667975602723,0.0347071353071544,green,W2
+EALR,Arab Company For Land Reclamation,Real Estate & Investment,2024,0,0,2.110416575093815,0.4678791819234758,0.36485168408904606,amber,W2
+EAST,Eastern Company S.A.E,Consumer Non-Durables,2024,0,0,5.841271144450895,0.04409796951948279,0.024926529268268428,green,W2
+ECAP,Al Ezz Ceramics & Porcelain Co.,Producer Manufacturing,2024,0,1,1.5711598948757806,0.2498046151539961,0.17085288711341662,amber,W2
+EDFM,East Delta Flour Mills,Consumer Non-Durables,2024,0,0,3.917288599684208,0.0395670556744289,0.02218193707691468,green,W2
+EEII,Arab Engineering Industries,Electronic Technology,2024,0,0,4.1165167976336186,0.11982771574154036,0.07419559847354729,green,W2
+EFIC,Egyptian Financial and Industrial SAE,Process Industries,2024,0,0,4.405550634928374,0.05278524155596697,0.03026357728532814,green,W2
+EFID,Edita Food Industries Company (S.A.E),Consumer Non-Durables,2024,0,0,4.810255693069146,0.06574100489218926,0.03839090071192895,green,W2
+EFIH,e-finance for Digital and Financial Investments S.A.E.,Technology Services,2024,0,0,8.38348100676505,0.0444591593623853,0.025146505613382893,green,W2
+EGAL,Egypt Aluminum,Non-Energy Minerals,2024,0,0,13.188611675283058,0.0366821917696907,0.020449289723694176,green,W2
+EGAS,Egypt Gas Company SAE,Utilities,2024,1,1,0.4727805592316297,0.5606680349774535,0.4598301820191561,amber,W2
+EGCH,Egyptian Chemical Industries,Process Industries,2024,1,0,2.199492813794426,0.4015915505361895,0.30161157783706005,amber,W2
+EGSA,The Egyptian Satellite Company Nilesat,Consumer Services,2024,0,0,26.44693695328287,0.10816002171344502,0.06623426271252125,green,W2
+EGTS,Egyptian Resorts Company (S.A.E),Utilities,2024,0,0,2.425664799669617,0.2215840385398343,0.14865905520330205,amber,W2
+ELEC,Electro Cable Egypt,Producer Manufacturing,2024,0,0,3.6338285994754025,0.128524366280998,0.08021001158460087,green,W2
+ELKA,Cairo for Housing and Development Company (S.A.E),Real Estate & Investment,2024,1,0,3.2264862535019745,0.4414882231844296,0.33921871071246334,amber,W2
+ELNA,El Nasr Manufacturing Agricultural Crops S.A.E,Process Industries,2024,0,0,-5.213269344574663,0.22602080214948744,0.15210451204234893,amber,W2
+ELWA,El Wadi for International and Investment Development SAE,Consumer Services,2024,0,0,7.603379310014097,0.13846824509709618,0.08716953684834096,green,W2
+EMFD,Emaar Misr for Development Company (S.A.E.),Real Estate & Investment,2024,0,0,4.572689054872107,0.07491824665263587,0.04426055627632898,green,W2
+ENGC,Industrial Engineering Company for Construction and Development (ICON) (S.A.E.),Producer Manufacturing,2024,0,0,4.233858717234285,0.07969683501112666,0.047351961792754214,green,W2
+EPCO,Egypt for Poultry,Process Industries,2024,0,0,0.7347838023109964,0.20872601214150827,0.13876639533397225,amber,W2
+EPPK,El Ahram Co. For Printing And Packaging SAE,Process Industries,2024,1,0,-2.624909751356511,0.645599128204715,0.553476401018713,red,W2
+ETEL,Telecom Egypt Company,Communications,2024,0,0,-0.1895855624956565,0.14036690456199077,0.08850827964354008,green,W2
+ETRS,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,Transportation,2024,0,0,6.698924865034515,0.02523107033818368,0.013697642607322324,green,W2
+FERC,Ferchem Misr for fertilizers and chemicals S.A.E,Process Industries,2024,0,0,6.685971927361771,0.056081452133709624,0.03231290801343573,green,W2
+FWRY,Fawry for Banking Technology and Electronic Payments S.A.E.,Technology Services,2024,0,0,3.421794618522119,0.03540289506007445,0.019684796435893517,green,W2
+GBCO,GB Corp,Distribution Services,2024,0,0,2.5680705979705176,0.10279438308171614,0.06261530447874285,green,W2
+GDWA,Gadwa for Industrial Development,Producer Manufacturing,2024,0,0,2.631060264359566,0.1582710689290866,0.10128673093648714,green,W2
+GGCC,Giza General - Contracting and Real Estate Investment S.A.E,Industrial Services,2024,1,0,2.5655794840999,0.5526561542688958,0.4513284177470342,amber,W2
+GIHD,Gharbia Islamic Housing Development Company,Consumer Durables,2024,0,0,18.664994501327424,0.11140698996778214,0.06843724972266005,green,W2
+GMCI,GMC Group For Industrial Commercial & Financial Investments,Distribution Services,2024,1,1,-18.99914326108841,0.7898043902306507,0.7269416906118074,red,W2
+GOUR,Gourmet Egypt.Com Foods,Retail Trade,2024,0,0,2.0947675529312075,0.07951418878994267,0.047233371189801386,green,W2
+GPIM,GPI for Urban Growth,Real Estate & Investment,2024,0,0,4.253015222389026,0.24311082550303204,0.1655288390721311,amber,W2
+GPPL,Golden Pyramids Plaza S.A.E.,Real Estate & Investment,2024,0,0,2.562859251572613,0.28879456330977693,0.20260302471291722,amber,W2
+GSSC,General Co. For Silos & Storage,Retail Trade,2024,0,0,,0.1135407172844139,0.06989022460637756,green,W2
+GTWL,Golden Textiles & Clothes Wool,Process Industries,2024,0,0,-0.011176586753113,0.22966507354305482,0.1549467763569824,amber,W2
+HELI,Heliopolis Co. for Housing & Development,Consumer Durables,2024,0,0,9.796231631339069,0.1844281435218623,0.12044917834560023,green,W2
+ICFC,International Company for Fertilizers and Chemicals S.A.E,Process Industries,2024,0,0,5.665324804377044,0.07022077602379083,0.04124485708239733,green,W2
+ICID,International Co. For Investment & Development,Real Estate & Investment,2024,0,0,18.4235465420722,0.1414556110276276,0.08927735000106121,green,W2
+IFAP,International Company for Agricultural Crops,Process Industries,2024,0,1,7.167402984170918,0.11589075566852187,0.07149532854607375,green,W2
+INFI,Ismailia National Co. for Food Industries,Consumer Non-Durables,2024,0,0,6.307683958002469,0.02596802492094611,0.014125562914704239,green,W2
+ISMA,Ismailia / Misr Poultry Company S.A.E,Process Industries,2024,0,0,-3.488103600153371,0.1251830093550097,0.07789117357661501,green,W2
+ISMQ,Iron & Steel for Mines & Quarries,Non-Energy Minerals,2024,0,0,9.713693145083932,0.07713083266547803,0.045689012010810846,green,W2
+ISPH,Ibnsina Pharma,Distribution Services,2024,0,0,0.8156225732277593,0.17460318036607594,0.11318340029383776,green,W2
+JUFO,Juhayna Food Industries S.A.E.,Consumer Non-Durables,2024,0,0,5.050300787744335,0.06605372551597416,0.03858941904799436,green,W2
+KRDI,AlKhair River for Development Agricultural Investment and Environmental Services,Real Estate & Investment,2024,0,0,0.5170082993082008,0.1365136523452711,0.0857946617810862,green,W2
+KZPC,Kafr El Zayat For Pesticides & Chemicals Co.(S.A.E),Process Industries,2024,0,0,3.4864644422758744,0.13156402176718043,0.08232811876367489,green,W2
+LCSW,Lecico Egypt (S.A.E.),Producer Manufacturing,2024,0,0,4.549927574204666,0.08322871573993587,0.04965184251577769,green,W2
+MASR,Madinet Masr For Housing and Development,Real Estate & Investment,2024,0,0,4.226544688633474,0.05967241180464002,0.03456002081446813,green,W2
+MBEG,M.B For Engineering & Contracting,Distribution Services,2024,0,0,3.0948411135608294,0.18378122056023363,0.11996825901104458,green,W2
+MBSC,Misr Beni Suef Cement Co. S.A.E,Non-Energy Minerals,2024,0,0,9.493223304573876,0.03135648429245603,0.0172829788635923,green,W2
+MCQE,Misr Cement (Qena) Company (S.A.E),Non-Energy Minerals,2024,0,0,1.8635633359098176,0.16839368531308843,0.10863349078609076,green,W2
+MCRO,Macro Group Pharmaceuticals (Macro Capital) S.A.E,Health Technology,2024,1,0,1.4791787681681323,0.5188553699819453,0.41608902310155643,amber,W2
+MEGM,Middle East Glass Manufacturing Company S.A.E.,Process Industries,2024,0,0,2.343658449602158,0.18378920814300084,0.11997419479086008,green,W2
+MENA,Mena for Touristic & Real Estate Investment,Real Estate & Investment,2024,1,1,-0.1824841002628854,0.792942642322832,0.730907335370942,red,W2
+MEPA,Medical Packaging Company,Process Industries,2024,0,0,10.800152212244708,0.058604126337428564,0.03388996127340799,green,W2
+MFPC,Misr Fertilizer Production Company,Process Industries,2024,0,0,7.427203342379643,0.0413234736579091,0.02324256960868527,green,W2
+MFSC,Egypt Free Shops Co.,Retail Trade,2024,0,0,10.627969925242386,0.05395797808324557,0.03099120898081671,green,W2
+MHOT,Misr Hotels Company,Consumer Services,2024,0,0,10.766392284039547,0.049013789254040874,0.027934915772941778,green,W2
+MICH,Misr Chemical Industries Co.,Process Industries,2024,0,0,8.596335113866648,0.10304388585930553,0.06278298851611214,green,W2
+MILS,North Cairo Flour Mills,Process Industries,2024,0,0,1.8349695498931808,0.14014661024452413,0.08835278831028175,green,W2
+MIPH,MINAPHARM Pharmaceuticals,Health Technology,2024,0,0,2.1644001310892604,0.22225224117169598,0.1491769147716857,amber,W2
+MMAT,Marsa Marsa Alam For Tourism Development SAE,Consumer Services,2024,0,0,-1.065762453067801,0.41847416667369136,0.3173581916654787,amber,W2
+MOED,"The Egyptian Modern Education Systems, S.A.E.",Commercial Services,2024,0,0,2.0300081647892125,0.3175892040763737,0.22686217999794422,amber,W2
+MOIL,Maridive and Oil Services S.A.E.,Industrial Services,2024,0,0,-2.17149519227646,0.25245812166888176,0.1729736925400714,amber,W2
+MOSC,Misr Oils & Soap,Process Industries,2024,0,0,0.4696521897444874,0.24692021611443424,0.16855416356985936,amber,W2
+MPCI,Memphis Pharmaceuticals & Chemical Industries,Health Technology,2024,0,0,2.3970463799356647,0.11833533820798448,0.073170354116211,green,W2
+MPCO,Mansoura Poultry co.S.A.E,Process Industries,2024,0,1,6.45750195396583,0.09936762478819124,0.06031822077764692,green,W2
+MPRC,Egyptian Media Production City,Consumer Services,2024,0,0,9.73105148305118,0.06943884701783129,0.04074514672576708,green,W2
+MTIE,MM Group for Industry and International Trade S.A.E.,Distribution Services,2024,0,0,7.367125386181569,0.029482254589238026,0.016179237109649518,green,W2
+NAPR,National Printing Company S.A.E.,Process Industries,2024,0,0,2.7925448094516185,0.21657427001771642,0.14478829339655658,amber,W2
+NARE,Naeem Real Estate Holding Group,Real Estate & Investment,2024,0,0,6.062043546221046,0.09304698080749674,0.05611062719216358,green,W2
+NCCW,Nasr Company for Civil Works,Industrial Services,2024,1,1,1.0653521804933033,0.714336899028643,0.6339527694843596,red,W2
+NDRL,National Drilling Company,Industrial Services,2024,0,0,6.717573841721008,0.13798400525374016,0.086828606045143,green,W2
+NEDA,Northern Upper Egypt For Development & Agricultural Production Co.,Process Industries,2024,0,0,3.865234194653364,0.17303937362561714,0.11203446231046751,green,W2
+NHPS,National Company for Housing Professional Syndicates SAE,Real Estate & Investment,2024,0,0,9.730202103719185,0.17982078433903328,0.11703178221251921,green,W2
+NINH,Nozha International Hospital,Health Services,2024,0,0,13.099695927072172,0.037128804157773726,0.020716744304946223,green,W2
+NIPH,EI- Nile Co. for Pharmaceuticals and Chemical Industries,Health Technology,2024,0,0,2.7316421889017737,0.11424479737638404,0.07037058942377608,green,W2
+OBRI,El-Ebour Co. for Real Estate Investment S.A.E.,Real Estate & Investment,2024,0,0,2.729457463117277,0.40330189868342337,0.303195719248103,amber,W2
+OCDI,"Sixth of October for Development and Investment Company ""SODIC"" (S.A.E.)",Real Estate & Investment,2024,0,0,2.6022330590249423,0.14733357789211932,0.09344745836025556,green,W2
+OIH,Orascom Investment Holding S.A.E.,Communications,2024,1,1,3.688413176646872,0.8244653735055344,0.7711430414022367,red,W2
+OLFI,Obour Land for Food Industries S.A.E.,Consumer Non-Durables,2024,0,0,5.644373392353989,0.19698754904992669,0.12985548890796586,green,W2
+ORHD,Orascom Development Egypt S.A.E.,Consumer Durables,2024,0,0,3.5039827361501734,0.04940173635470799,0.028173640514379362,green,W2
+ORWE,Oriental Weavers Carpets Company (S.A.E),Consumer Durables,2024,0,0,4.577410494090628,0.0544159577589901,0.03127581303177613,green,W2
+PHAR,Egyptian International Pharmaceutical Industries Company,Health Technology,2024,0,0,1.8959913371708923,0.16488318979759073,0.10607574106497324,green,W2
+PHDC,Palm Hills Developments S.A.E.,Real Estate & Investment,2024,0,0,0.3874421309319696,0.14472074492228998,0.09159007481922703,green,W2
+PHTV,Pyramisa Hotels & Resorts,Consumer Services,2024,0,0,2.309298108786438,0.03229039382882254,0.017835067035189632,green,W2
+POUL,Cairo Poultry Company S.A.E.,Process Industries,2024,0,0,7.8153146279545584,0.09635985610584655,0.058311196645618305,green,W2
+PRCL,The General Company for Ceramic and Porcelain Products,Retail Trade,2024,1,1,-8.004663255980116,0.7578123952178119,0.6869535209564518,red,W2
+PRDC,Pioneers Properties For Urban Development - PRE Group,Real Estate & Investment,2024,1,1,3.4345010306950874,0.5385026771356828,0.43644911532598035,amber,W2
+RACC,Raya Customer Experience,Commercial Services,2024,0,0,4.677276329880064,0.11532347050111401,0.07110740375745955,green,W2
+RMDA,Tenth of Ramadan for Pharmaceutical Industries and Diagnostic Reagents (Rameda) (S.A.E),Health Technology,2024,0,0,4.617772647460812,0.08397637030048391,0.05014031259337799,green,W2
+ROTO,Rowad Tourism Company,Real Estate & Investment,2024,1,1,-2.991139673306657,0.8204630068059647,0.7659952286733399,red,W2
+RREI,Arab Real Estate Investment Co.,Consumer Durables,2024,0,0,3.1220022566953345,0.19646370935035654,0.1294605170023226,green,W2
+RUBX,Rubex International for Plastic and Acrylic Manufacturing,Consumer Durables,2024,0,1,3.2612653935559632,0.11535720075118328,0.07113046118907994,green,W2
+SCEM,Sinai Cement Co. (S.A.E),Non-Energy Minerals,2024,0,0,6.858064575510566,0.0528090032330443,0.030278303923573037,green,W2
+SCFM,South Cairo and Giza Flour Mills and Bakeries Company,Process Industries,2024,0,0,-2.4225709856209887,0.23381480021041592,0.15819668570083917,amber,W2
+SCTS,Suez Canal Company for Technology Settling (S.A.E),Commercial Services,2024,0,0,9.083275424035916,0.037164555232633394,0.020738166402735545,green,W2
+SDTI,SHARM DREAMS Co. for Touristic Investment S.A.E,Consumer Services,2024,0,0,0.0430152430824903,0.3418470076380684,0.24783676022596252,amber,W2
+SIPC,Sabaa International Company for Pharmaceutical and Chemical Industry,Health Technology,2024,1,0,0.7246345340326066,0.8964140093134363,0.8652981167816214,red,W2
+SKPC,Sidi Kerir Petrochemicals Co.,Process Industries,2024,0,0,4.943853334112607,0.08764898607682234,0.052547869959047096,green,W2
+SMFR,Samad Misr EGYFERT.S.A.E,Distribution Services,2024,0,0,20.54986033368858,0.2802625209130211,0.195547407312093,amber,W2
+SNFC,Sharkia National Company for Food Security,Process Industries,2024,0,0,10.270291621558425,0.1911148552349013,0.12544067651265634,green,W2
+SPHT,El Shams Pyramids Co. For Hotels & Touristic Projects S.A.E,Consumer Services,2024,0,0,-3.463121150250805,0.21072155358939193,0.14029269094541635,amber,W2
+SPIN,Alexandria Spinning & Weaving Co.,Process Industries,2024,0,1,5.614757833483971,0.3993797929356017,0.29956673605519984,amber,W2
+SUGR,Delta Sugar Company,Process Industries,2024,0,1,5.327842031757823,0.11922378153831942,0.07378046019450861,green,W2
+SWDY,El Sewedy Electric Company,Producer Manufacturing,2024,0,0,2.5390867494289022,0.07773990106741342,0.04608311883153127,green,W2
+TALM,Taaleem Management Services Company S.A.E.,Consumer Services,2024,0,0,1.8823572426076784,0.050264737498737666,0.028705363906866024,green,W2
+TAQA,TAQA Arabia S.A.E.,Utilities,2024,0,0,1.3060891178630838,0.06143996363680491,0.035671542174751256,green,W2
+TMGH,Talaat Moustafa Group Holding,Real Estate & Investment,2024,0,0,2.397065547955152,0.26267535511104595,0.1811942944664781,amber,W2
+TRTO,Trans Oceans Tours,Commercial Services,2024,0,0,9.041980000260768,0.12759212031617,0.07956204753780421,green,W2
+UEFM,Upper Egypt Mills Company J.S.C,Process Industries,2024,0,0,4.194096100275871,0.053122510889307625,0.030472668600357043,green,W2
+UEGC,"El-Saeed Company for Contracting and Real Estate Investment ""SCCD"" (S.A.E.)",Industrial Services,2024,0,0,3.699393149233728,0.4500321568298442,0.3474509839645303,amber,W2
+UNIP,Universal For Paper and Packaging Materials,Process Industries,2024,0,1,2.812756844265406,0.31815407187557376,0.22734499153255586,amber,W2
+UNIT,United Co. for Housing & Development - S.A.E.,Real Estate & Investment,2024,0,0,5.795387214578587,0.24984212458752028,0.17088282571435218,amber,W2
+WCDF,Middle & West Delta Flour Mills,Process Industries,2024,0,0,3.292334978920066,0.032333566342305116,0.017860622065555214,green,W2
+WKOL,Wadi Kom Ombo For Land Reclamation Co.,Industrial Services,2024,0,0,1.2272956327042284,0.3163003380680688,0.22576154111927338,amber,W2
+ZEOT,Extracted Oil & Derivatives Co.,Process Industries,2024,0,0,1.6359890462633229,0.3333339034661263,0.24041969737760535,amber,W2
+ZMID,Zahraa El Maadi Investment and Development Company SAE,Real Estate & Investment,2024,0,0,9.66231183623523,0.05619114741680389,0.03238132966050705,green,W2

@@ -1,0 +1,8 @@
+# Temporary files of src/refresh.py
+data/updates/macro_worldbank_*.csv
+results/refresh_quarterly_*.csv
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/

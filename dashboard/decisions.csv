@@ -1,0 +1,11 @@
+item,decision,reason
+Distance to distress,Adopted,"Chosen on the validation year in both tests. Pooled 2024 and 2025 PR-AUC rose from 0.493 to 0.570 (gain 0.077, 95% interval 0.019 to 0.145). In 2025 it flagged 6 of 11 new cases instead of 2 of 11."
+Year-on-year changes and current status,Adopted,"Current status adds the most. Year-on-year changes help early warning slightly."
+Calibrated probabilities and risk levels,Adopted,"Fitted on earlier years only. Predicted and observed rates are close across the probability bands of the test years."
+Separate models for new distress and recovery,Not adopted,"Chosen in only one of the two tests, and it ranked new distress lower. There were only 16 to 27 new cases to learn from."
+Ratios relative to the sector,Not adopted,"No consistent change in either test."
+Yearly market signals,Not adopted,"No consistent change. Daily price signals need 2020 to 2025 price history, which was not available."
+Operating cash flow,Not included,"Cash-flow statements were not available for FY2020 or as a bulk download."
+Quarterly statements,Not included,"The quarterly history available is too short for the 2020 to 2025 training years."
+Check of labels against annual reports,In progress,"A sample of company-years is being compared with published annual reports."
+Two-year definition of distress,Dropped from comparisons,"It already contains the current year's distress, so its scores are not comparable. Kept as a robustness check."

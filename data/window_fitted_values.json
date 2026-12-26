@@ -1,0 +1,402 @@
+{
+  "W1": {
+    "features": [
+      "WCTA",
+      "RETA",
+      "EBITTA",
+      "(TA-TL)/TL",
+      "lnMcap",
+      "debt/TA",
+      "neg_equity",
+      "MVETL",
+      "SalesTA",
+      "COVID",
+      "CPI_infl"
+    ],
+    "n_train": 459,
+    "n_test": 162,
+    "blanks_train": {
+      "RETA": 3,
+      "lnMcap": 20,
+      "debt/TA": 14,
+      "MVETL": 20,
+      "SalesTA": 18
+    },
+    "blanks_test": {
+      "RETA": 1,
+      "lnMcap": 5,
+      "debt/TA": 7,
+      "MVETL": 5,
+      "SalesTA": 5
+    },
+    "was_missing_dropped": {
+      "MVETL_was_missing": "lnMcap_was_missing"
+    },
+    "was_missing_cols": [
+      "RETA_was_missing",
+      "lnMcap_was_missing",
+      "debt/TA_was_missing",
+      "SalesTA_was_missing"
+    ],
+    "median": {
+      "WCTA": 0.176769,
+      "RETA": 0.153733,
+      "EBITTA": 0.043601,
+      "(TA-TL)/TL": 1.054622,
+      "lnMcap": 20.264026,
+      "debt/TA": 0.169195,
+      "neg_equity": 0.0,
+      "MVETL": 1.30283,
+      "SalesTA": 0.528326,
+      "COVID": 1.0,
+      "CPI_infl": 5.21
+    },
+    "not_capped": [
+      "neg_equity",
+      "COVID",
+      "CPI_infl"
+    ],
+    "caps_p1_p99": {
+      "WCTA": [
+        -0.74303,
+        0.925914
+      ],
+      "RETA": [
+        -2.746631,
+        0.585352
+      ],
+      "EBITTA": [
+        -0.465266,
+        0.353139
+      ],
+      "(TA-TL)/TL": [
+        -0.514676,
+        16.992951
+      ],
+      "lnMcap": [
+        17.945988,
+        24.078005
+      ],
+      "debt/TA": [
+        0.0,
+        1.207525
+      ],
+      "MVETL": [
+        0.102177,
+        42.926297
+      ],
+      "SalesTA": [
+        0.003537,
+        3.518782
+      ]
+    },
+    "n_capped": {
+      "WCTA": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 1,
+        "test_high": 2
+      },
+      "RETA": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 0,
+        "test_high": 3
+      },
+      "EBITTA": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 0,
+        "test_high": 10
+      },
+      "(TA-TL)/TL": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 0,
+        "test_high": 1
+      },
+      "lnMcap": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 3,
+        "test_high": 8
+      },
+      "debt/TA": {
+        "train_low": 0,
+        "train_high": 5,
+        "test_low": 0,
+        "test_high": 0
+      },
+      "MVETL": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 3,
+        "test_high": 3
+      },
+      "SalesTA": {
+        "train_low": 5,
+        "train_high": 5,
+        "test_low": 1,
+        "test_high": 3
+      }
+    },
+    "log1p": [
+      "MVETL",
+      "SalesTA"
+    ],
+    "model_cols": [
+      "WCTA",
+      "RETA",
+      "EBITTA",
+      "(TA-TL)/TL",
+      "lnMcap",
+      "debt/TA",
+      "neg_equity",
+      "MVETL",
+      "SalesTA",
+      "COVID",
+      "CPI_infl",
+      "RETA_was_missing",
+      "lnMcap_was_missing",
+      "debt/TA_was_missing",
+      "SalesTA_was_missing"
+    ],
+    "scaler_mean": {
+      "WCTA": 0.175032,
+      "RETA": 0.079633,
+      "EBITTA": 0.046587,
+      "(TA-TL)/TL": 2.011789,
+      "lnMcap": 20.527182,
+      "debt/TA": 0.210527,
+      "neg_equity": 0.045752,
+      "MVETL": 1.119964,
+      "SalesTA": 0.444643,
+      "COVID": 0.64488,
+      "CPI_infl": 8.243769,
+      "RETA_was_missing": 0.006536,
+      "lnMcap_was_missing": 0.043573,
+      "debt/TA_was_missing": 0.030501,
+      "SalesTA_was_missing": 0.039216
+    },
+    "scaler_scale": {
+      "WCTA": 0.274743,
+      "RETA": 0.427083,
+      "EBITTA": 0.11984,
+      "(TA-TL)/TL": 2.991656,
+      "lnMcap": 1.470078,
+      "debt/TA": 0.221347,
+      "neg_equity": 0.208946,
+      "MVETL": 0.887267,
+      "SalesTA": 0.315509,
+      "COVID": 0.47855,
+      "CPI_infl": 4.197903,
+      "RETA_was_missing": 0.080581,
+      "lnMcap_was_missing": 0.204143,
+      "debt/TA_was_missing": 0.171962,
+      "SalesTA_was_missing": 0.194108
+    },
+    "n_pos_train": 80,
+    "n_neg_train": 379,
+    "class_weight": 4.7375
+  },
+  "W2": {
+    "features": [
+      "WCTA",
+      "RETA",
+      "EBITTA",
+      "(TA-TL)/TL",
+      "lnMcap",
+      "debt/TA",
+      "neg_equity",
+      "MVETL",
+      "SalesTA",
+      "COVID",
+      "CPI_infl"
+    ],
+    "n_train": 621,
+    "n_test": 156,
+    "blanks_train": {
+      "RETA": 4,
+      "lnMcap": 25,
+      "debt/TA": 21,
+      "MVETL": 25,
+      "SalesTA": 23
+    },
+    "blanks_test": {
+      "RETA": 1,
+      "lnMcap": 4,
+      "debt/TA": 5,
+      "MVETL": 4,
+      "SalesTA": 6
+    },
+    "was_missing_dropped": {
+      "MVETL_was_missing": "lnMcap_was_missing"
+    },
+    "was_missing_cols": [
+      "RETA_was_missing",
+      "lnMcap_was_missing",
+      "debt/TA_was_missing",
+      "SalesTA_was_missing"
+    ],
+    "median": {
+      "WCTA": 0.182658,
+      "RETA": 0.162565,
+      "EBITTA": 0.050744,
+      "(TA-TL)/TL": 1.016116,
+      "lnMcap": 20.413466,
+      "debt/TA": 0.168437,
+      "neg_equity": 0.0,
+      "MVETL": 1.376281,
+      "SalesTA": 0.552859,
+      "COVID": 0.0,
+      "CPI_infl": 13.9
+    },
+    "not_capped": [
+      "neg_equity",
+      "COVID",
+      "CPI_infl"
+    ],
+    "caps_p1_p99": {
+      "WCTA": [
+        -0.729576,
+        0.92773
+      ],
+      "RETA": [
+        -1.691044,
+        0.601137
+      ],
+      "EBITTA": [
+        -0.352389,
+        0.397418
+      ],
+      "(TA-TL)/TL": [
+        -0.451794,
+        16.857331
+      ],
+      "lnMcap": [
+        17.896309,
+        24.48616
+      ],
+      "debt/TA": [
+        0.0,
+        0.858448
+      ],
+      "MVETL": [
+        0.100455,
+        45.91358
+      ],
+      "SalesTA": [
+        0.005061,
+        3.748086
+      ]
+    },
+    "n_capped": {
+      "WCTA": {
+        "train_low": 7,
+        "train_high": 7,
+        "test_low": 1,
+        "test_high": 1
+      },
+      "RETA": {
+        "train_low": 7,
+        "train_high": 7,
+        "test_low": 1,
+        "test_high": 5
+      },
+      "EBITTA": {
+        "train_low": 7,
+        "train_high": 7,
+        "test_low": 1,
+        "test_high": 4
+      },
+      "(TA-TL)/TL": {
+        "train_low": 7,
+        "train_high": 7,
+        "test_low": 0,
+        "test_high": 2
+      },
+      "lnMcap": {
+        "train_low": 6,
+        "train_high": 6,
+        "test_low": 2,
+        "test_high": 7
+      },
+      "debt/TA": {
+        "train_low": 0,
+        "train_high": 6,
+        "test_low": 0,
+        "test_high": 0
+      },
+      "MVETL": {
+        "train_low": 6,
+        "train_high": 6,
+        "test_low": 3,
+        "test_high": 3
+      },
+      "SalesTA": {
+        "train_low": 6,
+        "train_high": 6,
+        "test_low": 0,
+        "test_high": 2
+      }
+    },
+    "log1p": [
+      "MVETL",
+      "SalesTA"
+    ],
+    "model_cols": [
+      "WCTA",
+      "RETA",
+      "EBITTA",
+      "(TA-TL)/TL",
+      "lnMcap",
+      "debt/TA",
+      "neg_equity",
+      "MVETL",
+      "SalesTA",
+      "COVID",
+      "CPI_infl",
+      "RETA_was_missing",
+      "lnMcap_was_missing",
+      "debt/TA_was_missing",
+      "SalesTA_was_missing"
+    ],
+    "scaler_mean": {
+      "WCTA": 0.178349,
+      "RETA": 0.103974,
+      "EBITTA": 0.061963,
+      "(TA-TL)/TL": 1.989863,
+      "lnMcap": 20.649662,
+      "debt/TA": 0.204879,
+      "neg_equity": 0.040258,
+      "MVETL": 1.137992,
+      "SalesTA": 0.461362,
+      "COVID": 0.476651,
+      "CPI_infl": 14.931481,
+      "RETA_was_missing": 0.006441,
+      "lnMcap_was_missing": 0.040258,
+      "debt/TA_was_missing": 0.033816,
+      "SalesTA_was_missing": 0.037037
+    },
+    "scaler_scale": {
+      "WCTA": 0.272907,
+      "RETA": 0.333811,
+      "EBITTA": 0.120321,
+      "(TA-TL)/TL": 2.991529,
+      "lnMcap": 1.526835,
+      "debt/TA": 0.202353,
+      "neg_equity": 0.196563,
+      "MVETL": 0.893336,
+      "SalesTA": 0.325842,
+      "COVID": 0.499455,
+      "CPI_infl": 11.821484,
+      "RETA_was_missing": 0.079998,
+      "lnMcap_was_missing": 0.196563,
+      "debt/TA_was_missing": 0.180756,
+      "SalesTA_was_missing": 0.188853
+    },
+    "n_pos_train": 104,
+    "n_neg_train": 517,
+    "class_weight": 4.9712
+  }
+}

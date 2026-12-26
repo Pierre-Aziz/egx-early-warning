@@ -1,0 +1,13 @@
+feature,mean_abs_shap
+Interest coverage (EBIT / interest),0.0637
+EBIT / total assets,0.0539
+Coverage margin (EBIT − interest) / TA,0.0522
+Distressed this year,0.0431
+Retained earnings / TA,0.0413
+Firm size (log market value),0.0333
+Interest / total assets,0.0222
+Debt / total assets,0.0177
+Change in debt / TA,0.0165
+Interest rate paid (interest / debt),0.0146
+Sales growth,0.0131
+Change in RE / TA,0.0102
