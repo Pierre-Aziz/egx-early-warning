@@ -8,8 +8,10 @@
 
 | Window | Training statements | Validation year | Test statements | Predicts |
 |---|---|---|---|---|
-| W1 | 2020 to 2022 | 2022 | 2023 | 2024 |
-| W2 | 2020 to 2023 | 2023 | 2024 | 2025 |
+| W1 | 2020 to 2021 | 2022 | 2023 | 2024 |
+| W2 | 2020 to 2022 | 2023 | 2024 | 2025 |
+
+Cut-offs and settings are chosen on the validation year by models fitted on the training years only. The models are then refitted on the training and validation years together and score the test year once. Models that use changes over time start in 2021. `python src/check_validation_split.py` verifies this split (result in `docs/validation_split_check.csv`).
 
 **Order of the pipeline**
 

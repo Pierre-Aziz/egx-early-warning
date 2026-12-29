@@ -1,0 +1,7 @@
+stage,window,training_years,validation_year,test_year,saved_validation_PR_AUC,validation_year_excluded,if_it_were_included,match
+Stage A,W1,2020-2021,2022,2023,0.492,0.492,0.812,True
+Stage A,W2,2020-2022,2023,2024,0.528,0.528,0.837,True
+Stage B (group E),W1,2021-2021,2022,2023,0.555,0.555,0.957,True
+Stage B (group E),W2,2021-2022,2023,2024,0.549,0.549,0.919,True
+Stage C (final model),W1,2021-2021,2022,2023,0.57,0.57,0.964,True
+Stage C (final model),W2,2021-2022,2023,2024,0.6,0.6,0.922,True
