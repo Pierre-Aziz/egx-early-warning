@@ -37,9 +37,19 @@ The lead over XGBoost is within the margin of error; both are reported in full i
 
 The run takes about seven minutes. It ends by comparing every result file with the saved reference and lists any difference. More detail is in [docs/reproducibility.md](docs/reproducibility.md).
 
-The dataset is described in [data/README.md](data/README.md). It is licensed by the data provider, so this repository must stay private.
+The dataset is described in [data/README.md](data/README.md). The repository is public so that the thesis can be examined. The company figures come from a licensed provider and are **not** free to reuse; see the terms below.
 
 To see the dashboard, download the repository and open `dashboard/index.html` in a browser. No installation is needed.
+
+## What can be reproduced
+
+- **Code and results:** with the dataset in `data/raw/`, the scripts reproduce the reported results. Another operating system can change some XGBoost values slightly.
+- **Data collection:** collecting the figures again from the provider may not give identical values, because statements can be restated or updated after October 2026. The saved raw file and its fingerprint (see `data/README.md`) are the reference.
+
+## Terms
+
+- **Company data** (`data/`, and the company figures shown in `results/` and `dashboard/`): collected from StockAnalysis, with data by S&P Global Market Intelligence. All rights remain with the provider. The files are here for academic examination only. Please do not copy, share or reuse them. They may be removed after the examination.
+- **Code:** no open-source licence has been granted. It can be read and run to examine the thesis.
 
 ## Use
 

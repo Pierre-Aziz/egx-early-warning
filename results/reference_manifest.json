@@ -648,5 +648,81 @@
    "P4_DROP_DE"
   ],
   "hash": "165419dcc4542c748b6376b87ad7cf48"
+ },
+ "ch5_alerts.csv": {
+  "rows": 18,
+  "cols": [
+   "window",
+   "alert",
+   "firms",
+   "n",
+   "flagged",
+   "caught",
+   "distressed_next",
+   "precision",
+   "recall",
+   "F1"
+  ],
+  "hash": "3965234ccfe548737eb3fd8f843fc3d1"
+ },
+ "ch5_brier_change.csv": {
+  "rows": 2,
+  "cols": [
+   "window",
+   "raw",
+   "calibrated",
+   "change",
+   "lo",
+   "hi",
+   "mean_raw",
+   "mean_calibrated",
+   "observed"
+  ],
+  "hash": "f1241a31ce78708aee20c44967b0602e"
+ },
+ "ch5_final_shap_stability.csv": {
+  "rows": 30,
+  "cols": [
+   "feature",
+   "W1",
+   "W2",
+   "rank_W1",
+   "rank_W2",
+   "spearman"
+  ],
+  "hash": "c613793d69bcc2d22fcec9f0bf71487b"
+ },
+ "ch5_paired_differences.csv": {
+  "rows": 196,
+  "cols": [
+   "section",
+   "window",
+   "subset",
+   "first",
+   "second",
+   "metric",
+   "first_value",
+   "second_value",
+   "difference",
+   "lo",
+   "hi",
+   "reliable",
+   "n",
+   "n_pos"
+  ],
+  "hash": "293c99cfee85ff0558124497d9471a96"
+ },
+ "label_sensitivity.csv": {
+  "rows": 2,
+  "cols": [
+   "labels",
+   "firm_years",
+   "distressed",
+   "ROC_AUC",
+   "PR_AUC",
+   "healthy_ROC_AUC",
+   "healthy_PR_AUC"
+  ],
+  "hash": "1e82a01a2328c4a8c62e3e35286f37f5"
  }
 }

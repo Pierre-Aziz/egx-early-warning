@@ -23,10 +23,13 @@ Cut-offs and settings are chosen on the validation year by models fitted on the 
 | 4 | `notebooks/05_stageB.ipynb`, `src/stageB_group_bootstrap.py` | `results/stageB_*.csv` |
 | 5 | `notebooks/06_stageC.ipynb` | `results/stageC_*.csv` |
 | 6 | `notebooks/07_final_model.ipynb` | `results/final_*.csv` |
+| 6b | `src/chapter5_checks.py`, `src/check_validation_split.py`, `src/label_sensitivity.py` | `results/ch5_*.csv`, `docs/validation_split_check.csv`, `results/label_sensitivity.csv` |
 | 7 | `src/dashboard_scenarios.py`, `src/build_dashboard.py` | `dashboard/*.csv`, `dashboard/index.html` |
 
-`python src/run_all.py` runs notebooks 03 to 07. The scripts in steps 4 and 7 are run separately.
+`python src/run_all.py` runs notebooks 03 to 07. The scripts in steps 4, 6b and 7 are run separately.
+
+**Code and data.** The code reproduces the reported results from the saved raw file. Collecting the company figures again from the provider may give different values, because statements can be restated or updated. The raw file is identified by its MD5 in `data/README.md`.
 
 **Checking a run.** `python src/run_all.py --check` compares every file in `results/` with `results/reference_manifest.json`, by value. Another operating system can change some XGBoost results slightly.
 
-**Saved outputs.** The outputs shown in the notebooks and the files in `results/` come from the full run of 26 December 2026. The files were sorted into these folders afterwards, so some printed messages show the earlier file locations.
+**Saved outputs.** The outputs shown in the notebooks and the files in `results/` come from the full run of 26 December 2026. The files of step 6b were added on 1 January 2027. The files were sorted into these folders afterwards, so some printed messages show the earlier file locations.

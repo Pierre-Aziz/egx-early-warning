@@ -1,6 +1,6 @@
 # Data
 
-The company figures were collected in October 2026 from the standardised financial statements on StockAnalysis (data by S&P Global Market Intelligence). These figures are licensed by the provider. The dataset is included for academic review only, so **this repository must stay private** and the files must not be shared further.
+The company figures were collected in October 2026 from the standardised financial statements on StockAnalysis (data by S&P Global Market Intelligence). These figures are licensed by the provider, and all rights remain with it. The files are included for academic examination only. **Please do not copy, share or reuse them.** They may be removed after the examination.
 
 ## Files
 
